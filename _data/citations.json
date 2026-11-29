@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-29",
  "summary": {
   "citing_papers": 71,
   "citing_papers_noself": 49,
@@ -17,7 +17,7 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-11-26",
+   "as_of": "2026-11-29",
    "links": 104
   },
   {
@@ -32,24 +32,24 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "4 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-11-26",
-   "links": 118
+   "note": "7 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-11-29",
+   "links": 115
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-11-26",
-   "links": 140
+   "as_of": "2026-11-29",
+   "links": 148
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "error",
-   "note": "last run failed (HTTPError); showing previous data",
-   "as_of": "",
+   "status": "ok",
+   "note": "",
+   "as_of": "2026-11-29",
    "links": 0
   }
  ],
@@ -70,8 +70,8 @@
     "inspire": 15,
     "ads": null,
     "s2": 14,
-    "openalex": 15,
-    "scholar": null
+    "openalex": 16,
+    "scholar": 18
    },
    "total": 16,
    "total_noself": 7,
@@ -85,7 +85,6 @@
    "doi": "10.1088/1475-7516/2024/11/020",
    "ids": {
     "inspire": 2807389,
-    "s2": "3717d97b3dd4eaf283cf7fca6696f0f1762b504e",
     "openalex": [
      "W4400668494"
     ]
@@ -94,8 +93,8 @@
     "inspire": 24,
     "ads": null,
     "s2": 16,
-    "openalex": 21,
-    "scholar": null
+    "openalex": 22,
+    "scholar": 28
    },
    "total": 24,
    "total_noself": 14,
@@ -118,8 +117,8 @@
     "inspire": 11,
     "ads": null,
     "s2": 8,
-    "openalex": 10,
-    "scholar": null
+    "openalex": 11,
+    "scholar": 15
    },
    "total": 11,
    "total_noself": 4,
@@ -141,8 +140,8 @@
     "inspire": 16,
     "ads": null,
     "s2": 11,
-    "openalex": 15,
-    "scholar": null
+    "openalex": 16,
+    "scholar": 10
    },
    "total": 16,
    "total_noself": 7,
@@ -165,7 +164,7 @@
     "ads": null,
     "s2": 23,
     "openalex": 25,
-    "scholar": null
+    "scholar": 22
    },
    "total": 23,
    "total_noself": 17,
@@ -179,7 +178,6 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
-    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -188,8 +186,8 @@
     "inspire": 7,
     "ads": null,
     "s2": 6,
-    "openalex": 7,
-    "scholar": null
+    "openalex": 8,
+    "scholar": 0
    },
    "total": 8,
    "total_noself": 3,
@@ -213,7 +211,7 @@
     "ads": null,
     "s2": 8,
     "openalex": 9,
-    "scholar": null
+    "scholar": 3
    },
    "total": 9,
    "total_noself": 4,
@@ -227,7 +225,6 @@
    "doi": "10.1088/1475-7516/2026/07/004",
    "ids": {
     "inspire": 3063358,
-    "s2": "5fedca7df20c66df5cc419411c6d426124f28dc6",
     "openalex": [
      "W4414973289"
     ]
@@ -236,8 +233,8 @@
     "inspire": 10,
     "ads": null,
     "s2": 6,
-    "openalex": 11,
-    "scholar": null
+    "openalex": 12,
+    "scholar": 10
    },
    "total": 12,
    "total_noself": 3,
@@ -251,6 +248,7 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
+    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
@@ -259,8 +257,8 @@
     "inspire": 8,
     "ads": null,
     "s2": 0,
-    "openalex": 7,
-    "scholar": null
+    "openalex": 8,
+    "scholar": 7
    },
    "total": 9,
    "total_noself": 6,
@@ -283,7 +281,7 @@
     "ads": null,
     "s2": 14,
     "openalex": 14,
-    "scholar": null
+    "scholar": 10
    },
    "total": 14,
    "total_noself": 10,
@@ -306,7 +304,7 @@
     "ads": null,
     "s2": 3,
     "openalex": 3,
-    "scholar": null
+    "scholar": 3
    },
    "total": 3,
    "total_noself": 0,
@@ -320,7 +318,6 @@
    "doi": "",
    "ids": {
     "inspire": 3212982,
-    "s2": "6753799d42fa88cd35156c64caa1236132eb1ab4",
     "openalex": [
      "W7221159679"
     ]
@@ -329,8 +326,8 @@
     "inspire": 2,
     "ads": null,
     "s2": 1,
-    "openalex": 1,
-    "scholar": null
+    "openalex": 2,
+    "scholar": 1
    },
    "total": 2,
    "total_noself": 1,
@@ -353,7 +350,7 @@
     "ads": null,
     "s2": 1,
     "openalex": 1,
-    "scholar": null
+    "scholar": 0
    },
    "total": 2,
    "total_noself": 0,
@@ -377,10 +374,12 @@
    "doi": "",
    "doctype": "article",
    "ids": {
-    "inspire": 3232330
+    "inspire": 3232330,
+    "openalex": "W7239384802"
    },
    "sources": [
-    "inspire"
+    "inspire",
+    "openalex"
    ],
    "cites": [
     "2024-09-01-cosmic-topology-iva",
@@ -2411,9 +2410,9 @@
    "n_authors": 3,
    "collab": "",
    "date": "2026-03-23",
-   "venue": "",
+   "venue": "Astronomy and Astrophysics",
    "arxiv": "2603.22449",
-   "doi": "",
+   "doi": "10.1051/0004-6361/202660284",
    "doctype": "article",
    "ids": {
     "inspire": 3133946,
@@ -2438,7 +2437,7 @@
    ],
    "date_display": "23 Mar 2026",
    "id": "cfccf79a811",
-   "search": "more than power: revisiting the cmb hemispherical power asymmetry with morphological descriptors j. carron duque m. martin barandiaran j. martinez-arrizabalaga  ",
+   "search": "more than power: revisiting the cmb hemispherical power asymmetry with morphological descriptors j. carron duque m. martin barandiaran j. martinez-arrizabalaga  astronomy and astrophysics",
    "checks": {
     "2025-01-01-cosmic-topology-ic": "ref",
     "2025-08-01-cosmic-topology-iiib": "ref",
