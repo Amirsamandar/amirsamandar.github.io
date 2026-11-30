@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "summary": {
   "citing_papers": 71,
   "citing_papers_noself": 49,
@@ -9,7 +9,7 @@
   "h_index": 9,
   "papers_cited": 13,
   "unconfirmed": 8,
-  "rejected": 0
+  "rejected": 1
  },
  "sources": [
   {
@@ -17,7 +17,7 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "links": 104
   },
   {
@@ -32,23 +32,23 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "7 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-11-29",
-   "links": 115
+   "note": "3 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-11-30",
+   "links": 119
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-11-29",
-   "links": 148
+   "as_of": "2026-11-30",
+   "links": 149
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "ok",
-   "note": "",
+   "status": "error",
+   "note": "last run failed (HTTPError); showing previous data",
    "as_of": "2026-11-29",
    "links": 0
   }
@@ -85,6 +85,7 @@
    "doi": "10.1088/1475-7516/2024/11/020",
    "ids": {
     "inspire": 2807389,
+    "s2": "3717d97b3dd4eaf283cf7fca6696f0f1762b504e",
     "openalex": [
      "W4400668494"
     ]
@@ -132,6 +133,7 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
+    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
@@ -178,6 +180,7 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
+    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -248,7 +251,6 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
-    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
@@ -280,7 +282,7 @@
     "inspire": null,
     "ads": null,
     "s2": 14,
-    "openalex": 14,
+    "openalex": 15,
     "scholar": 10
    },
    "total": 14,
@@ -295,6 +297,7 @@
    "doi": "",
    "ids": {
     "inspire": 3196213,
+    "s2": "19f2e49d1ed3677dee4400ea99765520cd61c2cf",
     "openalex": [
      "W7204454093"
     ]
@@ -318,6 +321,7 @@
    "doi": "",
    "ids": {
     "inspire": 3212982,
+    "s2": "6753799d42fa88cd35156c64caa1236132eb1ab4",
     "openalex": [
      "W7221159679"
     ]
@@ -3855,5 +3859,39 @@
    "verified": []
   }
  ],
- "rejected": []
+ "rejected": [
+  {
+   "title": "The geometry of AI validation: From structural blindness to reusable audits",
+   "authors": [
+    "R. Fitas"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-08-21",
+   "venue": "",
+   "arxiv": "2608.21496",
+   "doi": "",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7204207599"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2608.21496",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "21 Aug 2026",
+   "id": "c3ba3da8ce9",
+   "search": "the geometry of ai validation: from structural blindness to reusable audits r. fitas  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "absent"
+   },
+   "verified": []
+  }
+ ]
 }
