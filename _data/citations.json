@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "summary": {
-  "citing_papers": 71,
-  "citing_papers_noself": 49,
-  "citations": 149,
-  "citations_noself": 76,
-  "verified": 144,
-  "h_index": 9,
+  "citing_papers": 74,
+  "citing_papers_noself": 52,
+  "citations": 154,
+  "citations_noself": 80,
+  "verified": 150,
+  "h_index": 8,
   "papers_cited": 13,
-  "unconfirmed": 8,
+  "unconfirmed": 9,
   "rejected": 1
  },
  "sources": [
@@ -17,8 +17,8 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-11-30",
-   "links": 104
+   "as_of": "2026-12-07",
+   "links": 105
   },
   {
    "id": "ads",
@@ -32,24 +32,24 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "3 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-11-30",
-   "links": 119
+   "note": "2 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-12-07",
+   "links": 115
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-11-30",
-   "links": 149
+   "as_of": "2026-12-07",
+   "links": 156
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "error",
-   "note": "last run failed (HTTPError); showing previous data",
-   "as_of": "2026-11-29",
+   "status": "ok",
+   "note": "",
+   "as_of": "2026-12-07",
    "links": 0
   }
  ],
@@ -67,15 +67,15 @@
     ]
    },
    "counts": {
-    "inspire": 15,
+    "inspire": 16,
     "ads": null,
     "s2": 14,
-    "openalex": 16,
-    "scholar": 18
+    "openalex": 17,
+    "scholar": 19
    },
-   "total": 16,
-   "total_noself": 7,
-   "verified": 16,
+   "total": 17,
+   "total_noself": 8,
+   "verified": 17,
    "unconfirmed": 1
   },
   {
@@ -94,7 +94,7 @@
     "inspire": 24,
     "ads": null,
     "s2": 16,
-    "openalex": 22,
+    "openalex": 23,
     "scholar": 28
    },
    "total": 24,
@@ -118,13 +118,13 @@
     "inspire": 11,
     "ads": null,
     "s2": 8,
-    "openalex": 11,
-    "scholar": 15
+    "openalex": 12,
+    "scholar": 16
    },
    "total": 11,
    "total_noself": 4,
    "verified": 11,
-   "unconfirmed": 1
+   "unconfirmed": 2
   },
   {
    "slug": "2025-08-01-cosmic-topology-iiib",
@@ -143,7 +143,7 @@
     "ads": null,
     "s2": 11,
     "openalex": 16,
-    "scholar": 10
+    "scholar": 11
    },
    "total": 16,
    "total_noself": 7,
@@ -210,15 +210,15 @@
     ]
    },
    "counts": {
-    "inspire": 8,
+    "inspire": 9,
     "ads": null,
     "s2": 8,
-    "openalex": 9,
-    "scholar": 3
+    "openalex": 10,
+    "scholar": 4
    },
-   "total": 9,
-   "total_noself": 4,
-   "verified": 8,
+   "total": 10,
+   "total_noself": 5,
+   "verified": 9,
    "unconfirmed": 0
   },
   {
@@ -236,12 +236,12 @@
     "inspire": 10,
     "ads": null,
     "s2": 6,
-    "openalex": 12,
-    "scholar": 10
+    "openalex": 13,
+    "scholar": 11
    },
-   "total": 12,
+   "total": 13,
    "total_noself": 3,
-   "verified": 12,
+   "verified": 13,
    "unconfirmed": 0
   },
   {
@@ -251,18 +251,19 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
+    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
    },
    "counts": {
-    "inspire": 8,
+    "inspire": 6,
     "ads": null,
     "s2": 0,
     "openalex": 8,
     "scholar": 7
    },
-   "total": 9,
+   "total": 8,
    "total_noself": 6,
    "verified": 8,
    "unconfirmed": 0
@@ -281,13 +282,13 @@
    "counts": {
     "inspire": null,
     "ads": null,
-    "s2": 14,
-    "openalex": 15,
-    "scholar": 10
+    "s2": 15,
+    "openalex": 17,
+    "scholar": 12
    },
-   "total": 14,
-   "total_noself": 10,
-   "verified": 14,
+   "total": 16,
+   "total_noself": 12,
+   "verified": 16,
    "unconfirmed": 2
   },
   {
@@ -303,15 +304,15 @@
     ]
    },
    "counts": {
-    "inspire": 3,
+    "inspire": 4,
     "ads": null,
     "s2": 3,
     "openalex": 3,
     "scholar": 3
    },
-   "total": 3,
+   "total": 4,
    "total_noself": 0,
-   "verified": 3,
+   "verified": 4,
    "unconfirmed": 0
   },
   {
@@ -363,6 +364,126 @@
   }
  ],
  "citing": [
+  {
+   "title": "Observational effects of the S2× S2 saddle",
+   "authors": [
+    "S. Ramakrishnan",
+    "B. Freivogel"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-12-02",
+   "venue": "",
+   "arxiv": "2612.03421",
+   "doi": "",
+   "doctype": "article",
+   "ids": {
+    "inspire": 3236937,
+    "openalex": "W7242479958"
+   },
+   "sources": [
+    "inspire",
+    "openalex"
+   ],
+   "cites": [
+    "2024-09-01-cosmic-topology-iva",
+    "2026-03-12-quantum-signatures"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2612.03421",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "2 Dec 2026",
+   "id": "c4f5810b0dd",
+   "search": "observational effects of the s2 s2 saddle s. ramakrishnan b. freivogel  ",
+   "checks": {
+    "2024-09-01-cosmic-topology-iva": "ref",
+    "2026-03-12-quantum-signatures": "ref"
+   },
+   "verified": [
+    "2024-09-01-cosmic-topology-iva",
+    "2026-03-12-quantum-signatures"
+   ]
+  },
+  {
+   "title": "Small Models Think Better When They Reflect Polycontexturally",
+   "authors": [
+    "H. Sarhan",
+    "S. Hegelich",
+    "M. Shahrezaye",
+    "L. Schannen",
+    "M. Balk",
+    "E. Cambria",
+    "C. Montag"
+   ],
+   "n_authors": 7,
+   "collab": "",
+   "date": "2026-11-30",
+   "venue": "",
+   "arxiv": "2611.41253",
+   "doi": "",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7242004026"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2611.41253",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "30 Nov 2026",
+   "id": "c0f255b67bf",
+   "search": "small models think better when they reflect polycontexturally h. sarhan s. hegelich m. shahrezaye l. schannen m. balk e. cambria c. montag  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "ref"
+   },
+   "verified": [
+    "2026-08-04-test-time-scaling"
+   ]
+  },
+  {
+   "title": "Generalist vs. Specialist Vision Models for Building Attributes: A Cross-Region Evaluation with Time-Checked Labels",
+   "authors": [
+    "S. M. Noorani",
+    "K. S. Ochoa"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-11-28",
+   "venue": "",
+   "arxiv": "2611.38962",
+   "doi": "",
+   "doctype": "preprint",
+   "ids": {
+    "s2": "6ff268cdabe978e383f18c9133494d0cd8b993da",
+    "openalex": "W7241957733"
+   },
+   "sources": [
+    "s2",
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2611.38962",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "28 Nov 2026",
+   "id": "ce467b911d5",
+   "search": "generalist vs. specialist vision models for building attributes: a cross-region evaluation with time-checked labels s. m. noorani k. s. ochoa  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "ref"
+   },
+   "verified": [
+    "2026-08-04-test-time-scaling"
+   ]
+  },
   {
    "title": "On the subtleties of statistical isotropy in cosmic topology",
    "authors": [
@@ -2539,7 +2660,7 @@
    ]
   },
   {
-   "title": "Quantum Signatures of Cosmic Topology: How Casimir Backreaction Transmits Isotropy Violation",
+   "title": "Quantum signatures of cosmic topology: How Casimir backreaction transmits isotropy violation",
    "authors": [
     "A. Negro",
     "K. Hinterbichler",
@@ -2555,7 +2676,7 @@
    "n_authors": 20,
    "collab": "COMPACT",
    "date": "2026-03-12",
-   "venue": "Physical Review D",
+   "venue": "Phys.Rev.D 114 L121701 (2026)",
    "arxiv": "2603.12319",
    "doi": "10.1103/2tf7-9p21",
    "doctype": "article",
@@ -2575,7 +2696,7 @@
     "2025-08-01-cosmic-topology-iiib",
     "2026-02-15-cosmic-topology-iic",
     "2026-07-01-cosmic-topology-iib",
-    "2026-08-01-topology-of-the-universe"
+    "2026-08-25-cosmic-topology-va"
    ],
    "year": "2026",
    "url": "https://arxiv.org/abs/2603.12319",
@@ -2586,25 +2707,26 @@
     "2025-08-01-cosmic-topology-iiib",
     "2026-02-15-cosmic-topology-iic",
     "2026-07-01-cosmic-topology-iib",
-    "2026-08-01-topology-of-the-universe"
+    "2026-08-25-cosmic-topology-va"
    ],
    "date_display": "12 Mar 2026",
    "id": "ca6f8067d86",
-   "search": "quantum signatures of cosmic topology: how casimir backreaction transmits isotropy violation a. negro k. hinterbichler g. d. starkman y. akrami s. anselmi j. carron duque m. martin barandiaran t. s. pereira g. alestas c. j. copi compact physical review d",
+   "search": "quantum signatures of cosmic topology: how casimir backreaction transmits isotropy violation a. negro k. hinterbichler g. d. starkman y. akrami s. anselmi j. carron duque m. martin barandiaran t. s. pereira g. alestas c. j. copi compact phys.rev.d 114 l121701 (2026)",
    "checks": {
     "2024-11-01-cosmic-topology-iiia": "ref",
     "2025-01-01-cosmic-topology-ic": "ref",
     "2025-08-01-cosmic-topology-iiib": "ref",
     "2026-02-15-cosmic-topology-iic": "ref",
     "2026-07-01-cosmic-topology-iib": "ref",
-    "2026-08-01-topology-of-the-universe": "inspire"
+    "2026-08-25-cosmic-topology-va": "ref"
    },
    "verified": [
     "2024-11-01-cosmic-topology-iiia",
     "2025-01-01-cosmic-topology-ic",
     "2025-08-01-cosmic-topology-iiib",
     "2026-02-15-cosmic-topology-iic",
-    "2026-07-01-cosmic-topology-iib"
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-25-cosmic-topology-va"
    ]
   },
   {
@@ -2681,23 +2803,25 @@
    "date": "2026-02-17",
    "venue": "Thesis",
    "arxiv": "",
-   "doi": "",
+   "doi": "10.15168/11572_474818",
    "doctype": "thesis",
    "ids": {
-    "inspire": 3132215
+    "inspire": 3132215,
+    "openalex": "W7147302267"
    },
    "sources": [
-    "inspire"
+    "inspire",
+    "openalex"
    ],
    "cites": [
     "2024-11-01-cosmic-topology-iiia"
    ],
    "year": "2026",
-   "url": "https://inspirehep.net/literature/3132215",
+   "url": "https://doi.org/10.15168/11572_474818",
    "self_own": false,
    "self_for": [],
    "date_display": "17 Feb 2026",
-   "id": "c14ec1e5ae5",
+   "id": "c92344e759c",
    "search": "constraining physics beyond cdm through the cosmic microwave background and the large scale structure of the universe s. s. sirletti  thesis",
    "checks": {
     "2024-11-01-cosmic-topology-iiia": "manual"
@@ -3092,7 +3216,7 @@
    "n_authors": 7,
    "collab": "",
    "date": "2025-10-14",
-   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "venue": "Conference on Empirical Methods in Natural Language Processing",
    "arxiv": "2510.12680",
    "doi": "10.18653/2026.emnlp-main.151",
    "doctype": "conference-paper",
@@ -3115,7 +3239,7 @@
    ],
    "date_display": "14 Oct 2025",
    "id": "cc371cca311",
-   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x.-x. long d. ganguly q.-f. wang v. chaudhary x.-t. han  conference on empirical methods in natural language processing (emnlp)",
+   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x.-x. long d. ganguly q.-f. wang v. chaudhary x.-t. han  conference on empirical methods in natural language processing",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -3312,7 +3436,8 @@
    "cites": [
     "2024-09-01-cosmic-topology-iva",
     "2024-11-01-cosmic-topology-iiia",
-    "2025-01-01-cosmic-topology-ic"
+    "2025-01-01-cosmic-topology-ic",
+    "2026-07-01-cosmic-topology-iib"
    ],
    "year": "2025",
    "url": "https://arxiv.org/abs/2503.08671",
@@ -3320,7 +3445,8 @@
    "self_for": [
     "2024-09-01-cosmic-topology-iva",
     "2024-11-01-cosmic-topology-iiia",
-    "2025-01-01-cosmic-topology-ic"
+    "2025-01-01-cosmic-topology-ic",
+    "2026-07-01-cosmic-topology-iib"
    ],
    "date_display": "11 Mar 2025",
    "id": "c5c697882c1",
@@ -3328,12 +3454,14 @@
    "checks": {
     "2024-09-01-cosmic-topology-iva": "ref",
     "2024-11-01-cosmic-topology-iiia": "ref",
-    "2025-01-01-cosmic-topology-ic": "ref"
+    "2025-01-01-cosmic-topology-ic": "ref",
+    "2026-07-01-cosmic-topology-iib": "ref"
    },
    "verified": [
     "2024-09-01-cosmic-topology-iva",
     "2024-11-01-cosmic-topology-iiia",
-    "2025-01-01-cosmic-topology-ic"
+    "2025-01-01-cosmic-topology-ic",
+    "2026-07-01-cosmic-topology-iib"
    ]
   },
   {
@@ -3686,6 +3814,39 @@
    "search": "towards evaluating agentic large language models in digital system design p. link  ",
    "checks": {
     "2026-02-01-dont-pass-k": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Toward the Origin of the Observable Universe: A Pre-Axiomatic Theory of the Unified Generative Whole, the Structure of the World, the Regimes of Complex Systems, and the Conditions of Possibility of the Cosmological Branch of Observable Reality",
+   "authors": [
+    "A. Petina"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-03-21",
+   "venue": "PhilPapers (PhilPapers Foundation)",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.19141030",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7139968511"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.19141030",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "21 Mar 2026",
+   "id": "cb73725fa4d",
+   "search": "toward the origin of the observable universe: a pre-axiomatic theory of the unified generative whole, the structure of the world, the regimes of complex systems, and the conditions of possibility of the cosmological branch of observable reality a. petina  philpapers (philpapers foundation)",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed"
    },
    "verified": []
   },
