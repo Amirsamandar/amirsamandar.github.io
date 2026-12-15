@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "summary": {
-  "citing_papers": 74,
+  "citing_papers": 75,
   "citing_papers_noself": 52,
-  "citations": 154,
+  "citations": 159,
   "citations_noself": 80,
-  "verified": 150,
-  "h_index": 8,
+  "verified": 155,
+  "h_index": 9,
   "papers_cited": 13,
-  "unconfirmed": 9,
+  "unconfirmed": 14,
   "rejected": 1
  },
  "sources": [
@@ -17,8 +17,8 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-07",
-   "links": 105
+   "as_of": "2026-12-15",
+   "links": 110
   },
   {
    "id": "ads",
@@ -32,23 +32,23 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "2 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-12-07",
-   "links": 115
+   "note": "7 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-12-15",
+   "links": 121
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-07",
-   "links": 156
+   "as_of": "2026-12-15",
+   "links": 165
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "ok",
-   "note": "",
+   "status": "error",
+   "note": "last run failed (HTTPError); showing previous data",
    "as_of": "2026-12-07",
    "links": 0
   }
@@ -61,22 +61,21 @@
    "doi": "10.1088/1475-7516/2024/09/057",
    "ids": {
     "inspire": 2773433,
-    "s2": "1fa5768dfe6af20fcb0866b4533e0b16ca03c826",
     "openalex": [
      "W4393905685"
     ]
    },
    "counts": {
-    "inspire": 16,
+    "inspire": 17,
     "ads": null,
     "s2": 14,
-    "openalex": 17,
+    "openalex": 19,
     "scholar": 19
    },
-   "total": 17,
+   "total": 18,
    "total_noself": 8,
-   "verified": 17,
-   "unconfirmed": 1
+   "verified": 18,
+   "unconfirmed": 2
   },
   {
    "slug": "2024-11-01-cosmic-topology-iiia",
@@ -94,13 +93,13 @@
     "inspire": 24,
     "ads": null,
     "s2": 16,
-    "openalex": 23,
+    "openalex": 24,
     "scholar": 28
    },
    "total": 24,
    "total_noself": 14,
    "verified": 23,
-   "unconfirmed": 0
+   "unconfirmed": 1
   },
   {
    "slug": "2025-01-01-cosmic-topology-ic",
@@ -118,13 +117,13 @@
     "inspire": 11,
     "ads": null,
     "s2": 8,
-    "openalex": 12,
+    "openalex": 14,
     "scholar": 16
    },
    "total": 11,
    "total_noself": 4,
    "verified": 11,
-   "unconfirmed": 2
+   "unconfirmed": 3
   },
   {
    "slug": "2025-08-01-cosmic-topology-iiib",
@@ -142,13 +141,13 @@
     "inspire": 16,
     "ads": null,
     "s2": 11,
-    "openalex": 16,
+    "openalex": 17,
     "scholar": 11
    },
    "total": 16,
    "total_noself": 7,
    "verified": 16,
-   "unconfirmed": 0
+   "unconfirmed": 1
   },
   {
    "slug": "2026-02-01-dont-pass-k",
@@ -180,7 +179,6 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
-    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -189,7 +187,7 @@
     "inspire": 7,
     "ads": null,
     "s2": 6,
-    "openalex": 8,
+    "openalex": 9,
     "scholar": 0
    },
    "total": 8,
@@ -213,13 +211,13 @@
     "inspire": 9,
     "ads": null,
     "s2": 8,
-    "openalex": 10,
+    "openalex": 11,
     "scholar": 4
    },
    "total": 10,
    "total_noself": 5,
    "verified": 9,
-   "unconfirmed": 0
+   "unconfirmed": 1
   },
   {
    "slug": "2026-07-01-cosmic-topology-iib",
@@ -233,15 +231,15 @@
     ]
    },
    "counts": {
-    "inspire": 10,
+    "inspire": 11,
     "ads": null,
     "s2": 6,
     "openalex": 13,
     "scholar": 11
    },
-   "total": 13,
+   "total": 14,
    "total_noself": 3,
-   "verified": 13,
+   "verified": 14,
    "unconfirmed": 0
   },
   {
@@ -251,21 +249,20 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
-    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
    },
    "counts": {
-    "inspire": 6,
+    "inspire": 7,
     "ads": null,
     "s2": 0,
-    "openalex": 8,
+    "openalex": 9,
     "scholar": 7
    },
-   "total": 8,
+   "total": 9,
    "total_noself": 6,
-   "verified": 8,
+   "verified": 9,
    "unconfirmed": 0
   },
   {
@@ -274,7 +271,6 @@
    "arxiv": "2608.04001",
    "doi": "",
    "ids": {
-    "s2": "0aea282a4a5eb147744d0aae66de6aed9f2179e6",
     "openalex": [
      "W7172492764"
     ]
@@ -298,7 +294,6 @@
    "doi": "",
    "ids": {
     "inspire": 3196213,
-    "s2": "19f2e49d1ed3677dee4400ea99765520cd61c2cf",
     "openalex": [
      "W7204454093"
     ]
@@ -328,15 +323,15 @@
     ]
    },
    "counts": {
-    "inspire": 2,
+    "inspire": 3,
     "ads": null,
     "s2": 1,
-    "openalex": 2,
+    "openalex": 3,
     "scholar": 1
    },
-   "total": 2,
+   "total": 3,
    "total_noself": 1,
-   "verified": 2,
+   "verified": 3,
    "unconfirmed": 0
   },
   {
@@ -351,19 +346,75 @@
     ]
    },
    "counts": {
-    "inspire": 0,
+    "inspire": 1,
     "ads": null,
     "s2": 1,
-    "openalex": 1,
+    "openalex": 2,
     "scholar": 0
    },
-   "total": 2,
+   "total": 3,
    "total_noself": 0,
-   "verified": 2,
+   "verified": 3,
    "unconfirmed": 0
   }
  ],
  "citing": [
+  {
+   "title": "Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic",
+   "authors": [
+    "Ó. M. Bardón",
+    "J. Carrón Duque"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-12-10",
+   "venue": "",
+   "arxiv": "2612.17108",
+   "doi": "",
+   "doctype": "article",
+   "ids": {
+    "inspire": 3241119,
+    "openalex": "W7250368965"
+   },
+   "sources": [
+    "inspire",
+    "openalex"
+   ],
+   "cites": [
+    "2024-09-01-cosmic-topology-iva",
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-01-topology-of-the-universe",
+    "2026-10-01-cosmic-topology-iid",
+    "2026-10-12-beyond-kl-divergence"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2612.17108",
+   "self_own": false,
+   "self_for": [
+    "2024-09-01-cosmic-topology-iva",
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-01-topology-of-the-universe",
+    "2026-10-01-cosmic-topology-iid",
+    "2026-10-12-beyond-kl-divergence"
+   ],
+   "date_display": "10 Dec 2026",
+   "id": "c62a7d550f3",
+   "search": "testing statistical isotropy in the cosmic microwave background with agnnostic o. m. bardon j. carron duque  ",
+   "checks": {
+    "2024-09-01-cosmic-topology-iva": "ref",
+    "2026-07-01-cosmic-topology-iib": "ref",
+    "2026-08-01-topology-of-the-universe": "ref",
+    "2026-10-01-cosmic-topology-iid": "ref",
+    "2026-10-12-beyond-kl-divergence": "ref"
+   },
+   "verified": [
+    "2024-09-01-cosmic-topology-iva",
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-01-topology-of-the-universe",
+    "2026-10-01-cosmic-topology-iid",
+    "2026-10-12-beyond-kl-divergence"
+   ]
+  },
   {
    "title": "Observational effects of the S2× S2 saddle",
    "authors": [
@@ -708,11 +759,11 @@
     "D. Ganguly",
     "V. Singh",
     "M. Hariri",
-    "W.-C. Chen",
-    "Y.-Y. Zhang",
+    "W. C. Chen",
+    "Y. Y. Zhang",
     "S. Wang",
     "W. Yang",
-    "C.-D. Song",
+    "C. D. Song",
     "A. Nemecek"
    ],
    "n_authors": 20,
@@ -741,7 +792,7 @@
    ],
    "date_display": "2 Nov 2026",
    "id": "ce49dfdd299",
-   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w.-c. chen y.-y. zhang s. wang w. yang c.-d. song a. nemecek  ",
+   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w. c. chen y. y. zhang s. wang w. yang c. d. song a. nemecek  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -752,10 +803,10 @@
   {
    "title": "From Apparent Search Gains to Selection Failures: Auditing Test-Time Inference in Structured Workflow Planning",
    "authors": [
-    "Z.-T. Chen",
-    "W.-F. Zhang",
+    "Z. T. Chen",
+    "W. F. Zhang",
     "K. Yin",
-    "Z.-Y. Wang",
+    "Z. Y. Wang",
     "A. Mostafavi",
     "J. Caverlee"
    ],
@@ -783,7 +834,7 @@
    "self_for": [],
    "date_display": "31 Oct 2026",
    "id": "cec3a389d5f",
-   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z.-t. chen w.-f. zhang k. yin z.-y. wang a. mostafavi j. caverlee  ",
+   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z. t. chen w. f. zhang k. yin z. y. wang a. mostafavi j. caverlee  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1033,16 +1084,16 @@
   {
    "title": "Collaborative Learning and Reasoning over Model Slices",
    "authors": [
-    "Y.-H. Wang",
-    "R.-D. Yang",
-    "Z.-H. Bao",
-    "Q.-R. Zhang",
-    "H.-T. Li",
+    "Y. H. Wang",
+    "R. D. Yang",
+    "Z. H. Bao",
+    "Q. R. Zhang",
+    "H. T. Li",
     "Y. Zheng",
-    "L.-N. Wu",
-    "J.-R. Fan",
-    "S.-Y. Yao",
-    "Y.-H. Li"
+    "L. N. Wu",
+    "J. R. Fan",
+    "S. Y. Yao",
+    "Y. H. Li"
    ],
    "n_authors": 12,
    "collab": "",
@@ -1068,7 +1119,7 @@
    "self_for": [],
    "date_display": "9 Oct 2026",
    "id": "ca313d8df36",
-   "search": "collaborative learning and reasoning over model slices y.-h. wang r.-d. yang z.-h. bao q.-r. zhang h.-t. li y. zheng l.-n. wu j.-r. fan s.-y. yao y.-h. li  ",
+   "search": "collaborative learning and reasoning over model slices y. h. wang r. d. yang z. h. bao q. r. zhang h. t. li y. zheng l. n. wu j. r. fan s. y. yao y. h. li  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1201,9 +1252,9 @@
   {
    "title": "Adaptive Power Sampling for LLM Reasoning",
    "authors": [
-    "B.-N. Xiao",
-    "C.-H. Yang",
-    "B.-C. Li",
+    "B. N. Xiao",
+    "C. H. Yang",
+    "B. C. Li",
     "W. Ni",
     "X. Wang"
    ],
@@ -1231,7 +1282,7 @@
    "self_for": [],
    "date_display": "6 Oct 2026",
    "id": "cfec836fc17",
-   "search": "adaptive power sampling for llm reasoning b.-n. xiao c.-h. yang b.-c. li w. ni x. wang  ",
+   "search": "adaptive power sampling for llm reasoning b. n. xiao c. h. yang b. c. li w. ni x. wang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1286,11 +1337,11 @@
   {
    "title": "Budget Boundary Effects in Test-Time Mathematical Reasoning",
    "authors": [
-    "G.-L. Zhang",
-    "Z.-Q. Tan",
-    "W.-L. Guo",
+    "G. L. Zhang",
+    "Z. Q. Tan",
+    "W. L. Guo",
     "K. Zhao",
-    "H.-Y. Yang",
+    "H. Y. Yang",
     "M. Luo",
     "Q. Ning",
     "F. Yang"
@@ -1319,7 +1370,7 @@
    "self_for": [],
    "date_display": "30 Sep 2026",
    "id": "c6436c246d5",
-   "search": "budget boundary effects in test-time mathematical reasoning g.-l. zhang z.-q. tan w.-l. guo k. zhao h.-y. yang m. luo q. ning f. yang  ",
+   "search": "budget boundary effects in test-time mathematical reasoning g. l. zhang z. q. tan w. l. guo k. zhao h. y. yang m. luo q. ning f. yang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1722,9 +1773,9 @@
    "title": "Recursive Agentic Reasoning",
    "authors": [
     "S. Zhang",
-    "X.-M. Wu",
-    "X.-Y. Wu",
-    "J.-Y. Xie"
+    "X. M. Wu",
+    "X. Y. Wu",
+    "J. Y. Xie"
    ],
    "n_authors": 4,
    "collab": "",
@@ -1750,7 +1801,7 @@
    "self_for": [],
    "date_display": "25 Aug 2026",
    "id": "c842f253301",
-   "search": "recursive agentic reasoning s. zhang x.-m. wu x.-y. wu j.-y. xie  ",
+   "search": "recursive agentic reasoning s. zhang x. m. wu x. y. wu j. y. xie  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1920,7 +1971,7 @@
     "A. Tahmasivand",
     "H. Alsyouri",
     "S. Al-Sayouri",
-    "C.-Z. Fang",
+    "C. Z. Fang",
     "I. Alouani",
     "K. N. Khasawneh"
    ],
@@ -1948,7 +1999,7 @@
    "self_for": [],
    "date_display": "20 Aug 2026",
    "id": "ca64db3465d",
-   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c.-z. fang i. alouani k. n. khasawneh  ",
+   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c. z. fang i. alouani k. n. khasawneh  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -2349,11 +2400,11 @@
     "C. Ma",
     "D. Ganguly",
     "V. Singh",
-    "C.-D. Song",
-    "X.-P. Li",
-    "X.-X. Long",
+    "C. D. Song",
+    "X. P. Li",
+    "X. X. Long",
     "V. Chaudhary",
-    "X.-T. Han"
+    "X. T. Han"
    ],
    "n_authors": 10,
    "collab": "",
@@ -2379,7 +2430,7 @@
    ],
    "date_display": "29 Apr 2026",
    "id": "c3005dab0bb",
-   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c.-d. song x.-p. li x.-x. long v. chaudhary x.-t. han  ",
+   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c. d. song x. p. li x. x. long v. chaudhary x. t. han  ",
    "checks": {
     "2026-08-04-test-time-scaling": "ref"
    },
@@ -3207,11 +3258,11 @@
    "authors": [
     "S. Wang",
     "W. Yang",
-    "X.-X. Long",
+    "X. X. Long",
     "D. Ganguly",
-    "Q.-F. Wang",
+    "Q. F. Wang",
     "V. Chaudhary",
-    "X.-T. Han"
+    "X. T. Han"
    ],
    "n_authors": 7,
    "collab": "",
@@ -3239,7 +3290,7 @@
    ],
    "date_display": "14 Oct 2025",
    "id": "cc371cca311",
-   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x.-x. long d. ganguly q.-f. wang v. chaudhary x.-t. han  conference on empirical methods in natural language processing",
+   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x. x. long d. ganguly q. f. wang v. chaudhary x. t. han  conference on empirical methods in natural language processing",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -3745,6 +3796,47 @@
  ],
  "unconfirmed": [
   {
+   "title": "Physics Beyond ΛCDM from observational signatures of dark energy, gravity, and cosmic topology",
+   "authors": [
+    "Ε.-Α. Παρασκευάς"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-01",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.12681/eadd/63274",
+   "doctype": "dissertation",
+   "ids": {
+    "openalex": "W7247607957"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-09-01-cosmic-topology-iva",
+    "2024-11-01-cosmic-topology-iiia",
+    "2025-01-01-cosmic-topology-ic",
+    "2025-08-01-cosmic-topology-iiib",
+    "2026-03-12-quantum-signatures"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.12681/eadd/63274",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "1 Nov 2026",
+   "id": "c78db9bd471",
+   "search": "physics beyond cdm from observational signatures of dark energy, gravity, and cosmic topology .-.   ",
+   "checks": {
+    "2024-09-01-cosmic-topology-iva": "unconfirmed",
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed",
+    "2025-01-01-cosmic-topology-ic": "unconfirmed",
+    "2025-08-01-cosmic-topology-iiib": "unconfirmed",
+    "2026-03-12-quantum-signatures": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "Machine Learning Stacking Ensemble for Condition Assessment of Power Cable Networks",
    "authors": [
     "M. Mohammadagha",
@@ -3785,6 +3877,39 @@
    "verified": []
   },
   {
+   "title": "Generative Calculus II: Capability Attribution Under Augmentation Whole-Envelope Interaction Accounting for Resources, Information, Interfaces, and Rules",
+   "authors": [
+    "M. A. K. Akhtar"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-09-08",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.2139/ssrn.7434745",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7211948653"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.2139/ssrn.7434745",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "8 Sep 2026",
+   "id": "cf7012e292f",
+   "search": "generative calculus ii: capability attribution under augmentation whole-envelope interaction accounting for resources, information, interfaces, and rules m. a. k. akhtar  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "Towards Evaluating Agentic Large Language Models in Digital System Design",
    "authors": [
     "P. Link"
@@ -3818,6 +3943,42 @@
    "verified": []
   },
   {
+   "title": "Conditional Reconstruction of a Quasi-Local Observable Domain within Compact S³ Geometry",
+   "authors": [
+    "B. Batenin",
+    "A. Preece"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-06-06",
+   "venue": "PhilPapers (PhilPapers Foundation)",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20570761",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7214511378"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic",
+    "2026-02-15-cosmic-topology-iic"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20570761",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "6 Jun 2026",
+   "id": "cd802e09be1",
+   "search": "conditional reconstruction of a quasi-local observable domain within compact s3 geometry b. batenin a. preece  philpapers (philpapers foundation)",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed",
+    "2026-02-15-cosmic-topology-iic": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "Toward the Origin of the Observable Universe: A Pre-Axiomatic Theory of the Unified Generative Whole, the Structure of the World, the Regimes of Complex Systems, and the Conditions of Possibility of the Cosmological Branch of Observable Reality",
    "authors": [
     "A. Petina"
@@ -3847,39 +4008,6 @@
    "search": "toward the origin of the observable universe: a pre-axiomatic theory of the unified generative whole, the structure of the world, the regimes of complex systems, and the conditions of possibility of the cosmological branch of observable reality a. petina  philpapers (philpapers foundation)",
    "checks": {
     "2025-01-01-cosmic-topology-ic": "unconfirmed"
-   },
-   "verified": []
-  },
-  {
-   "title": "Generative Calculus II: Capability Attribution Under Augmentation Whole-Envelope Interaction Accounting for Resources, Information, Interfaces, and Rules",
-   "authors": [
-    "M. A. K. Akhtar"
-   ],
-   "n_authors": 1,
-   "collab": "",
-   "date": "2026-01-01",
-   "venue": "",
-   "arxiv": "",
-   "doi": "10.2139/ssrn.7434745",
-   "doctype": "preprint",
-   "ids": {
-    "openalex": "W7211989060"
-   },
-   "sources": [
-    "openalex"
-   ],
-   "cites": [
-    "2026-08-04-test-time-scaling"
-   ],
-   "year": "2026",
-   "url": "https://doi.org/10.2139/ssrn.7434745",
-   "self_own": false,
-   "self_for": [],
-   "date_display": "1 Jan 2026",
-   "id": "cf7012e292f",
-   "search": "generative calculus ii: capability attribution under augmentation whole-envelope interaction accounting for resources, information, interfaces, and rules m. a. k. akhtar  ",
-   "checks": {
-    "2026-08-04-test-time-scaling": "unconfirmed"
    },
    "verified": []
   },
@@ -3980,42 +4108,6 @@
    "search": "extrapolation is an assumption: sharp limits for pass@k forecasting p. dewasurendra  ",
    "checks": {
     "2026-02-01-dont-pass-k": "unconfirmed"
-   },
-   "verified": []
-  },
-  {
-   "title": "Conditional Reconstruction of a Quasi-Local Observable Domain within Compact S³ Geometry",
-   "authors": [
-    "A. Preece",
-    "B. Batenin"
-   ],
-   "n_authors": 2,
-   "collab": "",
-   "date": "",
-   "venue": "PhilPapers (PhilPapers Foundation)",
-   "arxiv": "",
-   "doi": "",
-   "doctype": "article",
-   "ids": {
-    "openalex": "W7214511378"
-   },
-   "sources": [
-    "openalex"
-   ],
-   "cites": [
-    "2025-01-01-cosmic-topology-ic",
-    "2026-02-15-cosmic-topology-iic"
-   ],
-   "year": "",
-   "url": "https://openalex.org/W7214511378",
-   "self_own": false,
-   "self_for": [],
-   "date_display": "",
-   "id": "ca40e934184",
-   "search": "conditional reconstruction of a quasi-local observable domain within compact s3 geometry a. preece b. batenin  philpapers (philpapers foundation)",
-   "checks": {
-    "2025-01-01-cosmic-topology-ic": "unconfirmed",
-    "2026-02-15-cosmic-topology-iic": "unconfirmed"
    },
    "verified": []
   }
