@@ -21,6 +21,8 @@ description: "Papers citing the work of Amirhossein Samandar, collected from INS
       <div class="board__stat"><dt>Citations</dt><dd>{{ cd.summary.citations }}</dd></div>
       <div class="board__stat"><dt>Excluding self-citations</dt><dd>{{ cd.summary.citations_noself }}</dd></div>
       <div class="board__stat"><dt>h-index</dt><dd>{{ cd.summary.h_index }}</dd></div>
+      {%- include metrics-data.html %}
+      <div class="board__stat"><dt>i10-index</dt><dd>{{ metric_i10 }}</dd></div>
     </dl>
     <p class="board__source">All databases combined and deduplicated · updated {{ cd.updated | date: "%-d %B %Y" }}</p>
   </section>

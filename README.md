@@ -80,6 +80,7 @@ scripts/                    citation and metrics updaters, background generator
 | Menu | `_data/navigation.yml` |
 | Colors and fonts | `assets/css/custom.scss` |
 | CV PDF | replace `files/Samandar_CV.pdf` |
+| Publication list PDF | replace `files/Samandar_Publications.pdf` |
 
 Set `show_todos: true` in `_config.yml` to see unresolved placeholders highlighted on the pages.
 
@@ -87,8 +88,8 @@ Set `show_todos: true` in `_config.yml` to see unresolved placeholders highlight
 
 Two GitHub Actions keep the numbers current without manual work:
 
-- **Update citations** (`update_citations.yml`) runs every Monday, whenever a publication changes, and on demand. It collects citing papers from INSPIRE-HEP, Semantic Scholar, OpenAlex, NASA ADS and Google Scholar, removes duplicates, flags self-citations, and commits `_data/citations.json`.
-- **Update citation metrics** (`update_scholar_metrics.yml`) refreshes the citation count, h-index and i10-index from Google Scholar every Monday.
+- **Update citations** (`update_citations.yml`) runs every day, whenever a publication changes, and on demand. It collects citing papers from INSPIRE-HEP, Semantic Scholar, OpenAlex, NASA ADS and Google Scholar, removes duplicates, flags self-citations, and commits `_data/citations.json` when anything changed. The citation count, h-index and i10-index on the homepage and publications page are computed from this file (`_includes/metrics-data.html`), so they refresh with every run.
+- **Update citation metrics** (`update_scholar_metrics.yml`) refreshes the Google Scholar figures in `_data/profile.yml` every Monday. The site uses them only as a fallback. Google Scholar usually blocks GitHub's runners, so this needs `SERPAPI_KEY` or a local run (`python scripts/update_scholar_metrics.py`).
 
 Optional repository secrets (*Settings → Secrets and variables → Actions*) switch on more sources:
 

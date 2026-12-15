@@ -20,8 +20,10 @@ tagline: "Cosmology · statistical inference · probabilistic machine learning �
 advisor: "Glenn D. Starkman"
 coadvisor: "Craig J. Copi"
 
-# Degree timing. Source: supplied CV (16 January 2027, expected).
+# Degree timing. Source: CV of Dec 2026 (defended 16 November 2026;
+# conferral expected 16 January 2027).
 phd_start: "Aug 2023"
+phd_defended: "16 November 2026"
 phd_expected: "January 2027"
 phd_expected_long: "16 January 2027 (expected)"
 phd_expected_iso: "2027-01-16"
@@ -34,6 +36,7 @@ availability: "Seeking postdoctoral positions starting 2027"
 cv_pdf: "/files/Samandar_CV.pdf"
 statement_pdf: "/files/Samandar_Research_Statement.pdf"
 statement_available: false
+publications_pdf: "/files/Samandar_Publications.pdf"
 
 # Profile links (also used as schema.org sameAs).
 links:
@@ -50,17 +53,18 @@ links:
   - name: "ResearchGate"
     url: "https://www.researchgate.net/profile/Amirhossein-Samandar"
 
-# Citation metrics: rendered only through _includes/metrics.html so the same
-# figure appears everywhere. Leave values empty until verified.
+# Google Scholar citation metrics, refreshed by scripts/update_scholar_metrics.py.
+# The site shows the merged figures from _data/citations.json (updated daily)
+# and falls back to these only if that file is missing. See
+# _includes/metrics-data.html.
 metrics:
-  citations: "126"
-  h_index: "7"
+  citations: "142"
+  h_index: "8"
   i10_index: "7"
   source: "Google Scholar"
-  as_of: "25 November 2026"
+  as_of: "15 December 2026"
 
-# Mentoring. The brief and the CV disagree on these, so no count or
-# start date is published until confirmed. Fill both fields to show them.
+# Mentoring. Start date from the CV of Dec 2026. Leave count empty to omit it.
 mentoring:
-  count: ""         # brief: "seven"; CV: "several"
-  since: ""         # brief: "2025"; CV: "May 2026"
+  count: ""
+  since: "May 2026"

@@ -1,0 +1,36 @@
+{%- comment -%}
+  Resolves the citation metrics shown on the site. Sets (page scope):
+    metric_citations, metric_h, metric_i10, metric_source, metric_as_of,
+    metric_link, metric_link_label
+  Primary source: _data/citations.json, the merged and verified citation
+  database refreshed daily by the "Update citations" workflow (the same
+  numbers as the /citations/ page). Fallback: the Google Scholar figures in
+  _data/profile.yml (metrics:), used only when the merged data is missing.
+{%- endcomment -%}
+{%- assign cd = site.data.citations -%}
+{%- assign pm = site.data.profile.metrics -%}
+{%- if cd and cd.summary and cd.summary.citations > 0 -%}
+  {%- assign metric_citations = cd.summary.citations -%}
+  {%- assign metric_h = cd.summary.h_index -%}
+  {%- if cd.summary.i10_index -%}
+    {%- assign metric_i10 = cd.summary.i10_index -%}
+  {%- else -%}
+    {%- assign metric_i10 = 0 -%}
+    {%- for cp in cd.papers -%}{%- if cp.total >= 10 -%}{%- assign metric_i10 = metric_i10 | plus: 1 -%}{%- endif -%}{%- endfor -%}
+  {%- endif -%}
+  {%- assign metric_source = "All databases combined and verified" -%}
+  {%- assign metric_as_of = cd.updated | date: "%-d %B %Y" -%}
+  {%- assign metric_link = "/citations/" | relative_url -%}
+  {%- assign metric_link_label = "See every citing paper" -%}
+{%- elsif pm.citations and pm.citations != "" -%}
+  {%- assign scholar = site.data.profile.links | where: "name", "Google Scholar" | first -%}
+  {%- assign metric_citations = pm.citations -%}
+  {%- assign metric_h = pm.h_index -%}
+  {%- assign metric_i10 = pm.i10_index -%}
+  {%- assign metric_source = pm.source -%}
+  {%- assign metric_as_of = pm.as_of -%}
+  {%- assign metric_link = scholar.url -%}
+  {%- assign metric_link_label = "View profile" -%}
+{%- else -%}
+  {%- assign metric_citations = "" -%}
+{%- endif -%}

@@ -1,6 +1,17 @@
 # Reverse chronological. Keep the precision you actually know:
 #   precision: day | month | year
 # Items known only to the year are listed after dated items of that year.
+- date: 2026-12-14
+  precision: day
+  text: "Posted “Can we see the end-of-the-world?”, written with the undergraduate researchers I supervise; I am the corresponding author."
+  link: "/publication/2026-12-14-end-of-the-world"
+  link_label: "arXiv:2612.22846"
+- date: 2026-12-01
+  precision: month
+  text: "Research visits to IFT UAM-CSIC in Madrid (host: Yashar Akrami) and IFCA in Santander (host: Enrique Martínez-González, LiteBIRD)."
+- date: 2026-11-16
+  precision: day
+  text: "Defended my Ph.D. thesis on cosmic topology and its signatures in CMB temperature and polarization. Degree conferral expected 16 January 2027."
 - date: 2026-11-25
   precision: day
   text: "Google Scholar citations in 2026 alone passed 100, a new record for a single year."

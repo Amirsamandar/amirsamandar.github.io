@@ -8,6 +8,7 @@ layout: scholar
   <p class="pub__badges">
     {%- include position-badge.html position=p.position -%}
     {%- if p.lead %}<span class="badge badge--lead">Lead author</span>{% endif -%}
+    {%- if p.corresponding %}<span class="badge badge--lead">Corresponding author</span>{% endif -%}
     {%- case p.status -%}
       {%- when "published" %}<span class="badge badge--status">Published</span>
       {%- when "accepted" %}<span class="badge badge--status">Accepted</span>

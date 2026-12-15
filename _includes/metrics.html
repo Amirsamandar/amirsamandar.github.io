@@ -1,14 +1,13 @@
 {%- comment -%}
-  The ONLY place citation metrics are rendered. Values live in _data/profile.yml.
+  Inline citation sentence (CV page). Same numbers as metrics-board.html.
 {%- endcomment -%}
-{%- assign m = site.data.profile.metrics -%}
+{%- include metrics-data.html -%}
 {%- assign scholar = site.data.profile.links | where: "name", "Google Scholar" | first -%}
 {%- assign inspire = site.data.profile.links | where: "name", "INSPIRE-HEP" | first -%}
 <span class="metrics">
-{%- if m.citations != "" and m.citations -%}
-{{ m.citations }} citations{% if m.h_index != "" and m.h_index %}, h-index {{ m.h_index }}{% endif %} ({{ m.source }}, as of {{ m.as_of }}).
+{%- if metric_citations != "" -%}
+{{ metric_citations }} citations{% if metric_h != nil and metric_h != "" %}, h-index {{ metric_h }}{% endif %}{% if metric_i10 != nil and metric_i10 != "" %}, i10-index {{ metric_i10 }}{% endif %} ({{ metric_source | downcase }}, as of {{ metric_as_of }}).
 {%- else -%}
 Citation record: <a href="{{ scholar.url }}">Google Scholar</a> · <a href="{{ inspire.url }}">INSPIRE-HEP</a>.
-{%- include todo.html note="citations and h-index from Google Scholar/INSPIRE, with source and date (set in _data/profile.yml)" -%}
 {%- endif -%}
 </span>

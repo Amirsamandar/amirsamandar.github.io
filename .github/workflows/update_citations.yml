@@ -4,8 +4,12 @@ name: Update citations
 # Scholar, OpenAlex, NASA ADS and Google Scholar, merges them, and commits
 # _data/citations.json (shown on /citations/ and on each publication page).
 #
-# Runs every Monday, whenever publications or the script change, and on
-# demand from the Actions tab ("Run workflow").
+# The same data drives the citation, h-index and i10-index figures on the
+# homepage and publications page, so those refresh with every run.
+#
+# Runs every day, whenever publications or the script change, and on
+# demand from the Actions tab ("Run workflow"). A run commits only when the
+# data changed.
 #
 # Optional repository secrets (Settings -> Secrets and variables -> Actions):
 #   ADS_TOKEN        NASA ADS API token (ui.adsabs.harvard.edu -> Settings -> API Token)
@@ -16,7 +20,7 @@ name: Update citations
 
 on:
   schedule:
-    - cron: "41 8 * * 1"   # Mondays 08:41 UTC
+    - cron: "41 8 * * *"   # every day 08:41 UTC
   push:
     branches: [master, main]
     paths:

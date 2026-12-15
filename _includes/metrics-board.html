@@ -1,22 +1,22 @@
 {%- comment -%}
-  Citation billboard. Values come from _data/profile.yml (metrics), the same
-  source as _includes/metrics.html. Renders nothing until citations are set.
+  Citation billboard (homepage, publications page). Numbers come from
+  _includes/metrics-data.html: the merged citation database first, then the
+  Google Scholar figures in _data/profile.yml as a fallback.
   Usage: {% include metrics-board.html %}
 {%- endcomment -%}
-{%- assign m = site.data.profile.metrics -%}
-{%- assign scholar = site.data.profile.links | where: "name", "Google Scholar" | first -%}
-{%- if m.citations and m.citations != "" -%}
+{%- include metrics-data.html -%}
+{%- if metric_citations != "" -%}
 <section class="board" aria-labelledby="board-title">
   <h2 id="board-title" class="visually-hidden">Citation metrics</h2>
   <dl class="board__stats">
-    <div class="board__stat"><dt>Citations</dt><dd>{{ m.citations }}</dd></div>
-    {%- if m.h_index and m.h_index != "" %}
-    <div class="board__stat"><dt>h-index</dt><dd>{{ m.h_index }}</dd></div>
+    <div class="board__stat"><dt>Citations</dt><dd>{{ metric_citations }}</dd></div>
+    {%- if metric_h != nil and metric_h != "" %}
+    <div class="board__stat"><dt>h-index</dt><dd>{{ metric_h }}</dd></div>
     {%- endif %}
-    {%- if m.i10_index and m.i10_index != "" %}
-    <div class="board__stat"><dt>i10-index</dt><dd>{{ m.i10_index }}</dd></div>
+    {%- if metric_i10 != nil and metric_i10 != "" %}
+    <div class="board__stat"><dt>i10-index</dt><dd>{{ metric_i10 }}</dd></div>
     {%- endif %}
   </dl>
-  <p class="board__source">{{ m.source }}, as of {{ m.as_of }} · <a href="{{ scholar.url }}">View profile</a></p>
+  <p class="board__source">{{ metric_source }}, as of {{ metric_as_of }} · <a href="{{ metric_link }}">{{ metric_link_label }}</a></p>
 </section>
 {%- endif -%}

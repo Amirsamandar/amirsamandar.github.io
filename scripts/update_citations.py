@@ -1342,6 +1342,7 @@ def main() -> int:
             "citations_noself": sum(x["total_noself"] for x in papers),
             "verified": sum(len(m["verified"]) for m in merged),
             "h_index": h_index(totals),
+            "i10_index": sum(1 for t in totals if t >= 10),
             "papers_cited": sum(1 for t in totals if t),
             "unconfirmed": sum(len(m["cites"]) for m in unconfirmed),
             "rejected": sum(len(m["cites"]) for m in rejected),

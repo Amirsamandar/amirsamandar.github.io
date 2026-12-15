@@ -71,8 +71,7 @@ projects:
 
   - id: sbi
     title: "Neural likelihood emulation and simulation-based inference"
-    dates: "Current"
-    dates_todo: "Start date conflict: the brief says 2025 – present; the CV says 2026 – present."
+    dates: "2026 – present"
     role: "Project lead"
     affiliation: "COMPACT Collaboration · CWRU"
     lead: "Learned inference that is checked: where does an approximation succeed, and where does it alter the inference?"

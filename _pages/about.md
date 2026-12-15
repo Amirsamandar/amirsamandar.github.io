@@ -19,7 +19,7 @@ redirect_from:
     <p class="hero__role">{{ profile.role }}, {{ profile.institution }}</p>
     <p class="hero__headline">{{ home.headline }}</p>
     <p class="hero__positioning">{{ home.positioning }}</p>
-    <p class="hero__availability"><span class="dot" aria-hidden="true"></span>{{ profile.availability }}. Ph.D. expected {{ profile.phd_expected }}.</p>
+    <p class="hero__availability"><span class="dot" aria-hidden="true"></span>{{ profile.availability }}. Ph.D. defended {{ profile.phd_defended }}; degree conferral expected {{ profile.phd_expected }}.</p>
     <ul class="actions" aria-label="Key documents and contact">
       <li><a class="btn btn--primary" href="{{ profile.cv_pdf | relative_url }}">CV <span class="btn__meta">PDF</span></a></li>
       {%- if profile.statement_available %}
@@ -144,7 +144,7 @@ redirect_from:
     <ul class="strip__list">
       <li><strong>COMPACT</strong> Collaboration member (cosmic topology).</li>
       <li><strong>LiteBIRD</strong> adjoint member: topology forecasts using E-mode polarization with temperature.</li>
-      <li><strong>Mentoring</strong>{% if profile.mentoring.count != "" %} {{ profile.mentoring.count }}{% endif %} undergraduate researchers one-on-one{% if profile.mentoring.since != "" %} since {{ profile.mentoring.since }}{% endif %}.{% include todo.html note="confirm mentoring count and start date: brief says seven, 2025–present; CV says several, May 2026–present" %}</li>
+      <li><strong>Mentoring</strong>{% if profile.mentoring.count != "" %} {{ profile.mentoring.count }}{% endif %} undergraduate researchers one-on-one{% if profile.mentoring.since != "" %} since {{ profile.mentoring.since }}{% endif %}. Their paper, <a href="https://arxiv.org/abs/2612.22846">“Can we see the end-of-the-world?”</a>, is on arXiv with me as corresponding author.</li>
       <li><strong>Art Walker Award</strong> for Outstanding Service, CWRU Physics (2026). References available on request.</li>
     </ul>
   </div>

@@ -12,7 +12,7 @@ redirect_from:
 <div class="wrap">
 
 <div class="cv-top">
-  <p class="lede">{{ profile.role }}, {{ profile.institution }}. Ph.D. expected {{ profile.phd_expected_long | replace: " (expected)", "" }}. {{ profile.availability }}.</p>
+  <p class="lede">{{ profile.role }}, {{ profile.institution }}. Ph.D. defended {{ profile.phd_defended }}; degree conferral expected {{ profile.phd_expected_long | replace: " (expected)", "" }}. {{ profile.availability }}.</p>
   <p><a class="btn btn--primary" href="{{ profile.cv_pdf | relative_url }}">Download full CV <span class="btn__meta">PDF</span></a></p>
   <p class="muted">This page summarizes the PDF CV. If the two ever differ, the PDF is the reference version.</p>
 </div>
@@ -22,7 +22,8 @@ redirect_from:
   <dl class="cv">
     <dt>{{ profile.phd_start }} – {{ profile.phd_expected_long }}</dt>
     <dd><strong>Ph.D. in Physics</strong>, Case Western Reserve University, Cleveland, Ohio, USA.<br>
-    Direct Ph.D. from the B.Sc., to be completed in about 3.5 years. Advisor: {{ profile.advisor }}; co-advisor: {{ profile.coadvisor }}. GPA 3.7/4.0.</dd>
+    Thesis defended {{ profile.phd_defended }}; degree conferral expected {{ profile.phd_expected_long | replace: " (expected)", "" }}. Thesis topic: cosmic topology and its signatures in CMB temperature and polarization.<br>
+    Direct Ph.D. from the B.Sc., completed in about 3.5 years. Advisor: {{ profile.advisor }}; co-advisor: {{ profile.coadvisor }}. GPA 3.74/4.0.</dd>
     <dt>2018 – 2023</dt>
     <dd><strong>B.Sc. in Physics</strong>, Sharif University of Technology, Tehran, Iran. GPA 18.85/20; rank 4 of 56.</dd>
   </dl>
@@ -34,6 +35,7 @@ redirect_from:
     <li>{% include pub-counts.html %}. {% include metrics.html %}</li>
     <li>First author on {{ firsts | where: "status", "published" | size }} published papers (Parts IIIa and IIIb, JCAP) and on preprint arXiv:2610.17186; second author with a lead contribution on Part IIb (JCAP) and on Don't Pass@k (ICLR 2026).</li>
     <li>Co-author of the COMPACT Collaboration review “The topology of the Universe” (Nature Astronomy, 2026).</li>
+    <li>Corresponding author of “Can we see the end-of-the-world?” (arXiv:2612.22846), written with the undergraduate researchers I supervised.</li>
   </ul>
   <p class="section-more"><a href="{{ '/publications/' | relative_url }}">Full publication list with individual contributions</a></p>
 </section>
@@ -70,6 +72,18 @@ redirect_from:
   </dl>
 </section>
 
+<section class="cv-section" aria-labelledby="cv-visits">
+  <h2 id="cv-visits" class="section__title">Research visits</h2>
+  <dl class="cv">
+    <dt>Dec 2026</dt>
+    <dd>Instituto de Física Teórica (IFT UAM-CSIC), Madrid, Spain. Host: Yashar Akrami (COMPACT).</dd>
+    <dt>Dec 2026</dt>
+    <dd>Instituto de Física de Cantabria (IFCA), Santander, Spain. Host: Enrique Martínez-González (LiteBIRD).</dd>
+    <dt>May 2025</dt>
+    <dd>University of Pittsburgh, USA. Host: Arthur Kosowsky (COMPACT).</dd>
+  </dl>
+</section>
+
 <section class="cv-section" aria-labelledby="cv-methods">
   <h2 id="cv-methods" class="section__title">Methods and computation</h2>
   <dl class="cv">
@@ -84,7 +98,7 @@ redirect_from:
   <h2 id="cv-mentoring" class="section__title">Mentoring and teaching</h2>
   <dl class="cv">
     <dt>{% if profile.mentoring.since != "" %}{{ profile.mentoring.since }} – present{% else %}Current{% endif %}</dt>
-    <dd><strong>Undergraduate research mentor</strong>, Case Western Reserve University. Mentoring{% if profile.mentoring.count != "" %} {{ profile.mentoring.count }}{% endif %} undergraduate researchers one-on-one on the underlying physics, computational methods, and the interpretation and validation of numerical results.{% include todo.html note="confirm count (brief: seven; CV: several) and start date (brief: 2025; CV: May 2026); add the outcome of the student manuscript previously expected by end of Sept 2026, if any" %}</dd>
+    <dd><strong>Undergraduate research mentor</strong>, Case Western Reserve University. Supervised{% if profile.mentoring.count != "" %} {{ profile.mentoring.count }}{% endif %} undergraduate researchers on the analytical derivations and numerical implementation for <a href="https://arxiv.org/abs/2612.22846">“Can we see the end-of-the-world?”</a>, working with each student on the physics, computational methods and validation of numerical results. Wrote the first draft and served as corresponding author.</dd>
     <dt>Spring 2025</dt>
     <dd>Computational Methods in Physics, CWRU.</dd>
     <dt>Fall 2023 – Fall 2024</dt>

@@ -11,6 +11,7 @@
   <p class="pub__badges">
     {%- include position-badge.html position=p.position -%}
     {%- if p.lead %}<span class="badge badge--lead">Lead author</span>{% endif -%}
+    {%- if p.corresponding %}<span class="badge badge--lead">Corresponding author</span>{% endif -%}
     {%- case p.status -%}
       {%- when "accepted" %}<span class="badge badge--status">Accepted</span>
       {%- when "preprint" %}<span class="badge badge--status">{{ p.status_note | default: "Preprint" }}</span>
