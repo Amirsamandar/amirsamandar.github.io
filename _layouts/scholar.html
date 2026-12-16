@@ -4,18 +4,39 @@
 {% include scholar/head.html %}
 </head>
 <body class="{{ page.body_class | default: 'page' }}">
+<canvas class="cosmos" id="cosmos" aria-hidden="true"></canvas>
 {% include scholar/header.html %}
 <main id="main" tabindex="-1">
-{%- unless page.hide_title %}
-  <header class="page-head wrap">
-    {%- if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
-    <h1 class="page-head__title">{{ page.title }}</h1>
-    {%- if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
-  </header>
-{%- endunless %}
+{%- if page.body_class contains "home" %}
 {{ content }}
+{%- else %}
+  {%- if page.collection == "publications" -%}
+    {%- assign crumb_label = "Publications" -%}{%- assign crumb_url = "/publications/" -%}
+  {%- elsif page.collection == "talks" -%}
+    {%- assign crumb_label = "Talks" -%}{%- assign crumb_url = "/talks/" -%}
+  {%- else -%}
+    {%- assign crumb_label = nil -%}
+  {%- endif %}
+  <header class="page-hero" data-scene-window>
+    <div class="wrap page-hero__inner">
+      <p class="crumbs"><a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span>{% if crumb_label %}<a href="{{ crumb_url | relative_url }}">{{ crumb_label }}</a>{% else %}<span>{{ page.kicker | default: page.title }}</span>{% endif %}</p>
+      <h1 class="page-hero__title{% if page.title.size > 60 %} page-hero__title--long{% endif %}">{{ page.title }}</h1>
+      {%- if page.lede %}<p class="page-hero__lede">{{ page.lede }}</p>{% endif %}
+    </div>
+  </header>
+  <div class="wrap doc" data-doc>
+    <nav class="doc-toc" aria-label="On this page" data-doc-toc hidden></nav>
+    <div class="doc-sheet">
+{{ content }}
+    </div>
+  </div>
+{%- endif %}
 </main>
 {% include scholar/footer.html %}
 <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}" defer></script>
+<script src="{{ '/assets/js/cosmos.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}" defer></script>
+{%- if page.body_class contains "home" %}
+<script src="{{ '/assets/js/lab.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}" defer></script>
+{%- endif %}
 </body>
 </html>

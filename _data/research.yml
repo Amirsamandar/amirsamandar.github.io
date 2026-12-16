@@ -26,6 +26,7 @@ themes:
 # -- /research/: projects (Problem / Contribution / Result / Status) -------------
 projects:
   - id: detectability
+    short: "Detectability"
     title: "Detectability and detection probability for model comparison"
     dates: "2025 – present"
     role: "First author, project lead"
@@ -45,6 +46,7 @@ projects:
     tags: ["Likelihood-ratio tests", "Information theory", "Look-elsewhere effect"]
 
   - id: cmb-topology
+    short: "CMB topology"
     title: "CMB statistics and covariance modeling for cosmic topology"
     dates: "2023 – present"
     role: "Project lead"
@@ -70,6 +72,7 @@ projects:
     tags: ["CMB polarization", "Eigenmode analysis", "GPU / HPC"]
 
   - id: sbi
+    short: "Simulation-based inference"
     title: "Neural likelihood emulation and simulation-based inference"
     dates: "2026 – present"
     role: "Project lead"
@@ -86,6 +89,7 @@ projects:
     tags: ["Simulation-based inference", "Neural emulators", "Calibration"]
 
   - id: learned-classification
+    short: "Learned classification"
     title: "Learned classification benchmarked against a known likelihood"
     dates: "Dec 2023 – Mar 2024"
     role: "Co-author"
@@ -105,6 +109,7 @@ projects:
     tags: ["Machine learning", "Model comparison", "CMB"]
 
   - id: llm-evaluation
+    short: "LLM evaluation"
     title: "Calibrated evaluation and inference-time methods for language models"
     dates: "2025 – present"
     role: "Second author · co-author"

@@ -18,35 +18,26 @@ description: "Publications of Amirhossein Samandar in cosmic topology, CMB stati
     {%- if site.data.citations.citing.size > 0 %}
     <p>Who cites these papers: <a href="{{ '/citations/' | relative_url }}">{{ site.data.citations.summary.citing_papers }} citing papers</a>, combined from INSPIRE-HEP, NASA ADS, Semantic Scholar, OpenAlex and Google Scholar.</p>
     {%- endif %}
-    <nav class="toc toc--inline" aria-label="Sections">
-      <ul>
-        <li><a href="#published">Published ({{ published.size }})</a></li>
-        <li><a href="#accepted">Accepted ({{ accepted.size }})</a></li>
-        <li><a href="#preprints">Preprints ({{ preprints.size }})</a></li>
-        <li><a href="#in-preparation">In preparation ({{ prep.size }})</a></li>
-        <li><a href="#software">Software</a></li>
-      </ul>
-    </nav>
   </div>
 
   <section class="pub-group" aria-labelledby="published">
-    <h2 id="published" class="section__title">Published</h2>
+    <h2 id="published" class="section__title">Published <span class="count">{{ published.size }}</span></h2>
     <ol class="pubs">{% for p in published %}{% include pub-card.html pub=p %}{% endfor %}</ol>
   </section>
 
   <section class="pub-group" aria-labelledby="accepted">
-    <h2 id="accepted" class="section__title">Accepted</h2>
+    <h2 id="accepted" class="section__title">Accepted <span class="count">{{ accepted.size }}</span></h2>
     <ol class="pubs">{% for p in accepted %}{% include pub-card.html pub=p %}{% endfor %}</ol>
   </section>
 
   <section class="pub-group" aria-labelledby="preprints">
-    <h2 id="preprints" class="section__title">Preprints</h2>
+    <h2 id="preprints" class="section__title">Preprints <span class="count">{{ preprints.size }}</span></h2>
     <p class="section__intro">Posted on arXiv; journal status is shown where known.{% include todo.html note="confirm which preprints are under journal review (currently only Part IIc is marked, per the brief) and where" %}</p>
     <ol class="pubs">{% for p in preprints %}{% include pub-card.html pub=p %}{% endfor %}</ol>
   </section>
 
   <section class="pub-group" aria-labelledby="in-preparation">
-    <h2 id="in-preparation" class="section__title">In preparation</h2>
+    <h2 id="in-preparation" class="section__title">In preparation <span class="count">{{ prep.size }}</span></h2>
     <p class="section__intro">Not counted in the totals above.</p>
     <ol class="pubs">{% for p in prep %}{% include pub-card.html pub=p %}{% endfor %}</ol>
   </section>

@@ -2,14 +2,14 @@ name: Update citation metrics
 
 # Refreshes the Google Scholar figures (citations, h-index, i10-index) kept in
 # _data/profile.yml. The site shows them only as a fallback when the merged
-# citation data (_data/citations.json) is missing. Runs every Monday and on
+# citation data (_data/citations.json) is missing. Runs every day and on
 # demand from the Actions tab.
 # Google Scholar usually blocks GitHub's runners; add a repository secret
 # SERPAPI_KEY (serpapi.com) to make this reliable, or run the script locally.
 
 on:
   schedule:
-    - cron: "17 9 * * 1"   # Mondays 09:17 UTC
+    - cron: "17 9 * * *"   # every day 09:17 UTC
   workflow_dispatch:
 
 permissions:

@@ -7,22 +7,13 @@ lede: "Each project is stated as a problem, my contribution, the result and its 
 {%- assign r = site.data.research -%}
 <div markdown="0">
 
-<nav class="wrap toc" aria-label="Projects on this page">
-  <ul>
-    {%- for p in r.projects %}
-    <li><a href="#{{ p.id }}">{{ p.title }}</a></li>
-    {%- endfor %}
-    <li><a href="#earlier">Earlier research</a></li>
-    <li><a href="#methods">Methods</a></li>
-  </ul>
-</nav>
 
 <div class="wrap">
 {%- for p in r.projects %}
 <article class="project" id="{{ p.id }}" aria-labelledby="{{ p.id }}-title">
   <header class="project__head">
     <p class="project__status project__status--{{ p.status_kind }}">{{ p.status }}</p>
-    <h2 id="{{ p.id }}-title" class="project__title">{{ p.title }}</h2>
+    <h2 id="{{ p.id }}-title" class="project__title" data-toc="{{ p.short | default: p.title }}">{{ p.title }}</h2>
     <p class="project__meta"><span>{{ p.dates }}{% include todo.html note=p.dates_todo %}</span><span>{{ p.role }}</span><span>{{ p.affiliation }}</span></p>
     <p class="project__lead">{{ p.lead }}</p>
   </header>

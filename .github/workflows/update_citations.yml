@@ -7,9 +7,11 @@ name: Update citations
 # The same data drives the citation, h-index and i10-index figures on the
 # homepage and publications page, so those refresh with every run.
 #
-# Runs every day, whenever publications or the script change, and on
-# demand from the Actions tab ("Run workflow"). A run commits only when the
-# data changed.
+# Runs twice a day (the second run is a backup in case GitHub skips one),
+# whenever publications or the script change, and on demand from the Actions
+# tab ("Run workflow"). The first successful run each day commits, at least
+# to record the check date, so the "as of" date on the site stays current and
+# GitHub Pages rebuilds every page with the newest numbers.
 #
 # Optional repository secrets (Settings -> Secrets and variables -> Actions):
 #   ADS_TOKEN        NASA ADS API token (ui.adsabs.harvard.edu -> Settings -> API Token)
@@ -20,7 +22,8 @@ name: Update citations
 
 on:
   schedule:
-    - cron: "41 8 * * *"   # every day 08:41 UTC
+    - cron: "41 8 * * *"    # every day 08:41 UTC
+    - cron: "17 20 * * *"   # backup run 20:17 UTC (GitHub sometimes delays or skips scheduled runs)
   push:
     branches: [master, main]
     paths:

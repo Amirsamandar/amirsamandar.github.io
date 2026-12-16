@@ -1,32 +1,38 @@
 {%- assign profile = site.data.profile -%}
-<footer class="site-footer">
-  <div class="wrap site-footer__inner">
-    <section class="site-footer__contact" aria-labelledby="footer-contact">
-      <h2 id="footer-contact" class="site-footer__h">Contact</h2>
-      <p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a><br>
-      {{ profile.department }}, {{ profile.institution }}<br>
-      {{ profile.location }}</p>
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <section class="contact" aria-labelledby="contact-title">
+      <div class="contact__lead">
+        <p class="eyebrow"><span class="eyebrow__n">∞</span>Contact</p>
+        <h2 id="contact-title" class="contact__title">Get in touch</h2>
+        <p class="contact__text">{{ profile.availability }}. I am happy to talk about cosmological inference, simulation-based methods and calibrated evaluation of machine-learning models.</p>
+        <ul class="actions" aria-label="Contact and documents">
+          <li><a class="btn btn--primary" href="mailto:{{ profile.email }}">Email me</a></li>
+          <li><a class="btn" href="{{ profile.cv_pdf | relative_url }}">CV <span class="btn__meta">PDF</span></a></li>
+          <li><a class="btn" href="{{ profile.publications_pdf | relative_url }}">Publication list <span class="btn__meta">PDF</span></a></li>
+        </ul>
+      </div>
+      <dl class="contact__facts">
+        <div><dt>Email</dt><dd><a href="mailto:{{ profile.email }}">{{ profile.email | replace: "@", "@<wbr>" }}</a></dd></div>
+        <div><dt>Department</dt><dd>{{ profile.department }}, {{ profile.institution }}</dd></div>
+        <div><dt>Location</dt><dd>{{ profile.location }}</dd></div>
+        <div><dt>Profiles</dt><dd>
+          <ul class="chips">
+            {%- for l in profile.links %}
+            <li><a class="chip" href="{{ l.url }}" rel="me">{{ l.name }}<span class="chip__arrow" aria-hidden="true">↗</span></a></li>
+            {%- endfor %}
+          </ul>
+        </dd></div>
+      </dl>
     </section>
-    <section aria-labelledby="footer-profiles">
-      <h2 id="footer-profiles" class="site-footer__h">Profiles</h2>
-      <ul class="site-footer__links">
-        {%- for l in profile.links %}
-        <li><a href="{{ l.url }}" rel="me">{{ l.name }}</a></li>
-        {%- endfor %}
-      </ul>
-    </section>
-    <section aria-labelledby="footer-site">
-      <h2 id="footer-site" class="site-footer__h">This site</h2>
-      <ul class="site-footer__links">
-        <li><a href="{{ profile.cv_pdf | relative_url }}">CV (PDF)</a></li>
+    <div class="site-footer__meta">
+      <ul class="site-footer__links" aria-label="More">
         {%- for l in site.data.navigation.footer %}
         <li><a href="{{ l.url | relative_url }}">{{ l.title }}</a></li>
         {%- endfor %}
       </ul>
-    </section>
-  </div>
-  <div class="wrap site-footer__meta">
-    <p>© {{ site.time | date: "%Y" }} {{ profile.name }}. Site last updated <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: "%-d %B %Y" }}</time> (automatic build date). Built with Jekyll on GitHub Pages; no trackers or external scripts.<br>
-    Background: a simulated CMB-like polarization field drawn with line-integral convolution, with illustrative posterior contours and a network motif (not Planck data).</p>
+      <p>© {{ site.time | date: "%Y" }} {{ profile.name }}. Site last updated <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: "%-d %B %Y" }}</time> (automatic build date). Built with Jekyll on GitHub Pages; no trackers or external scripts.</p>
+      <p>Background: an illustrative animation, not a simulation. An AI/ML puppeteer steers a black-hole binary on curved spacetime, its gravitational waves ripple outward, and the CMB last-scattering surface (z ≈ 1100) glows below; LISA and a CMB satellite record only the data. Without JavaScript, a static CMB-like polarization texture is shown instead.</p>
+    </div>
   </div>
 </footer>

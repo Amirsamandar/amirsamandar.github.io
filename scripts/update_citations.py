@@ -1369,8 +1369,12 @@ def main() -> int:
         return d
 
     if prev and stable(prev) == stable(data):
-        log("no changes")
-        return 0
+        if prev.get("updated") == data.get("updated"):
+            log("no changes")
+            return 0
+        # Same numbers, new day: still record the date, so the site shows when
+        # the figures were last checked (and GitHub Pages rebuilds daily).
+        log("no changes in the data; refreshing the check date")
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     log(f"wrote {OUT.relative_to(ROOT)}")
     return 0

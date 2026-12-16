@@ -2,9 +2,7 @@
 layout: scholar
 ---
 {%- assign p = page -%}
-<article class="wrap pub-detail">
-  <p class="kicker"><a href="{{ '/publications/' | relative_url }}">Publications</a></p>
-  <h1 class="page-head__title">{{ p.title }}</h1>
+<article class="pub-detail">
   <p class="pub__badges">
     {%- include position-badge.html position=p.position -%}
     {%- if p.lead %}<span class="badge badge--lead">Lead author</span>{% endif -%}

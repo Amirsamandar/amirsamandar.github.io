@@ -40,7 +40,8 @@
     var root = document.documentElement;
     root.className = root.className.replace(/\bno-js\b/, "js");
     try {
-      var stored = window.localStorage.getItem("theme");
+      window.localStorage.removeItem("theme"); // older builds kept the choice forever
+      var stored = window.sessionStorage.getItem("theme");
       if (stored === "light" || stored === "dark") { root.setAttribute("data-theme", stored); }
     } catch (e) {}
   })();
