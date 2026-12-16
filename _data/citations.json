@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "summary": {
-  "citing_papers": 76,
+  "citing_papers": 77,
   "citing_papers_noself": 53,
-  "citations": 160,
+  "citations": 170,
   "citations_noself": 81,
-  "verified": 156,
+  "verified": 166,
   "h_index": 9,
-  "i10_index": 8,
+  "i10_index": 9,
   "papers_cited": 13,
   "unconfirmed": 14,
   "rejected": 1
@@ -18,8 +18,8 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-15",
-   "links": 110
+   "as_of": "2026-12-16",
+   "links": 120
   },
   {
    "id": "ads",
@@ -33,24 +33,24 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "8 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-12-15",
-   "links": 119
+   "note": "9 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-12-16",
+   "links": 121
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-15",
-   "links": 166
+   "as_of": "2026-12-16",
+   "links": 176
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "error",
-   "note": "last run failed (HTTPError); showing previous data",
-   "as_of": "2026-12-07",
+   "status": "ok",
+   "note": "",
+   "as_of": "2026-12-16",
    "links": 0
   }
  ],
@@ -62,21 +62,20 @@
    "doi": "10.1088/1475-7516/2024/09/057",
    "ids": {
     "inspire": 2773433,
-    "s2": "1fa5768dfe6af20fcb0866b4533e0b16ca03c826",
     "openalex": [
      "W4393905685"
     ]
    },
    "counts": {
-    "inspire": 17,
+    "inspire": 18,
     "ads": null,
     "s2": 14,
-    "openalex": 19,
-    "scholar": 19
+    "openalex": 20,
+    "scholar": 20
    },
-   "total": 18,
+   "total": 19,
    "total_noself": 8,
-   "verified": 18,
+   "verified": 19,
    "unconfirmed": 2
   },
   {
@@ -92,15 +91,15 @@
     ]
    },
    "counts": {
-    "inspire": 24,
+    "inspire": 25,
     "ads": null,
-    "s2": 16,
-    "openalex": 24,
+    "s2": 17,
+    "openalex": 25,
     "scholar": 28
    },
-   "total": 24,
+   "total": 25,
    "total_noself": 14,
-   "verified": 23,
+   "verified": 24,
    "unconfirmed": 1
   },
   {
@@ -115,15 +114,15 @@
     ]
    },
    "counts": {
-    "inspire": 11,
+    "inspire": 12,
     "ads": null,
     "s2": 8,
-    "openalex": 14,
+    "openalex": 15,
     "scholar": 16
    },
-   "total": 11,
+   "total": 12,
    "total_noself": 4,
-   "verified": 11,
+   "verified": 12,
    "unconfirmed": 3
   },
   {
@@ -133,20 +132,21 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
+    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
    },
    "counts": {
-    "inspire": 16,
+    "inspire": 17,
     "ads": null,
-    "s2": 11,
-    "openalex": 17,
+    "s2": 12,
+    "openalex": 18,
     "scholar": 11
    },
-   "total": 16,
+   "total": 17,
    "total_noself": 7,
-   "verified": 16,
+   "verified": 17,
    "unconfirmed": 1
   },
   {
@@ -163,9 +163,9 @@
    "counts": {
     "inspire": null,
     "ads": null,
-    "s2": 23,
+    "s2": 24,
     "openalex": 26,
-    "scholar": 22
+    "scholar": 23
    },
    "total": 24,
    "total_noself": 18,
@@ -207,15 +207,15 @@
     ]
    },
    "counts": {
-    "inspire": 9,
+    "inspire": 10,
     "ads": null,
     "s2": 8,
-    "openalex": 11,
+    "openalex": 12,
     "scholar": 4
    },
-   "total": 10,
+   "total": 11,
    "total_noself": 5,
-   "verified": 9,
+   "verified": 10,
    "unconfirmed": 1
   },
   {
@@ -230,15 +230,15 @@
     ]
    },
    "counts": {
-    "inspire": 11,
+    "inspire": 12,
     "ads": null,
     "s2": 6,
-    "openalex": 13,
-    "scholar": 11
+    "openalex": 14,
+    "scholar": 14
    },
-   "total": 14,
+   "total": 15,
    "total_noself": 3,
-   "verified": 14,
+   "verified": 15,
    "unconfirmed": 0
   },
   {
@@ -254,15 +254,15 @@
     ]
    },
    "counts": {
-    "inspire": 7,
+    "inspire": 8,
     "ads": null,
     "s2": 0,
-    "openalex": 9,
-    "scholar": 7
+    "openalex": 10,
+    "scholar": 8
    },
-   "total": 9,
+   "total": 10,
    "total_noself": 6,
-   "verified": 9,
+   "verified": 10,
    "unconfirmed": 0
   },
   {
@@ -271,7 +271,6 @@
    "arxiv": "2608.04001",
    "doi": "",
    "ids": {
-    "s2": "0aea282a4a5eb147744d0aae66de6aed9f2179e6",
     "openalex": [
      "W7172492764"
     ]
@@ -300,15 +299,15 @@
     ]
    },
    "counts": {
-    "inspire": 4,
+    "inspire": 5,
     "ads": null,
     "s2": 3,
-    "openalex": 3,
-    "scholar": 3
+    "openalex": 4,
+    "scholar": 4
    },
-   "total": 4,
+   "total": 5,
    "total_noself": 0,
-   "verified": 4,
+   "verified": 5,
    "unconfirmed": 0
   },
   {
@@ -318,21 +317,20 @@
    "doi": "",
    "ids": {
     "inspire": 3212982,
-    "s2": "6753799d42fa88cd35156c64caa1236132eb1ab4",
     "openalex": [
      "W7221159679"
     ]
    },
    "counts": {
-    "inspire": 3,
+    "inspire": 4,
     "ads": null,
     "s2": 1,
-    "openalex": 3,
-    "scholar": 1
+    "openalex": 4,
+    "scholar": 2
    },
-   "total": 3,
+   "total": 4,
    "total_noself": 1,
-   "verified": 3,
+   "verified": 4,
    "unconfirmed": 0
   },
   {
@@ -347,15 +345,15 @@
     ]
    },
    "counts": {
-    "inspire": 1,
+    "inspire": 2,
     "ads": null,
     "s2": 1,
-    "openalex": 2,
+    "openalex": 3,
     "scholar": 0
    },
-   "total": 3,
+   "total": 4,
    "total_noself": 0,
-   "verified": 3,
+   "verified": 4,
    "unconfirmed": 0
   },
   {
@@ -363,12 +361,18 @@
    "short": "Can we see the end-of-the-world?",
    "arxiv": "2612.22846",
    "doi": "",
-   "ids": {},
+   "ids": {
+    "inspire": 3242961,
+    "s2": "50789d49db95e57d835e8cb3e66f89cd284e3e97",
+    "openalex": [
+     "W7252465108"
+    ]
+   },
    "counts": {
-    "inspire": null,
+    "inspire": 0,
     "ads": null,
-    "s2": null,
-    "openalex": null,
+    "s2": 0,
+    "openalex": 0,
     "scholar": null
    },
    "total": 0,
@@ -379,11 +383,97 @@
  ],
  "citing": [
   {
+   "title": "Can we see the end-of-the-world?",
+   "authors": [
+    "V. Ford",
+    "M. Cogliano",
+    "S. Gratz",
+    "A. Lu",
+    "A. Oral",
+    "R. Ruan",
+    "W. Sun",
+    "D. Uyar",
+    "Y. Wang",
+    "E. Yarnot"
+   ],
+   "n_authors": 18,
+   "collab": "",
+   "date": "2026-12-14",
+   "venue": "",
+   "arxiv": "2612.22846",
+   "doi": "",
+   "doctype": "article",
+   "ids": {
+    "inspire": 3242961,
+    "s2": "50789d49db95e57d835e8cb3e66f89cd284e3e97",
+    "openalex": "W7252465108"
+   },
+   "sources": [
+    "inspire",
+    "s2",
+    "openalex"
+   ],
+   "cites": [
+    "2024-09-01-cosmic-topology-iva",
+    "2024-11-01-cosmic-topology-iiia",
+    "2025-01-01-cosmic-topology-ic",
+    "2025-08-01-cosmic-topology-iiib",
+    "2026-03-12-quantum-signatures",
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-01-topology-of-the-universe",
+    "2026-08-25-cosmic-topology-va",
+    "2026-10-01-cosmic-topology-iid",
+    "2026-10-12-beyond-kl-divergence"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2612.22846",
+   "self_own": true,
+   "self_for": [
+    "2024-09-01-cosmic-topology-iva",
+    "2024-11-01-cosmic-topology-iiia",
+    "2025-01-01-cosmic-topology-ic",
+    "2025-08-01-cosmic-topology-iiib",
+    "2026-03-12-quantum-signatures",
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-01-topology-of-the-universe",
+    "2026-08-25-cosmic-topology-va",
+    "2026-10-01-cosmic-topology-iid",
+    "2026-10-12-beyond-kl-divergence"
+   ],
+   "date_display": "14 Dec 2026",
+   "id": "c9f5243a6be",
+   "search": "can we see the end-of-the-world? v. ford m. cogliano s. gratz a. lu a. oral r. ruan w. sun d. uyar y. wang e. yarnot  ",
+   "checks": {
+    "2024-09-01-cosmic-topology-iva": "ref",
+    "2024-11-01-cosmic-topology-iiia": "ref",
+    "2025-01-01-cosmic-topology-ic": "ref",
+    "2025-08-01-cosmic-topology-iiib": "ref",
+    "2026-03-12-quantum-signatures": "ref",
+    "2026-07-01-cosmic-topology-iib": "ref",
+    "2026-08-01-topology-of-the-universe": "ref",
+    "2026-08-25-cosmic-topology-va": "ref",
+    "2026-10-01-cosmic-topology-iid": "ref",
+    "2026-10-12-beyond-kl-divergence": "ref"
+   },
+   "verified": [
+    "2024-09-01-cosmic-topology-iva",
+    "2024-11-01-cosmic-topology-iiia",
+    "2025-01-01-cosmic-topology-ic",
+    "2025-08-01-cosmic-topology-iiib",
+    "2026-03-12-quantum-signatures",
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-01-topology-of-the-universe",
+    "2026-08-25-cosmic-topology-va",
+    "2026-10-01-cosmic-topology-iid",
+    "2026-10-12-beyond-kl-divergence"
+   ]
+  },
+  {
    "title": "One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines",
    "authors": [
-    "Z. Zhang",
-    "H. Fan",
-    "X. Yang"
+    "Z.-H. Zhang",
+    "H.-C. Fan",
+    "X.-Y. Yang"
    ],
    "n_authors": 3,
    "collab": "",
@@ -393,9 +483,11 @@
    "doi": "",
    "doctype": "preprint",
    "ids": {
+    "s2": "557b3a249204fbb280635c3c439a62e107a05915",
     "openalex": "W7252308065"
    },
    "sources": [
+    "s2",
     "openalex"
    ],
    "cites": [
@@ -407,7 +499,7 @@
    "self_for": [],
    "date_display": "11 Dec 2026",
    "id": "c75c2edf770",
-   "search": "one model, two verdicts: when grpo sharpens and when it expands, measured against exact luck baselines z. zhang h. fan x. yang  ",
+   "search": "one model, two verdicts: when grpo sharpens and when it expands, measured against exact luck baselines z.-h. zhang h.-c. fan x.-y. yang  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -815,11 +907,11 @@
     "D. Ganguly",
     "V. Singh",
     "M. Hariri",
-    "W.-C. Chen",
-    "Y.-Y. Zhang",
+    "W. C. Chen",
+    "Y. Y. Zhang",
     "S. Wang",
     "W. Yang",
-    "C.-D. Song",
+    "C. D. Song",
     "A. Nemecek"
    ],
    "n_authors": 20,
@@ -848,7 +940,7 @@
    ],
    "date_display": "2 Nov 2026",
    "id": "ce49dfdd299",
-   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w.-c. chen y.-y. zhang s. wang w. yang c.-d. song a. nemecek  ",
+   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w. c. chen y. y. zhang s. wang w. yang c. d. song a. nemecek  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -859,10 +951,10 @@
   {
    "title": "From Apparent Search Gains to Selection Failures: Auditing Test-Time Inference in Structured Workflow Planning",
    "authors": [
-    "Z.-T. Chen",
-    "W.-F. Zhang",
+    "Z. T. Chen",
+    "W. F. Zhang",
     "K. Yin",
-    "Z.-Y. Wang",
+    "Z. Y. Wang",
     "A. Mostafavi",
     "J. Caverlee"
    ],
@@ -890,7 +982,7 @@
    "self_for": [],
    "date_display": "31 Oct 2026",
    "id": "cec3a389d5f",
-   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z.-t. chen w.-f. zhang k. yin z.-y. wang a. mostafavi j. caverlee  ",
+   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z. t. chen w. f. zhang k. yin z. y. wang a. mostafavi j. caverlee  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1140,16 +1232,16 @@
   {
    "title": "Collaborative Learning and Reasoning over Model Slices",
    "authors": [
-    "Y.-H. Wang",
-    "R.-D. Yang",
-    "Z.-H. Bao",
-    "Q.-R. Zhang",
-    "H.-T. Li",
+    "Y. H. Wang",
+    "R. D. Yang",
+    "Z. H. Bao",
+    "Q. R. Zhang",
+    "H. T. Li",
     "Y. Zheng",
-    "L.-N. Wu",
-    "J.-R. Fan",
-    "S.-Y. Yao",
-    "Y.-H. Li"
+    "L. N. Wu",
+    "J. R. Fan",
+    "S. Y. Yao",
+    "Y. H. Li"
    ],
    "n_authors": 12,
    "collab": "",
@@ -1175,7 +1267,7 @@
    "self_for": [],
    "date_display": "9 Oct 2026",
    "id": "ca313d8df36",
-   "search": "collaborative learning and reasoning over model slices y.-h. wang r.-d. yang z.-h. bao q.-r. zhang h.-t. li y. zheng l.-n. wu j.-r. fan s.-y. yao y.-h. li  ",
+   "search": "collaborative learning and reasoning over model slices y. h. wang r. d. yang z. h. bao q. r. zhang h. t. li y. zheng l. n. wu j. r. fan s. y. yao y. h. li  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1308,9 +1400,9 @@
   {
    "title": "Adaptive Power Sampling for LLM Reasoning",
    "authors": [
-    "B.-N. Xiao",
-    "C.-H. Yang",
-    "B.-C. Li",
+    "B. N. Xiao",
+    "C. H. Yang",
+    "B. C. Li",
     "W. Ni",
     "X. Wang"
    ],
@@ -1338,7 +1430,7 @@
    "self_for": [],
    "date_display": "6 Oct 2026",
    "id": "cfec836fc17",
-   "search": "adaptive power sampling for llm reasoning b.-n. xiao c.-h. yang b.-c. li w. ni x. wang  ",
+   "search": "adaptive power sampling for llm reasoning b. n. xiao c. h. yang b. c. li w. ni x. wang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1393,11 +1485,11 @@
   {
    "title": "Budget Boundary Effects in Test-Time Mathematical Reasoning",
    "authors": [
-    "G.-L. Zhang",
-    "Z.-Q. Tan",
-    "W.-L. Guo",
+    "G. L. Zhang",
+    "Z. Q. Tan",
+    "W. L. Guo",
     "K. Zhao",
-    "H.-Y. Yang",
+    "H. Y. Yang",
     "M. Luo",
     "Q. Ning",
     "F. Yang"
@@ -1426,7 +1518,7 @@
    "self_for": [],
    "date_display": "30 Sep 2026",
    "id": "c6436c246d5",
-   "search": "budget boundary effects in test-time mathematical reasoning g.-l. zhang z.-q. tan w.-l. guo k. zhao h.-y. yang m. luo q. ning f. yang  ",
+   "search": "budget boundary effects in test-time mathematical reasoning g. l. zhang z. q. tan w. l. guo k. zhao h. y. yang m. luo q. ning f. yang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1829,9 +1921,9 @@
    "title": "Recursive Agentic Reasoning",
    "authors": [
     "S. Zhang",
-    "X.-M. Wu",
-    "X.-Y. Wu",
-    "J.-Y. Xie"
+    "X. M. Wu",
+    "X. Y. Wu",
+    "J. Y. Xie"
    ],
    "n_authors": 4,
    "collab": "",
@@ -1857,7 +1949,7 @@
    "self_for": [],
    "date_display": "25 Aug 2026",
    "id": "c842f253301",
-   "search": "recursive agentic reasoning s. zhang x.-m. wu x.-y. wu j.-y. xie  ",
+   "search": "recursive agentic reasoning s. zhang x. m. wu x. y. wu j. y. xie  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -2027,7 +2119,7 @@
     "A. Tahmasivand",
     "H. Alsyouri",
     "S. Al-Sayouri",
-    "C.-Z. Fang",
+    "C. Z. Fang",
     "I. Alouani",
     "K. N. Khasawneh"
    ],
@@ -2055,7 +2147,7 @@
    "self_for": [],
    "date_display": "20 Aug 2026",
    "id": "ca64db3465d",
-   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c.-z. fang i. alouani k. n. khasawneh  ",
+   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c. z. fang i. alouani k. n. khasawneh  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -2456,11 +2548,11 @@
     "C. Ma",
     "D. Ganguly",
     "V. Singh",
-    "C.-D. Song",
-    "X.-P. Li",
-    "X.-X. Long",
+    "C. D. Song",
+    "X. P. Li",
+    "X. X. Long",
     "V. Chaudhary",
-    "X.-T. Han"
+    "X. T. Han"
    ],
    "n_authors": 10,
    "collab": "",
@@ -2486,7 +2578,7 @@
    ],
    "date_display": "29 Apr 2026",
    "id": "c3005dab0bb",
-   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c.-d. song x.-p. li x.-x. long v. chaudhary x.-t. han  ",
+   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c. d. song x. p. li x. x. long v. chaudhary x. t. han  ",
    "checks": {
     "2026-08-04-test-time-scaling": "ref"
    },
@@ -3314,11 +3406,11 @@
    "authors": [
     "S. Wang",
     "W. Yang",
-    "X.-X. Long",
+    "X. X. Long",
     "D. Ganguly",
-    "Q.-F. Wang",
+    "Q. F. Wang",
     "V. Chaudhary",
-    "X.-T. Han"
+    "X. T. Han"
    ],
    "n_authors": 7,
    "collab": "",
@@ -3346,7 +3438,7 @@
    ],
    "date_display": "14 Oct 2025",
    "id": "cc371cca311",
-   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x.-x. long d. ganguly q.-f. wang v. chaudhary x.-t. han  conference on empirical methods in natural language processing",
+   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x. x. long d. ganguly q. f. wang v. chaudhary x. t. han  conference on empirical methods in natural language processing",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
