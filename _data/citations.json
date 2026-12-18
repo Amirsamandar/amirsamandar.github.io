@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-18",
  "summary": {
-  "citing_papers": 77,
-  "citing_papers_noself": 53,
-  "citations": 170,
-  "citations_noself": 81,
+  "citing_papers": 78,
+  "citing_papers_noself": 54,
+  "citations": 175,
+  "citations_noself": 86,
   "verified": 166,
   "h_index": 9,
   "i10_index": 9,
   "papers_cited": 13,
-  "unconfirmed": 14,
+  "unconfirmed": 9,
   "rejected": 1
  },
  "sources": [
@@ -19,7 +19,7 @@
    "status": "ok",
    "note": "",
    "as_of": "2026-12-18",
-   "links": 120
+   "links": 122
   },
   {
    "id": "ads",
@@ -33,9 +33,9 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "5 paper(s) failed this run; previous data kept for them",
+   "note": "4 paper(s) failed this run; previous data kept for them",
    "as_of": "2026-12-18",
-   "links": 124
+   "links": 126
   },
   {
    "id": "openalex",
@@ -48,9 +48,9 @@
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "error",
-   "note": "last run failed (HTTPError); showing previous data",
-   "as_of": "2026-12-17",
+   "status": "ok",
+   "note": "",
+   "as_of": "2026-12-18",
    "links": 0
   }
  ],
@@ -62,21 +62,22 @@
    "doi": "10.1088/1475-7516/2024/09/057",
    "ids": {
     "inspire": 2773433,
+    "s2": "1fa5768dfe6af20fcb0866b4533e0b16ca03c826",
     "openalex": [
      "W4393905685"
     ]
    },
    "counts": {
-    "inspire": 18,
+    "inspire": 19,
     "ads": null,
     "s2": 15,
     "openalex": 20,
     "scholar": 20
    },
-   "total": 19,
-   "total_noself": 8,
+   "total": 20,
+   "total_noself": 9,
    "verified": 19,
-   "unconfirmed": 2
+   "unconfirmed": 1
   },
   {
    "slug": "2024-11-01-cosmic-topology-iiia",
@@ -91,16 +92,16 @@
     ]
    },
    "counts": {
-    "inspire": 25,
+    "inspire": 26,
     "ads": null,
     "s2": 17,
     "openalex": 25,
     "scholar": 28
    },
-   "total": 25,
-   "total_noself": 14,
+   "total": 26,
+   "total_noself": 15,
    "verified": 24,
-   "unconfirmed": 1
+   "unconfirmed": 0
   },
   {
    "slug": "2025-01-01-cosmic-topology-ic",
@@ -121,10 +122,10 @@
     "openalex": 15,
     "scholar": 16
    },
-   "total": 12,
-   "total_noself": 4,
+   "total": 13,
+   "total_noself": 5,
    "verified": 12,
-   "unconfirmed": 3
+   "unconfirmed": 2
   },
   {
    "slug": "2025-08-01-cosmic-topology-iiib",
@@ -133,7 +134,6 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
-    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
@@ -145,10 +145,10 @@
     "openalex": 18,
     "scholar": 11
    },
-   "total": 17,
-   "total_noself": 7,
+   "total": 18,
+   "total_noself": 8,
    "verified": 17,
-   "unconfirmed": 1
+   "unconfirmed": 0
   },
   {
    "slug": "2026-02-01-dont-pass-k",
@@ -180,7 +180,6 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
-    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -216,10 +215,10 @@
     "openalex": 12,
     "scholar": 4
    },
-   "total": 11,
-   "total_noself": 5,
+   "total": 12,
+   "total_noself": 6,
    "verified": 10,
-   "unconfirmed": 1
+   "unconfirmed": 0
   },
   {
    "slug": "2026-07-01-cosmic-topology-iib",
@@ -228,7 +227,6 @@
    "doi": "10.1088/1475-7516/2026/07/004",
    "ids": {
     "inspire": 3063358,
-    "s2": "5fedca7df20c66df5cc419411c6d426124f28dc6",
     "openalex": [
      "W4414973289"
     ]
@@ -299,6 +297,7 @@
    "doi": "",
    "ids": {
     "inspire": 3196213,
+    "s2": "19f2e49d1ed3677dee4400ea99765520cd61c2cf",
     "openalex": [
      "W7204454093"
     ]
@@ -322,6 +321,7 @@
    "doi": "",
    "ids": {
     "inspire": 3212982,
+    "s2": "6753799d42fa88cd35156c64caa1236132eb1ab4",
     "openalex": [
      "W7221159679"
     ]
@@ -345,6 +345,7 @@
    "doi": "",
    "ids": {
     "inspire": 3214436,
+    "s2": "93345e035372f5cc064c780a1e23fe80b5df7b1b",
     "openalex": [
      "W7221805728"
     ]
@@ -951,6 +952,49 @@
    "verified": [
     "2026-08-04-test-time-scaling"
    ]
+  },
+  {
+   "title": "Physics Beyond ΛCDM from Observational Signatures of Dark Energy, Gravity, and Cosmic Topology",
+   "authors": [
+    "E. A. Paraskevas"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-01",
+   "venue": "Thesis",
+   "arxiv": "",
+   "doi": "10.12681/eadd/63274",
+   "doctype": "thesis",
+   "ids": {
+    "inspire": 3244456,
+    "openalex": "W7247607957"
+   },
+   "sources": [
+    "inspire",
+    "openalex"
+   ],
+   "cites": [
+    "2024-09-01-cosmic-topology-iva",
+    "2024-11-01-cosmic-topology-iiia",
+    "2025-01-01-cosmic-topology-ic",
+    "2025-08-01-cosmic-topology-iiib",
+    "2026-03-12-quantum-signatures"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.12681/eadd/63274",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "1 Nov 2026",
+   "id": "c78db9bd471",
+   "search": "physics beyond cdm from observational signatures of dark energy, gravity, and cosmic topology e. a. paraskevas  thesis",
+   "checks": {
+    "2024-09-01-cosmic-topology-iva": "inspire",
+    "2024-11-01-cosmic-topology-iiia": "inspire",
+    "2025-01-01-cosmic-topology-ic": "inspire",
+    "2025-08-01-cosmic-topology-iiib": "inspire",
+    "2026-03-12-quantum-signatures": "inspire"
+   },
+   "verified": []
   },
   {
    "title": "From Apparent Search Gains to Selection Failures: Auditing Test-Time Inference in Structured Workflow Planning",
@@ -3947,47 +3991,6 @@
   }
  ],
  "unconfirmed": [
-  {
-   "title": "Physics Beyond ΛCDM from observational signatures of dark energy, gravity, and cosmic topology",
-   "authors": [
-    "Ε.-Α. Παρασκευάς"
-   ],
-   "n_authors": 1,
-   "collab": "",
-   "date": "2026-11-01",
-   "venue": "",
-   "arxiv": "",
-   "doi": "10.12681/eadd/63274",
-   "doctype": "dissertation",
-   "ids": {
-    "openalex": "W7247607957"
-   },
-   "sources": [
-    "openalex"
-   ],
-   "cites": [
-    "2024-09-01-cosmic-topology-iva",
-    "2024-11-01-cosmic-topology-iiia",
-    "2025-01-01-cosmic-topology-ic",
-    "2025-08-01-cosmic-topology-iiib",
-    "2026-03-12-quantum-signatures"
-   ],
-   "year": "2026",
-   "url": "https://doi.org/10.12681/eadd/63274",
-   "self_own": false,
-   "self_for": [],
-   "date_display": "1 Nov 2026",
-   "id": "c78db9bd471",
-   "search": "physics beyond cdm from observational signatures of dark energy, gravity, and cosmic topology .-.   ",
-   "checks": {
-    "2024-09-01-cosmic-topology-iva": "unconfirmed",
-    "2024-11-01-cosmic-topology-iiia": "unconfirmed",
-    "2025-01-01-cosmic-topology-ic": "unconfirmed",
-    "2025-08-01-cosmic-topology-iiib": "unconfirmed",
-    "2026-03-12-quantum-signatures": "unconfirmed"
-   },
-   "verified": []
-  },
   {
    "title": "Machine Learning Stacking Ensemble for Condition Assessment of Power Cable Networks",
    "authors": [
