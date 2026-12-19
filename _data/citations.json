@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "summary": {
-  "citing_papers": 78,
-  "citing_papers_noself": 54,
-  "citations": 175,
-  "citations_noself": 86,
+  "citing_papers": 79,
+  "citing_papers_noself": 55,
+  "citations": 176,
+  "citations_noself": 87,
   "verified": 166,
   "h_index": 9,
   "i10_index": 9,
   "papers_cited": 13,
-  "unconfirmed": 9,
+  "unconfirmed": 62,
   "rejected": 1
  },
  "sources": [
@@ -18,7 +18,7 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-19",
    "links": 122
   },
   {
@@ -33,24 +33,24 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "4 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-12-18",
-   "links": 126
+   "note": "6 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-12-19",
+   "links": 128
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-18",
-   "links": 176
+   "as_of": "2026-12-19",
+   "links": 231
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-19",
    "links": 0
   }
  ],
@@ -71,13 +71,13 @@
     "inspire": 19,
     "ads": null,
     "s2": 15,
-    "openalex": 20,
-    "scholar": 20
+    "openalex": 22,
+    "scholar": 21
    },
    "total": 20,
    "total_noself": 9,
    "verified": 19,
-   "unconfirmed": 1
+   "unconfirmed": 3
   },
   {
    "slug": "2024-11-01-cosmic-topology-iiia",
@@ -86,7 +86,6 @@
    "doi": "10.1088/1475-7516/2024/11/020",
    "ids": {
     "inspire": 2807389,
-    "s2": "3717d97b3dd4eaf283cf7fca6696f0f1762b504e",
     "openalex": [
      "W4400668494"
     ]
@@ -95,13 +94,13 @@
     "inspire": 26,
     "ads": null,
     "s2": 17,
-    "openalex": 25,
-    "scholar": 28
+    "openalex": 32,
+    "scholar": 29
    },
    "total": 26,
    "total_noself": 15,
    "verified": 24,
-   "unconfirmed": 0
+   "unconfirmed": 7
   },
   {
    "slug": "2025-01-01-cosmic-topology-ic",
@@ -110,7 +109,6 @@
    "doi": "10.1088/1475-7516/2025/01/004",
    "ids": {
     "inspire": 2824834,
-    "s2": "4cf11ff2cd01dc6bc77cb759f4ace43ed204cdba",
     "openalex": [
      "W4406170517"
     ]
@@ -119,13 +117,13 @@
     "inspire": 12,
     "ads": null,
     "s2": 9,
-    "openalex": 15,
-    "scholar": 16
+    "openalex": 21,
+    "scholar": 17
    },
    "total": 13,
    "total_noself": 5,
    "verified": 12,
-   "unconfirmed": 2
+   "unconfirmed": 8
   },
   {
    "slug": "2025-08-01-cosmic-topology-iiib",
@@ -142,13 +140,13 @@
     "inspire": 17,
     "ads": null,
     "s2": 12,
-    "openalex": 18,
+    "openalex": 20,
     "scholar": 11
    },
    "total": 18,
    "total_noself": 8,
    "verified": 17,
-   "unconfirmed": 0
+   "unconfirmed": 2
   },
   {
    "slug": "2026-02-01-dont-pass-k",
@@ -165,13 +163,13 @@
     "inspire": null,
     "ads": null,
     "s2": 24,
-    "openalex": 26,
-    "scholar": 23
+    "openalex": 31,
+    "scholar": 24
    },
-   "total": 24,
-   "total_noself": 18,
+   "total": 25,
+   "total_noself": 19,
    "verified": 22,
-   "unconfirmed": 3
+   "unconfirmed": 6
   },
   {
    "slug": "2026-02-15-cosmic-topology-iic",
@@ -188,13 +186,13 @@
     "inspire": 7,
     "ads": null,
     "s2": 6,
-    "openalex": 9,
+    "openalex": 12,
     "scholar": 0
    },
    "total": 8,
    "total_noself": 3,
    "verified": 8,
-   "unconfirmed": 1
+   "unconfirmed": 4
   },
   {
    "slug": "2026-03-12-quantum-signatures",
@@ -212,13 +210,13 @@
     "inspire": 10,
     "ads": null,
     "s2": 9,
-    "openalex": 12,
+    "openalex": 16,
     "scholar": 4
    },
    "total": 12,
    "total_noself": 6,
    "verified": 10,
-   "unconfirmed": 0
+   "unconfirmed": 4
   },
   {
    "slug": "2026-07-01-cosmic-topology-iib",
@@ -227,6 +225,7 @@
    "doi": "10.1088/1475-7516/2026/07/004",
    "ids": {
     "inspire": 3063358,
+    "s2": "5fedca7df20c66df5cc419411c6d426124f28dc6",
     "openalex": [
      "W4414973289"
     ]
@@ -235,13 +234,13 @@
     "inspire": 12,
     "ads": null,
     "s2": 7,
-    "openalex": 14,
-    "scholar": 14
+    "openalex": 24,
+    "scholar": 15
    },
    "total": 15,
    "total_noself": 3,
    "verified": 15,
-   "unconfirmed": 0
+   "unconfirmed": 10
   },
   {
    "slug": "2026-08-01-topology-of-the-universe",
@@ -250,7 +249,6 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
-    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
@@ -259,13 +257,13 @@
     "inspire": 8,
     "ads": null,
     "s2": 0,
-    "openalex": 10,
-    "scholar": 8
+    "openalex": 18,
+    "scholar": 10
    },
    "total": 10,
    "total_noself": 6,
    "verified": 10,
-   "unconfirmed": 0
+   "unconfirmed": 8
   },
   {
    "slug": "2026-08-04-test-time-scaling",
@@ -273,7 +271,6 @@
    "arxiv": "2608.04001",
    "doi": "",
    "ids": {
-    "s2": "0aea282a4a5eb147744d0aae66de6aed9f2179e6",
     "openalex": [
      "W7172492764"
     ]
@@ -282,13 +279,13 @@
     "inspire": null,
     "ads": null,
     "s2": 15,
-    "openalex": 17,
+    "openalex": 19,
     "scholar": 12
    },
    "total": 16,
    "total_noself": 12,
    "verified": 16,
-   "unconfirmed": 2
+   "unconfirmed": 4
   },
   {
    "slug": "2026-08-25-cosmic-topology-va",
@@ -306,13 +303,13 @@
     "inspire": 5,
     "ads": null,
     "s2": 4,
-    "openalex": 4,
-    "scholar": 4
+    "openalex": 7,
+    "scholar": 5
    },
    "total": 5,
    "total_noself": 0,
    "verified": 5,
-   "unconfirmed": 0
+   "unconfirmed": 3
   },
   {
    "slug": "2026-10-01-cosmic-topology-iid",
@@ -330,13 +327,13 @@
     "inspire": 4,
     "ads": null,
     "s2": 2,
-    "openalex": 4,
-    "scholar": 2
+    "openalex": 7,
+    "scholar": 3
    },
    "total": 4,
    "total_noself": 1,
    "verified": 4,
-   "unconfirmed": 0
+   "unconfirmed": 3
   },
   {
    "slug": "2026-10-12-beyond-kl-divergence",
@@ -369,6 +366,7 @@
    "doi": "",
    "ids": {
     "inspire": 3242961,
+    "s2": "50789d49db95e57d835e8cb3e66f89cd284e3e97",
     "openalex": [
      "W7252465108"
     ]
@@ -378,7 +376,7 @@
     "ads": null,
     "s2": 0,
     "openalex": 0,
-    "scholar": null
+    "scholar": 0
    },
    "total": 0,
    "total_noself": 0,
@@ -912,11 +910,11 @@
     "D. Ganguly",
     "V. Singh",
     "M. Hariri",
-    "W.-C. Chen",
-    "Y.-Y. Zhang",
+    "W. C. Chen",
+    "Y. Y. Zhang",
     "S. Wang",
     "W. Yang",
-    "C.-D. Song",
+    "C. D. Song",
     "A. Nemecek"
    ],
    "n_authors": 20,
@@ -945,7 +943,7 @@
    ],
    "date_display": "2 Nov 2026",
    "id": "ce49dfdd299",
-   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w.-c. chen y.-y. zhang s. wang w. yang c.-d. song a. nemecek  ",
+   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w. c. chen y. y. zhang s. wang w. yang c. d. song a. nemecek  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -999,10 +997,10 @@
   {
    "title": "From Apparent Search Gains to Selection Failures: Auditing Test-Time Inference in Structured Workflow Planning",
    "authors": [
-    "Z.-T. Chen",
-    "W.-F. Zhang",
+    "Z. T. Chen",
+    "W. F. Zhang",
     "K. Yin",
-    "Z.-Y. Wang",
+    "Z. Y. Wang",
     "A. Mostafavi",
     "J. Caverlee"
    ],
@@ -1030,7 +1028,7 @@
    "self_for": [],
    "date_display": "31 Oct 2026",
    "id": "cec3a389d5f",
-   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z.-t. chen w.-f. zhang k. yin z.-y. wang a. mostafavi j. caverlee  ",
+   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z. t. chen w. f. zhang k. yin z. y. wang a. mostafavi j. caverlee  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1280,16 +1278,16 @@
   {
    "title": "Collaborative Learning and Reasoning over Model Slices",
    "authors": [
-    "Y.-H. Wang",
-    "R.-D. Yang",
-    "Z.-H. Bao",
-    "Q.-R. Zhang",
-    "H.-T. Li",
+    "Y. H. Wang",
+    "R. D. Yang",
+    "Z. H. Bao",
+    "Q. R. Zhang",
+    "H. T. Li",
     "Y. Zheng",
-    "L.-N. Wu",
-    "J.-R. Fan",
-    "S.-Y. Yao",
-    "Y.-H. Li"
+    "L. N. Wu",
+    "J. R. Fan",
+    "S. Y. Yao",
+    "Y. H. Li"
    ],
    "n_authors": 12,
    "collab": "",
@@ -1315,7 +1313,7 @@
    "self_for": [],
    "date_display": "9 Oct 2026",
    "id": "ca313d8df36",
-   "search": "collaborative learning and reasoning over model slices y.-h. wang r.-d. yang z.-h. bao q.-r. zhang h.-t. li y. zheng l.-n. wu j.-r. fan s.-y. yao y.-h. li  ",
+   "search": "collaborative learning and reasoning over model slices y. h. wang r. d. yang z. h. bao q. r. zhang h. t. li y. zheng l. n. wu j. r. fan s. y. yao y. h. li  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1448,9 +1446,9 @@
   {
    "title": "Adaptive Power Sampling for LLM Reasoning",
    "authors": [
-    "B.-N. Xiao",
-    "C.-H. Yang",
-    "B.-C. Li",
+    "B. N. Xiao",
+    "C. H. Yang",
+    "B. C. Li",
     "W. Ni",
     "X. Wang"
    ],
@@ -1478,7 +1476,7 @@
    "self_for": [],
    "date_display": "6 Oct 2026",
    "id": "cfec836fc17",
-   "search": "adaptive power sampling for llm reasoning b.-n. xiao c.-h. yang b.-c. li w. ni x. wang  ",
+   "search": "adaptive power sampling for llm reasoning b. n. xiao c. h. yang b. c. li w. ni x. wang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1533,11 +1531,11 @@
   {
    "title": "Budget Boundary Effects in Test-Time Mathematical Reasoning",
    "authors": [
-    "G.-L. Zhang",
-    "Z.-Q. Tan",
-    "W.-L. Guo",
+    "G. L. Zhang",
+    "Z. Q. Tan",
+    "W. L. Guo",
     "K. Zhao",
-    "H.-Y. Yang",
+    "H. Y. Yang",
     "M. Luo",
     "Q. Ning",
     "F. Yang"
@@ -1566,7 +1564,7 @@
    "self_for": [],
    "date_display": "30 Sep 2026",
    "id": "c6436c246d5",
-   "search": "budget boundary effects in test-time mathematical reasoning g.-l. zhang z.-q. tan w.-l. guo k. zhao h.-y. yang m. luo q. ning f. yang  ",
+   "search": "budget boundary effects in test-time mathematical reasoning g. l. zhang z. q. tan w. l. guo k. zhao h. y. yang m. luo q. ning f. yang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1969,9 +1967,9 @@
    "title": "Recursive Agentic Reasoning",
    "authors": [
     "S. Zhang",
-    "X.-M. Wu",
-    "X.-Y. Wu",
-    "J.-Y. Xie"
+    "X. M. Wu",
+    "X. Y. Wu",
+    "J. Y. Xie"
    ],
    "n_authors": 4,
    "collab": "",
@@ -1997,7 +1995,7 @@
    "self_for": [],
    "date_display": "25 Aug 2026",
    "id": "c842f253301",
-   "search": "recursive agentic reasoning s. zhang x.-m. wu x.-y. wu j.-y. xie  ",
+   "search": "recursive agentic reasoning s. zhang x. m. wu x. y. wu j. y. xie  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -2167,7 +2165,7 @@
     "A. Tahmasivand",
     "H. Alsyouri",
     "S. Al-Sayouri",
-    "C.-Z. Fang",
+    "C. Z. Fang",
     "I. Alouani",
     "K. N. Khasawneh"
    ],
@@ -2195,7 +2193,7 @@
    "self_for": [],
    "date_display": "20 Aug 2026",
    "id": "ca64db3465d",
-   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c.-z. fang i. alouani k. n. khasawneh  ",
+   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c. z. fang i. alouani k. n. khasawneh  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -2365,6 +2363,41 @@
    "verified": [
     "2026-02-01-dont-pass-k"
    ]
+  },
+  {
+   "title": "Extrapolation Is an Assumption: Sharp Limits for Pass@k Forecasting",
+   "authors": [
+    "P. Dewasurendra"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-07-30",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.21698609",
+   "doctype": "preprint",
+   "ids": {
+    "s2": "56f13bbd74ac862756f94f7bb17ab12c866d233c",
+    "openalex": "W7171815676"
+   },
+   "sources": [
+    "s2",
+    "openalex"
+   ],
+   "cites": [
+    "2026-02-01-dont-pass-k"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.21698609",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "30 Jul 2026",
+   "id": "c59e8377dbd",
+   "search": "extrapolation is an assumption: sharp limits for pass@k forecasting p. dewasurendra  ",
+   "checks": {
+    "2026-02-01-dont-pass-k": "multi"
+   },
+   "verified": []
   },
   {
    "title": "The topology of the Universe",
@@ -2596,11 +2629,11 @@
     "C. Ma",
     "D. Ganguly",
     "V. Singh",
-    "C.-D. Song",
-    "X.-P. Li",
-    "X.-X. Long",
+    "C. D. Song",
+    "X. P. Li",
+    "X. X. Long",
     "V. Chaudhary",
-    "X.-T. Han"
+    "X. T. Han"
    ],
    "n_authors": 10,
    "collab": "",
@@ -2626,7 +2659,7 @@
    ],
    "date_display": "29 Apr 2026",
    "id": "c3005dab0bb",
-   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c.-d. song x.-p. li x.-x. long v. chaudhary x.-t. han  ",
+   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c. d. song x. p. li x. x. long v. chaudhary x. t. han  ",
    "checks": {
     "2026-08-04-test-time-scaling": "ref"
    },
@@ -3454,11 +3487,11 @@
    "authors": [
     "S. Wang",
     "W. Yang",
-    "X.-X. Long",
+    "X. X. Long",
     "D. Ganguly",
-    "Q.-F. Wang",
+    "Q. F. Wang",
     "V. Chaudhary",
-    "X.-T. Han"
+    "X. T. Han"
    ],
    "n_authors": 7,
    "collab": "",
@@ -3486,7 +3519,7 @@
    ],
    "date_display": "14 Oct 2025",
    "id": "cc371cca311",
-   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x.-x. long d. ganguly q.-f. wang v. chaudhary x.-t. han  conference on empirical methods in natural language processing",
+   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x. x. long d. ganguly q. f. wang v. chaudhary x. t. han  conference on empirical methods in natural language processing",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -3992,6 +4025,644 @@
  ],
  "unconfirmed": [
   {
+   "title": "How Well Is Overthinking Established? A Systematic Evidence Audit of Non-Monotonic Test-Time Compute Scaling in Large Language Models",
+   "authors": [
+    "S. Shabib",
+    "P. Arman"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-12-14",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25204286",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7252162229"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25204286",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "14 Dec 2026",
+   "id": "cc80d5de728",
+   "search": "how well is overthinking established? a systematic evidence audit of non-monotonic test-time compute scaling in large language models s. shabib p. arman  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "fh ph 44",
+   "authors": [
+    "A. Henriksson"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-12",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25108076",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7250367859"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-25-cosmic-topology-va"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25108076",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "12 Dec 2026",
+   "id": "cce02c66777",
+   "search": "fh ph 44 a. henriksson  ",
+   "checks": {
+    "2026-08-25-cosmic-topology-va": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "The Fundamental Nature of Space: Is Our Current Understanding of Spacetime, Curvature, and Cosmic Expansion Complete?",
+   "authors": [
+    "M. M. H. Asghar"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-12",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25126366",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7250728190"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-03-12-quantum-signatures"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25126366",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "12 Dec 2026",
+   "id": "c3842bf09fb",
+   "search": "the fundamental nature of space: is our current understanding of spacetime, curvature, and cosmic expansion complete? m. m. h. asghar  ",
+   "checks": {
+    "2026-03-12-quantum-signatures": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "A universe born inside a black hole: bounce, topology and predictions",
+   "authors": [
+    "J. R. R. Díaz"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-12",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25131928",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7250714988"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-01-topology-of-the-universe"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25131928",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "12 Dec 2026",
+   "id": "c3d898307fb",
+   "search": "a universe born inside a black hole: bounce, topology and predictions j. r. r. diaz  ",
+   "checks": {
+    "2026-08-01-topology-of-the-universe": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "The Weight of a Bounce: Conserved Matter and Internal Geometry in a Closed Universe",
+   "authors": [
+    "S. Hanazato"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-11",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25088295",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7250405349"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-03-12-quantum-signatures"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25088295",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "11 Dec 2026",
+   "id": "ce39d934dd4",
+   "search": "the weight of a bounce: conserved matter and internal geometry in a closed universe s. hanazato  ",
+   "checks": {
+    "2026-03-12-quantum-signatures": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Dimension Without Direction: On the Fourth Dimension in Geometry and Physics",
+   "authors": [
+    "M. Nourizadeh"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-11",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25102824",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7250374563"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25102824",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "11 Dec 2026",
+   "id": "c89939888a5",
+   "search": "dimension without direction: on the fourth dimension in geometry and physics m. nourizadeh  ",
+   "checks": {
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "The shape and fate of the universe: what the data show",
+   "authors": [
+    "J. Duda"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-09",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25002055",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7250021269"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia",
+    "2026-07-01-cosmic-topology-iib",
+    "2026-08-01-topology-of-the-universe",
+    "2026-08-25-cosmic-topology-va",
+    "2026-10-01-cosmic-topology-iid"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25002055",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "9 Dec 2026",
+   "id": "cb43b02e756",
+   "search": "the shape and fate of the universe: what the data show j. duda  ",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed",
+    "2026-07-01-cosmic-topology-iib": "unconfirmed",
+    "2026-08-01-topology-of-the-universe": "unconfirmed",
+    "2026-08-25-cosmic-topology-va": "unconfirmed",
+    "2026-10-01-cosmic-topology-iid": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Detective notes on astronomical anomalies: thirty-one cases from the Hubble tension to flux ropes, ANITA and neutron-star heat, read for patterns",
+   "authors": [
+    "J. Duda"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-02",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.24758462",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7242076194"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24758462",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "2 Dec 2026",
+   "id": "caaac6fad02",
+   "search": "detective notes on astronomical anomalies: thirty-one cases from the hubble tension to flux ropes, anita and neutron-star heat, read for patterns j. duda  ",
+   "checks": {
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "The Sky's Twin Axis: the Quadrupole–Octopole Alignment (the \"Axis of Evil\") Read as One Nesting Turn",
+   "authors": [
+    "P. Rodgers"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-29",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.24641389",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7240932221"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-01-topology-of-the-universe"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24641389",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "29 Nov 2026",
+   "id": "c47bc79dc97",
+   "search": "the sky's twin axis: the quadrupoleoctopole alignment (the \"axis of evil\") read as one nesting turn p. rodgers  ",
+   "checks": {
+    "2026-08-01-topology-of-the-universe": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Finite Universe Cosmology, Part V - A Whole-Space Proper-Time Turnaround in a Closed Inhomogeneous Universe",
+   "authors": [
+    "D. Lee"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-27",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.24597891",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7240247019"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24597891",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "27 Nov 2026",
+   "id": "ccf7ab13650",
+   "search": "finite universe cosmology, part v - a whole-space proper-time turnaround in a closed inhomogeneous universe d. lee  ",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "A Reproducible, Cloud-Agnostic Baseline for Measuring Agent-Cloud Operation Efficiency",
+   "authors": [
+    "M. Živanović"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-27",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.24601634",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7240222401"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-02-01-dont-pass-k"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24601634",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "27 Nov 2026",
+   "id": "c38e28a37d1",
+   "search": "a reproducible, cloud-agnostic baseline for measuring agent-cloud operation efficiency m. zivanovic  ",
+   "checks": {
+    "2026-02-01-dont-pass-k": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "When can a cosmic half-turn be hidden? Exact local equivalence and the information carried by primordial correlation tails",
+   "authors": [
+    "W. Sun"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-20",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.24395821",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7237088808"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-25-cosmic-topology-va"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24395821",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "20 Nov 2026",
+   "id": "ca4854471a3",
+   "search": "when can a cosmic half-turn be hidden? exact local equivalence and the information carried by primordial correlation tails w. sun  ",
+   "checks": {
+    "2026-08-25-cosmic-topology-va": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Local Gravitation of Quantum Vacuum (αLGQV): A Review of the Programme's Line of Reasoning — From the nucleon σ-term and a closed counter-rotating space to twenty refutable predictions",
+   "authors": [
+    "B. Kriger"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-19",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.24378320",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7236689818"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-10-01-cosmic-topology-iid"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24378320",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "19 Nov 2026",
+   "id": "c3478b1dc7c",
+   "search": "local gravitation of quantum vacuum (lgqv): a review of the programme's line of reasoning  from the nucleon -term and a closed counter-rotating space to twenty refutable predictions b. kriger  ",
+   "checks": {
+    "2026-10-01-cosmic-topology-iid": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "The Revolution in AI: Reasoning, Retrieval and Agents as the Three Shifts Behind a New Generation of Systems",
+   "authors": [
+    "U. Hafeez"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-11-17",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.24298710",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7235207344"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.24298710",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "17 Nov 2026",
+   "id": "c79ec51535b",
+   "search": "the revolution in ai: reasoning, retrieval and agents as the three shifts behind a new generation of systems u. hafeez  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Casimir Cosmology: Derivations and Numerical Validation",
+   "authors": [
+    "A. M. Zhang"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-10-17",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.23434139",
+   "doctype": "report",
+   "ids": {
+    "openalex": "W7222791437"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-03-12-quantum-signatures",
+    "2026-08-01-topology-of-the-universe"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.23434139",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "17 Oct 2026",
+   "id": "cb56120fb83",
+   "search": "casimir cosmology: derivations and numerical validation a. m. zhang  ",
+   "checks": {
+    "2026-03-12-quantum-signatures": "unconfirmed",
+    "2026-08-01-topology-of-the-universe": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Benchmarking Post-Training Under Constrained Compute: Protocols for Question Generation, Variance-Controlled Evaluation, and Judge Auditing",
+   "authors": [
+    "Y. Zhang"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-10-16",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.23409479",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7222667899"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-02-01-dont-pass-k"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.23409479",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "16 Oct 2026",
+   "id": "c6adf2d0f00",
+   "search": "benchmarking post-training under constrained compute: protocols for question generation, variance-controlled evaluation, and judge auditing y. zhang  ",
+   "checks": {
+    "2026-02-01-dont-pass-k": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Testing the Toroidal Cosmos Hypothesis: A Critical Review of Observational, Theoretical, and Topological",
+   "authors": [
+    "L. Saul"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-10-14",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.23376182",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7221778611"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-01-topology-of-the-universe"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.23376182",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "14 Oct 2026",
+   "id": "c90c3c7a3f4",
+   "search": "testing the toroidal cosmos hypothesis: a critical review of observational, theoretical, and topological l. saul  ",
+   "checks": {
+    "2026-08-01-topology-of-the-universe": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Spectral chirality of lens spaces: level-wise helicity balance, eta congruences, and silver zeros for transverse-traceless tensor curl",
+   "authors": [
+    "L. Mahmood"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-10-01",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.23049612",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7216583200"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.23049612",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "1 Oct 2026",
+   "id": "c57eb0583bf",
+   "search": "spectral chirality of lens spaces: level-wise helicity balance, eta congruences, and silver zeros for transverse-traceless tensor curl l. mahmood  ",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "The Shape of the Whole: Map, Seam and Wrap",
+   "authors": [
+    "P. Rodgers"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-09-26",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.22978788",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7214499139"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-01-topology-of-the-universe"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.22978788",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "26 Sep 2026",
+   "id": "c9c6ff35c14",
+   "search": "the shape of the whole: map, seam and wrap p. rodgers  ",
+   "checks": {
+    "2026-08-01-topology-of-the-universe": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "Machine Learning Stacking Ensemble for Condition Assessment of Power Cable Networks",
    "authors": [
     "M. Mohammadagha",
@@ -4032,6 +4703,73 @@
    "verified": []
   },
   {
+   "title": "光速限界離散性理論 DLST Ver.10.5.0: Relativistic Symmetry, Scattering, and Relational-Time Closure",
+   "authors": [
+    "Scheduler4861"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-09-14",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.22753820",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7212738573"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-01-topology-of-the-universe"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.22753820",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "14 Sep 2026",
+   "id": "c0525c20011",
+   "search": " dlst ver.10.5.0: relativistic symmetry, scattering, and relational-time closure scheduler4861  ",
+   "checks": {
+    "2026-08-01-topology-of-the-universe": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Field Reconstruction and Curvature Identifiability from Spherical Maps in a Closed Spatial Geometry",
+   "authors": [
+    "B. Batenin",
+    "A. Preece"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-09-11",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.22704436",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7212304959"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-02-15-cosmic-topology-iic"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.22704436",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "11 Sep 2026",
+   "id": "cdd14487914",
+   "search": "field reconstruction and curvature identifiability from spherical maps in a closed spatial geometry b. batenin a. preece  ",
+   "checks": {
+    "2026-02-15-cosmic-topology-iic": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "Generative Calculus II: Capability Attribution Under Augmentation Whole-Envelope Interaction Accounting for Resources, Information, Interfaces, and Rules",
    "authors": [
     "M. A. K. Akhtar"
@@ -4065,6 +4803,142 @@
    "verified": []
   },
   {
+   "title": "A Non-Orientable Topological Framework for Aeon Crossovers in Conformal Cyclic Cosmology",
+   "authors": [
+    "N. A. Martinez"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-09-03",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.22284440",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7207861895"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.22284440",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "3 Sep 2026",
+   "id": "cbe03e2f9a4",
+   "search": "a non-orientable topological framework for aeon crossovers in conformal cyclic cosmology n. a. martinez  ",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "The Crossover Does Not Carry the Claim: Pass@k Inversion, the Reasoning Boundary, and Five Premises the RLVR Debate Leaves Unstated",
+   "authors": [
+    "P. M. Mahendrakar"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-08-23",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.22063127",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7204059813"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-02-01-dont-pass-k"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.22063127",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "23 Aug 2026",
+   "id": "c5dadce7e5a",
+   "search": "the crossover does not carry the claim: pass@k inversion, the reasoning boundary, and five premises the rlvr debate leaves unstated p. m. mahendrakar  ",
+   "checks": {
+    "2026-02-01-dont-pass-k": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "GEOMETRIC FLOW, CAUSAL STRUCTURE, AND THE ARCHITECTURE OF SPACETIME",
+   "authors": [
+    "J. Storm"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-08-02",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.22845991",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7213639205"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-02-15-cosmic-topology-iic",
+    "2026-08-01-topology-of-the-universe"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.22845991",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "2 Aug 2026",
+   "id": "c76c1adcb2f",
+   "search": "geometric flow, causal structure, and the architecture of spacetime j. storm  ",
+   "checks": {
+    "2026-02-15-cosmic-topology-iic": "unconfirmed",
+    "2026-08-01-topology-of-the-universe": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "A property-matched search for cosmic topology: validated framework and first constraints from 1.45 million DESI DR1 quasars",
+   "authors": [
+    "N. Balyan"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-07-22",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.21498830",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7170067606"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic",
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.21498830",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "22 Jul 2026",
+   "id": "caccc764312",
+   "search": "a property-matched search for cosmic topology: validated framework and first constraints from 1.45 million desi dr1 quasars n. balyan  ",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed",
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "Towards Evaluating Agentic Large Language Models in Digital System Design",
    "authors": [
     "P. Link"
@@ -4094,6 +4968,39 @@
    "search": "towards evaluating agentic large language models in digital system design p. link  ",
    "checks": {
     "2026-02-01-dont-pass-k": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Locally Flat, Globally Periodic: Reconciling the Illusion of a Flat Horizon via T³ Topology",
+   "authors": [
+    "B. J. Boyd"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-06-20",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20773261",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7165447165"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-09-01-cosmic-topology-iva"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20773261",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "20 Jun 2026",
+   "id": "c372ae2eef7",
+   "search": "locally flat, globally periodic: reconciling the illusion of a flat horizon via t3 topology b. j. boyd  ",
+   "checks": {
+    "2024-09-01-cosmic-topology-iva": "unconfirmed"
    },
    "verified": []
   },
@@ -4134,6 +5041,416 @@
    "verified": []
   },
   {
+   "title": "Replacing the Big Bang Singularity with the OCM-Bounce: An Oloid-Symmetric Bridge Resolution to the Hubble Tension and Axis of Evil",
+   "authors": [
+    "A. S"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-06-01",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20480886",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7162939175"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-10-01-cosmic-topology-iid"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20480886",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "1 Jun 2026",
+   "id": "cb5f5a8f637",
+   "search": "replacing the big bang singularity with the ocm-bounce: an oloid-symmetric bridge resolution to the hubble tension and axis of evil a. s  ",
+   "checks": {
+    "2026-10-01-cosmic-topology-iid": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Observer-Resonance Theory: Spectral Structure, Self-Organization, and the Physics of Boundaries",
+   "authors": [
+    "S. Schepis"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-05-26",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20399430",
+   "doctype": "book",
+   "ids": {
+    "openalex": "W7162458806"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20399430",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "26 May 2026",
+   "id": "cd7487ee59b",
+   "search": "observer-resonance theory: spectral structure, self-organization, and the physics of boundaries s. schepis  ",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Topological Origin of CPT Realization on Non-Time-Orientable Spacetimes",
+   "authors": [
+    "F. Hao"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-05-20",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20306040",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7161907759"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20306040",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "20 May 2026",
+   "id": "cdda2f9d00d",
+   "search": "topological origin of cpt realization on non-time-orientable spacetimes f. hao  ",
+   "checks": {
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Einstein-Residual Closure Standard: Invariant Dark-Sector Audits, Normal Forms, and Topology-Likelihood Boundaries",
+   "authors": [
+    "B. Batenin",
+    "A. Preece"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-05-19",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20280394",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7161709285"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic",
+    "2025-08-01-cosmic-topology-iiib",
+    "2026-02-15-cosmic-topology-iic",
+    "2026-03-12-quantum-signatures",
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20280394",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "19 May 2026",
+   "id": "c505b7666c6",
+   "search": "einstein-residual closure standard: invariant dark-sector audits, normal forms, and topology-likelihood boundaries b. batenin a. preece  ",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed",
+    "2025-08-01-cosmic-topology-iiib": "unconfirmed",
+    "2026-02-15-cosmic-topology-iic": "unconfirmed",
+    "2026-03-12-quantum-signatures": "unconfirmed",
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Standard Model under Pin+ Structure: Direct Product Symmetry Extension and Topological Necessity of νR",
+   "authors": [
+    "F. Hao"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-05-14",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20174606",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7161166399"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20174606",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "14 May 2026",
+   "id": "ca258d83b99",
+   "search": "standard model under pin+ structure: direct product symmetry extension and topological necessity of r f. hao  ",
+   "checks": {
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Invariant Residual–Transfer Completion: A Dynamical Audit Framework for Dark-Sector and Topology Claims",
+   "authors": [
+    "B. Batenin",
+    "A. Preece"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-05-13",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20176168",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7161169278"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic",
+    "2025-08-01-cosmic-topology-iiib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20176168",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "13 May 2026",
+   "id": "c0f0eff1091",
+   "search": "invariant residualtransfer completion: a dynamical audit framework for dark-sector and topology claims b. batenin a. preece  ",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed",
+    "2025-08-01-cosmic-topology-iiib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Information Energy as an Extended Physical Degree of Freedom",
+   "authors": [
+    "J. Wang"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-05-13",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20152264",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7161044118"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20152264",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "13 May 2026",
+   "id": "cf36223a089",
+   "search": "information energy as an extended physical degree of freedom j. wang  ",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Einstein's Field Equations on Non-Orientable Spacetimes",
+   "authors": [
+    "F. Hao"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-05-13",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20154779",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7161159509"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20154779",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "13 May 2026",
+   "id": "c0ebe26b986",
+   "search": "einstein's field equations on non-orientable spacetimes f. hao  ",
+   "checks": {
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Dark Energy from Topological Sector Imbalance: A Falsiable Prediction from the Pin+ Framework",
+   "authors": [
+    "F. Hao"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-05-10",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20115291",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7160857433"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20115291",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "10 May 2026",
+   "id": "c3b865d4aa7",
+   "search": "dark energy from topological sector imbalance: a falsiable prediction from the pin+ framework f. hao  ",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Non-Orientable Spacetime as the Topological Foundation of CPT Symmetry",
+   "authors": [
+    "F. Hao"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-04-28",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.20424313",
+   "doctype": "article",
+   "ids": {
+    "openalex": "W7162646329"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.20424313",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "28 Apr 2026",
+   "id": "cca4766b620",
+   "search": "non-orientable spacetime as the topological foundation of cpt symmetry f. hao  ",
+   "checks": {
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "FB(S³)R: Compact S³ Cosmology, Quasi-local Diffeomorphism Charges, and Discrete φ-Level Embedding",
+   "authors": [
+    "A. Preece",
+    "B. Batenin"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-04-25",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.19760637",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7155647790"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.19760637",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "25 Apr 2026",
+   "id": "cbc9cd30d58",
+   "search": "fb(s3)r: compact s3 cosmology, quasi-local diffeomorphism charges, and discrete -level embedding a. preece b. batenin  ",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "FB(S³)R: Compact S³ Spectral Consistency Analysis of Ring-like Ultra-Large-Scale Structure at z ≈ 0.8",
+   "authors": [
+    "A. Preece",
+    "B. Batenin"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-04-22",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.19693434",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7155193512"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-09-01-cosmic-topology-iva"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.19693434",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "22 Apr 2026",
+   "id": "c6c40eb19a7",
+   "search": "fb(s3)r: compact s3 spectral consistency analysis of ring-like ultra-large-scale structure at z  0.8 a. preece b. batenin  ",
+   "checks": {
+    "2024-09-01-cosmic-topology-iva": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "Toward the Origin of the Observable Universe: A Pre-Axiomatic Theory of the Unified Generative Whole, the Structure of the World, the Regimes of Complex Systems, and the Conditions of Possibility of the Cosmological Branch of Observable Reality",
    "authors": [
     "A. Petina"
@@ -4163,6 +5480,107 @@
    "search": "toward the origin of the observable universe: a pre-axiomatic theory of the unified generative whole, the structure of the world, the regimes of complex systems, and the conditions of possibility of the cosmological branch of observable reality a. petina  philpapers (philpapers foundation)",
    "checks": {
     "2025-01-01-cosmic-topology-ic": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Λ: Ground Mode of the Cosmic Boundary",
+   "authors": [
+    "B. Shatto"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-02-26",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.18793499",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7131647049"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-07-01-cosmic-topology-iib"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.18793499",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "26 Feb 2026",
+   "id": "ce71c191cc9",
+   "search": ": ground mode of the cosmic boundary b. shatto  ",
+   "checks": {
+    "2026-07-01-cosmic-topology-iib": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "FB(S³)R: Noether Identities and Discrete φ-Embedding in Compact S³ Quantum Cosmology",
+   "authors": [
+    "B. Batenin",
+    "A. Preece"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-02-16",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.18663518",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7129019277"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2025-01-01-cosmic-topology-ic"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.18663518",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "16 Feb 2026",
+   "id": "c2f62f68d87",
+   "search": "fb(s3)r: noether identities and discrete -embedding in compact s3 quantum cosmology b. batenin a. preece  ",
+   "checks": {
+    "2025-01-01-cosmic-topology-ic": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "UI-Native One-Shot Benchmarking for Mathematical Reasoning in Chat-Based LLM Systems",
+   "authors": [
+    "A. Paudel",
+    "P. Acharya"
+   ],
+   "n_authors": 2,
+   "collab": "",
+   "date": "2026-01-12",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.18216958",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7123300570"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-02-01-dont-pass-k"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.18216958",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "12 Jan 2026",
+   "id": "c7e29538096",
+   "search": "ui-native one-shot benchmarking for mathematical reasoning in chat-based llm systems a. paudel p. acharya  ",
+   "checks": {
+    "2026-02-01-dont-pass-k": "unconfirmed"
    },
    "verified": []
   },
@@ -4201,6 +5619,39 @@
    "verified": []
   },
   {
+   "title": "Cosmological fluctuations on weakly anisotropic homogeneous background geometries",
+   "authors": [
+    "E. A. RETI"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2025-01-01",
+   "venue": "Padova Digital University Archive (Ateneo di Padova)",
+   "arxiv": "",
+   "doi": "",
+   "doctype": "dissertation",
+   "ids": {
+    "openalex": "W7250696724"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia"
+   ],
+   "year": "2025",
+   "url": "https://openalex.org/W7250696724",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "1 Jan 2025",
+   "id": "c6e7df23258",
+   "search": "cosmological fluctuations on weakly anisotropic homogeneous background geometries e. a. reti  padova digital university archive (ateneo di padova)",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
    "title": "TOWARDS A HIGH GENUS COSMIC MANIFOLD",
    "authors": [
     "A. Tozzi"
@@ -4230,39 +5681,6 @@
    "search": "towards a high genus cosmic manifold a. tozzi  ",
    "checks": {
     "2024-09-01-cosmic-topology-iva": "unconfirmed"
-   },
-   "verified": []
-  },
-  {
-   "title": "Extrapolation Is an Assumption: Sharp Limits for Pass@k Forecasting",
-   "authors": [
-    "P. Dewasurendra"
-   ],
-   "n_authors": 1,
-   "collab": "",
-   "date": "",
-   "venue": "",
-   "arxiv": "",
-   "doi": "",
-   "doctype": "",
-   "ids": {
-    "s2": "56f13bbd74ac862756f94f7bb17ab12c866d233c"
-   },
-   "sources": [
-    "s2"
-   ],
-   "cites": [
-    "2026-02-01-dont-pass-k"
-   ],
-   "year": "",
-   "url": "https://www.semanticscholar.org/paper/56f13bbd74ac862756f94f7bb17ab12c866d233c",
-   "self_own": false,
-   "self_for": [],
-   "date_display": "",
-   "id": "c613e1f51ce",
-   "search": "extrapolation is an assumption: sharp limits for pass@k forecasting p. dewasurendra  ",
-   "checks": {
-    "2026-02-01-dont-pass-k": "unconfirmed"
    },
    "verified": []
   }
