@@ -1,11 +1,11 @@
 {
  "updated": "2026-12-19",
  "summary": {
-  "citing_papers": 79,
-  "citing_papers_noself": 55,
-  "citations": 176,
-  "citations_noself": 87,
-  "verified": 166,
+  "citing_papers": 80,
+  "citing_papers_noself": 56,
+  "citations": 177,
+  "citations_noself": 88,
+  "verified": 167,
   "h_index": 9,
   "i10_index": 9,
   "papers_cited": 13,
@@ -33,9 +33,9 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "6 paper(s) failed this run; previous data kept for them",
+   "note": "1 paper(s) failed this run; previous data kept for them",
    "as_of": "2026-12-19",
-   "links": 128
+   "links": 124
   },
   {
    "id": "openalex",
@@ -86,6 +86,7 @@
    "doi": "10.1088/1475-7516/2024/11/020",
    "ids": {
     "inspire": 2807389,
+    "s2": "3717d97b3dd4eaf283cf7fca6696f0f1762b504e",
     "openalex": [
      "W4400668494"
     ]
@@ -109,6 +110,7 @@
    "doi": "10.1088/1475-7516/2025/01/004",
    "ids": {
     "inspire": 2824834,
+    "s2": "4cf11ff2cd01dc6bc77cb759f4ace43ed204cdba",
     "openalex": [
      "W4406170517"
     ]
@@ -132,6 +134,7 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
+    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
@@ -162,13 +165,13 @@
    "counts": {
     "inspire": null,
     "ads": null,
-    "s2": 24,
+    "s2": 25,
     "openalex": 31,
     "scholar": 24
    },
-   "total": 25,
-   "total_noself": 19,
-   "verified": 22,
+   "total": 26,
+   "total_noself": 20,
+   "verified": 23,
    "unconfirmed": 6
   },
   {
@@ -178,6 +181,7 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
+    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -201,7 +205,6 @@
    "doi": "",
    "ids": {
     "inspire": 3129136,
-    "s2": "439aafdb1c4f7befe5f81b608a16a3e619c4fad6",
     "openalex": [
      "W7136703098"
     ]
@@ -249,6 +252,7 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
+    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
@@ -271,6 +275,7 @@
    "arxiv": "2608.04001",
    "doi": "",
    "ids": {
+    "s2": "0aea282a4a5eb147744d0aae66de6aed9f2179e6",
     "openalex": [
      "W7172492764"
     ]
@@ -385,6 +390,50 @@
   }
  ],
  "citing": [
+  {
+   "title": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
+   "authors": [
+    "Z. Lin",
+    "E.-Y. Zhu",
+    "X.-X. Hao",
+    "C.-X. Du",
+    "Q.-S. Wen",
+    "Y. Sun",
+    "L.-Y. Liu",
+    "T.-X. Xu",
+    "C.-Y. Li",
+    "H. Hu"
+   ],
+   "n_authors": 16,
+   "collab": "",
+   "date": "2026-12-17",
+   "venue": "",
+   "arxiv": "2612.27957",
+   "doi": "",
+   "doctype": "",
+   "ids": {
+    "s2": "a795df43612d74ab936f4d59edde6a5b293e1010"
+   },
+   "sources": [
+    "s2"
+   ],
+   "cites": [
+    "2026-02-01-dont-pass-k"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2612.27957",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "17 Dec 2026",
+   "id": "caec77d9ba6",
+   "search": "how deep should we retest? a precision phase transition in learning from repeated feedback z. lin e.-y. zhu x.-x. hao c.-x. du q.-s. wen y. sun l.-y. liu t.-x. xu c.-y. li h. hu  ",
+   "checks": {
+    "2026-02-01-dont-pass-k": "ref"
+   },
+   "verified": [
+    "2026-02-01-dont-pass-k"
+   ]
+  },
   {
    "title": "Can we see the end-of-the-world?",
    "authors": [
@@ -910,11 +959,11 @@
     "D. Ganguly",
     "V. Singh",
     "M. Hariri",
-    "W. C. Chen",
-    "Y. Y. Zhang",
+    "W.-C. Chen",
+    "Y.-Y. Zhang",
     "S. Wang",
     "W. Yang",
-    "C. D. Song",
+    "C.-D. Song",
     "A. Nemecek"
    ],
    "n_authors": 20,
@@ -943,7 +992,7 @@
    ],
    "date_display": "2 Nov 2026",
    "id": "ce49dfdd299",
-   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w. c. chen y. y. zhang s. wang w. yang c. d. song a. nemecek  ",
+   "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w.-c. chen y.-y. zhang s. wang w. yang c.-d. song a. nemecek  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -997,10 +1046,10 @@
   {
    "title": "From Apparent Search Gains to Selection Failures: Auditing Test-Time Inference in Structured Workflow Planning",
    "authors": [
-    "Z. T. Chen",
-    "W. F. Zhang",
+    "Z.-T. Chen",
+    "W.-F. Zhang",
     "K. Yin",
-    "Z. Y. Wang",
+    "Z.-Y. Wang",
     "A. Mostafavi",
     "J. Caverlee"
    ],
@@ -1028,7 +1077,7 @@
    "self_for": [],
    "date_display": "31 Oct 2026",
    "id": "cec3a389d5f",
-   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z. t. chen w. f. zhang k. yin z. y. wang a. mostafavi j. caverlee  ",
+   "search": "from apparent search gains to selection failures: auditing test-time inference in structured workflow planning z.-t. chen w.-f. zhang k. yin z.-y. wang a. mostafavi j. caverlee  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1278,16 +1327,16 @@
   {
    "title": "Collaborative Learning and Reasoning over Model Slices",
    "authors": [
-    "Y. H. Wang",
-    "R. D. Yang",
-    "Z. H. Bao",
-    "Q. R. Zhang",
-    "H. T. Li",
+    "Y.-H. Wang",
+    "R.-D. Yang",
+    "Z.-H. Bao",
+    "Q.-R. Zhang",
+    "H.-T. Li",
     "Y. Zheng",
-    "L. N. Wu",
-    "J. R. Fan",
-    "S. Y. Yao",
-    "Y. H. Li"
+    "L.-N. Wu",
+    "J.-R. Fan",
+    "S.-Y. Yao",
+    "Y.-H. Li"
    ],
    "n_authors": 12,
    "collab": "",
@@ -1313,7 +1362,7 @@
    "self_for": [],
    "date_display": "9 Oct 2026",
    "id": "ca313d8df36",
-   "search": "collaborative learning and reasoning over model slices y. h. wang r. d. yang z. h. bao q. r. zhang h. t. li y. zheng l. n. wu j. r. fan s. y. yao y. h. li  ",
+   "search": "collaborative learning and reasoning over model slices y.-h. wang r.-d. yang z.-h. bao q.-r. zhang h.-t. li y. zheng l.-n. wu j.-r. fan s.-y. yao y.-h. li  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1446,9 +1495,9 @@
   {
    "title": "Adaptive Power Sampling for LLM Reasoning",
    "authors": [
-    "B. N. Xiao",
-    "C. H. Yang",
-    "B. C. Li",
+    "B.-N. Xiao",
+    "C.-H. Yang",
+    "B.-C. Li",
     "W. Ni",
     "X. Wang"
    ],
@@ -1476,7 +1525,7 @@
    "self_for": [],
    "date_display": "6 Oct 2026",
    "id": "cfec836fc17",
-   "search": "adaptive power sampling for llm reasoning b. n. xiao c. h. yang b. c. li w. ni x. wang  ",
+   "search": "adaptive power sampling for llm reasoning b.-n. xiao c.-h. yang b.-c. li w. ni x. wang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1531,11 +1580,11 @@
   {
    "title": "Budget Boundary Effects in Test-Time Mathematical Reasoning",
    "authors": [
-    "G. L. Zhang",
-    "Z. Q. Tan",
-    "W. L. Guo",
+    "G.-L. Zhang",
+    "Z.-Q. Tan",
+    "W.-L. Guo",
     "K. Zhao",
-    "H. Y. Yang",
+    "H.-Y. Yang",
     "M. Luo",
     "Q. Ning",
     "F. Yang"
@@ -1564,7 +1613,7 @@
    "self_for": [],
    "date_display": "30 Sep 2026",
    "id": "c6436c246d5",
-   "search": "budget boundary effects in test-time mathematical reasoning g. l. zhang z. q. tan w. l. guo k. zhao h. y. yang m. luo q. ning f. yang  ",
+   "search": "budget boundary effects in test-time mathematical reasoning g.-l. zhang z.-q. tan w.-l. guo k. zhao h.-y. yang m. luo q. ning f. yang  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -1967,9 +2016,9 @@
    "title": "Recursive Agentic Reasoning",
    "authors": [
     "S. Zhang",
-    "X. M. Wu",
-    "X. Y. Wu",
-    "J. Y. Xie"
+    "X.-M. Wu",
+    "X.-Y. Wu",
+    "J.-Y. Xie"
    ],
    "n_authors": 4,
    "collab": "",
@@ -1995,7 +2044,7 @@
    "self_for": [],
    "date_display": "25 Aug 2026",
    "id": "c842f253301",
-   "search": "recursive agentic reasoning s. zhang x. m. wu x. y. wu j. y. xie  ",
+   "search": "recursive agentic reasoning s. zhang x.-m. wu x.-y. wu j.-y. xie  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -2165,7 +2214,7 @@
     "A. Tahmasivand",
     "H. Alsyouri",
     "S. Al-Sayouri",
-    "C. Z. Fang",
+    "C.-Z. Fang",
     "I. Alouani",
     "K. N. Khasawneh"
    ],
@@ -2193,7 +2242,7 @@
    "self_for": [],
    "date_display": "20 Aug 2026",
    "id": "ca64db3465d",
-   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c. z. fang i. alouani k. n. khasawneh  ",
+   "search": "faults that fortify: cnn adversarial robustness via gpu undervolting b. omidi a. tahmasivand h. alsyouri s. al-sayouri c.-z. fang i. alouani k. n. khasawneh  ",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
@@ -2629,11 +2678,11 @@
     "C. Ma",
     "D. Ganguly",
     "V. Singh",
-    "C. D. Song",
-    "X. P. Li",
-    "X. X. Long",
+    "C.-D. Song",
+    "X.-P. Li",
+    "X.-X. Long",
     "V. Chaudhary",
-    "X. T. Han"
+    "X.-T. Han"
    ],
    "n_authors": 10,
    "collab": "",
@@ -2659,7 +2708,7 @@
    ],
    "date_display": "29 Apr 2026",
    "id": "c3005dab0bb",
-   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c. d. song x. p. li x. x. long v. chaudhary x. t. han  ",
+   "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c.-d. song x.-p. li x.-x. long v. chaudhary x.-t. han  ",
    "checks": {
     "2026-08-04-test-time-scaling": "ref"
    },
@@ -3487,11 +3536,11 @@
    "authors": [
     "S. Wang",
     "W. Yang",
-    "X. X. Long",
+    "X.-X. Long",
     "D. Ganguly",
-    "Q. F. Wang",
+    "Q.-F. Wang",
     "V. Chaudhary",
-    "X. T. Han"
+    "X.-T. Han"
    ],
    "n_authors": 7,
    "collab": "",
@@ -3519,7 +3568,7 @@
    ],
    "date_display": "14 Oct 2025",
    "id": "cc371cca311",
-   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x. x. long d. ganguly q. f. wang v. chaudhary x. t. han  conference on empirical methods in natural language processing",
+   "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x.-x. long d. ganguly q.-f. wang v. chaudhary x.-t. han  conference on empirical methods in natural language processing",
    "checks": {
     "2026-08-04-test-time-scaling": "manual"
    },
