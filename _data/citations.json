@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "summary": {
   "citing_papers": 81,
   "citing_papers_noself": 57,
@@ -18,7 +18,7 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "links": 122
   },
   {
@@ -33,24 +33,24 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "7 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-12-21",
-   "links": 129
+   "note": "6 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-12-22",
+   "links": 123
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "links": 233
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "error",
-   "note": "last run failed (HTTPError); showing previous data",
-   "as_of": "2026-12-20",
+   "status": "ok",
+   "note": "",
+   "as_of": "2026-12-22",
    "links": 0
   }
  ],
@@ -133,6 +133,7 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
+    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
@@ -155,6 +156,7 @@
    "arxiv": "2510.04265",
    "doi": "",
    "ids": {
+    "s2": "e2b514fa2bbb991fab69024ed5cc40c529a973b2",
     "openalex": [
      "W4416374071"
     ]
@@ -164,7 +166,7 @@
     "ads": null,
     "s2": 25,
     "openalex": 33,
-    "scholar": 24
+    "scholar": 25
    },
    "total": 27,
    "total_noself": 21,
@@ -178,7 +180,6 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
-    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -202,7 +203,6 @@
    "doi": "",
    "ids": {
     "inspire": 3129136,
-    "s2": "439aafdb1c4f7befe5f81b608a16a3e619c4fad6",
     "openalex": [
      "W7136703098"
     ]
@@ -236,7 +236,7 @@
     "ads": null,
     "s2": 7,
     "openalex": 24,
-    "scholar": 15
+    "scholar": 16
    },
    "total": 15,
    "total_noself": 3,
@@ -250,6 +250,7 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
+    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
@@ -295,6 +296,7 @@
    "doi": "",
    "ids": {
     "inspire": 3196213,
+    "s2": "19f2e49d1ed3677dee4400ea99765520cd61c2cf",
     "openalex": [
      "W7204454093"
     ]
