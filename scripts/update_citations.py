@@ -1141,12 +1141,9 @@ def merge(raw: list[tuple[str, dict]], pubs: list[dict], ctx: dict, overrides: d
         if any(override_matches(m, o) for o in excl):
             continue
 
-        # Self-citations: INSPIRE's definition (any shared author with the
-        # cited paper) and the narrower "I am an author".
-        akeys = {k for r in recs for k in (r.get("_author_keys") or []) if k}
-        m["self_own"] = ME in akeys
-        carried = {s for r in recs for s in r.get("_self_for") or []}
-        m["self_for"] = [s for s in cites if s in carried or akeys & ctx["author_keys"].get(s, set())]
+        # Is ME in the citing paper's author list? Checked on the full list from
+        # every source, not the shortened one that is displayed.
+        m["self_own"] = any(ME in (r.get("_author_keys") or []) for r in recs)
         merged.append(m)
 
     # Manual additions.
@@ -1169,10 +1166,12 @@ def merge(raw: list[tuple[str, dict]], pubs: list[dict], ctx: dict, overrides: d
             "sources": ["manual"], "cites": cites,
             "url": r["url"] or (f"https://arxiv.org/abs/{r['arxiv']}" if r["arxiv"] else f"https://doi.org/{r['doi']}" if r["doi"] else ""),
             "self_own": ME in {name_key(x) for x in r["authors"]},
-            "self_for": [s for s in cites if {name_key(x) for x in r["authors"]} & ctx["author_keys"].get(s, set())],
         })
 
     for m in merged:
+        # A citation is a self-citation if and only if I am an author of the
+        # citing paper. Papers by my co-authors without me are not.
+        m["self_for"] = list(m["cites"]) if m["self_own"] else []
         m["title"] = display_title(m["title"])
         m["date_display"] = date_display(m["date"])
         basis = m["arxiv"] or m["doi"] or norm_title(m["title"])
@@ -1204,7 +1203,6 @@ def previous_raw(prev: dict, source: str, slug: str) -> list[dict]:
             r["_author_keys"] = [name_key(a) for a in c.get("authors") or []]
             if c.get("self_own"):
                 r["_author_keys"].append(ME)
-            r["_self_for"] = c.get("self_for", [])
             out.append(r)
     return out
 

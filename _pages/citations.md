@@ -26,7 +26,7 @@ description: "Papers citing the work of Amirhossein Samandar, collected from INS
     </dl>
     <p class="board__source">All databases combined and deduplicated · updated {{ cd.updated | date: "%-d %B %Y" }}</p>
   </section>
-  <p class="section__intro">A citing paper that cites two of my papers is one citing paper but two citations. Self-citations follow INSPIRE-HEP's definition: the citing paper shares at least one author with the cited paper.</p>
+  <p class="section__intro">A citing paper that cites two of my papers is one citing paper but two citations. A citation is a self-citation if and only if I am an author of the citing paper; papers by my co-authors without me are not self-citations.</p>
   <p class="section__intro">Every citation is checked. Where the citing paper is on arXiv, its own bibliography is searched for my paper ({{ cd.summary.verified }} of {{ cd.summary.citations }} confirmed this way, marked &#10003;). The rest are counted only if INSPIRE-HEP or at least two databases agree.{% if cd.summary.unconfirmed > 0 or cd.summary.rejected > 0 %} Matches that could not be confirmed are <a href="#unconfirmed">listed separately</a> and not counted.{% endif %}</p>
 
   <section class="pub-group" aria-labelledby="by-paper">
