@@ -1,11 +1,11 @@
 {
  "updated": "2026-12-23",
  "summary": {
-  "citing_papers": 81,
-  "citing_papers_noself": 57,
-  "citations": 178,
-  "citations_noself": 89,
-  "verified": 168,
+  "citing_papers": 82,
+  "citing_papers_noself": 70,
+  "citations": 179,
+  "citations_noself": 116,
+  "verified": 169,
   "h_index": 9,
   "i10_index": 9,
   "papers_cited": 13,
@@ -33,9 +33,9 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "5 paper(s) failed this run; previous data kept for them",
+   "note": "11 paper(s) failed this run; previous data kept for them",
    "as_of": "2026-12-23",
-   "links": 125
+   "links": 129
   },
   {
    "id": "openalex",
@@ -43,13 +43,13 @@
    "status": "ok",
    "note": "",
    "as_of": "2026-12-23",
-   "links": 233
+   "links": 234
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "ok",
-   "note": "",
+   "status": "error",
+   "note": "last run failed (HTTPError); showing previous data",
    "as_of": "2026-12-23",
    "links": 0
   }
@@ -62,7 +62,6 @@
    "doi": "10.1088/1475-7516/2024/09/057",
    "ids": {
     "inspire": 2773433,
-    "s2": "1fa5768dfe6af20fcb0866b4533e0b16ca03c826",
     "openalex": [
      "W4393905685"
     ]
@@ -75,7 +74,7 @@
     "scholar": 21
    },
    "total": 20,
-   "total_noself": 9,
+   "total_noself": 11,
    "verified": 19,
    "unconfirmed": 3
   },
@@ -86,7 +85,6 @@
    "doi": "10.1088/1475-7516/2024/11/020",
    "ids": {
     "inspire": 2807389,
-    "s2": "3717d97b3dd4eaf283cf7fca6696f0f1762b504e",
     "openalex": [
      "W4400668494"
     ]
@@ -99,7 +97,7 @@
     "scholar": 29
    },
    "total": 26,
-   "total_noself": 15,
+   "total_noself": 16,
    "verified": 24,
    "unconfirmed": 7
   },
@@ -110,7 +108,6 @@
    "doi": "10.1088/1475-7516/2025/01/004",
    "ids": {
     "inspire": 2824834,
-    "s2": "4cf11ff2cd01dc6bc77cb759f4ace43ed204cdba",
     "openalex": [
      "W4406170517"
     ]
@@ -123,7 +120,7 @@
     "scholar": 17
    },
    "total": 13,
-   "total_noself": 5,
+   "total_noself": 7,
    "verified": 12,
    "unconfirmed": 8
   },
@@ -134,6 +131,7 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
+    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
@@ -146,7 +144,7 @@
     "scholar": 11
    },
    "total": 18,
-   "total_noself": 8,
+   "total_noself": 10,
    "verified": 17,
    "unconfirmed": 2
   },
@@ -156,7 +154,6 @@
    "arxiv": "2510.04265",
    "doi": "",
    "ids": {
-    "s2": "e2b514fa2bbb991fab69024ed5cc40c529a973b2",
     "openalex": [
      "W4416374071"
     ]
@@ -169,7 +166,7 @@
     "scholar": 25
    },
    "total": 27,
-   "total_noself": 21,
+   "total_noself": 26,
    "verified": 24,
    "unconfirmed": 6
   },
@@ -192,7 +189,7 @@
     "scholar": 0
    },
    "total": 8,
-   "total_noself": 3,
+   "total_noself": 4,
    "verified": 8,
    "unconfirmed": 4
   },
@@ -215,7 +212,7 @@
     "scholar": 4
    },
    "total": 12,
-   "total_noself": 6,
+   "total_noself": 7,
    "verified": 10,
    "unconfirmed": 4
   },
@@ -239,7 +236,7 @@
     "scholar": 16
    },
    "total": 15,
-   "total_noself": 3,
+   "total_noself": 7,
    "verified": 15,
    "unconfirmed": 10
   },
@@ -250,7 +247,6 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
-    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
@@ -263,7 +259,7 @@
     "scholar": 10
    },
    "total": 10,
-   "total_noself": 6,
+   "total_noself": 7,
    "verified": 10,
    "unconfirmed": 8
   },
@@ -281,12 +277,12 @@
     "inspire": null,
     "ads": null,
     "s2": 15,
-    "openalex": 19,
+    "openalex": 20,
     "scholar": 12
    },
-   "total": 16,
-   "total_noself": 12,
-   "verified": 16,
+   "total": 17,
+   "total_noself": 17,
+   "verified": 17,
    "unconfirmed": 4
   },
   {
@@ -309,7 +305,7 @@
     "scholar": 5
    },
    "total": 5,
-   "total_noself": 0,
+   "total_noself": 1,
    "verified": 5,
    "unconfirmed": 3
   },
@@ -332,7 +328,7 @@
     "scholar": 3
    },
    "total": 4,
-   "total_noself": 1,
+   "total_noself": 2,
    "verified": 4,
    "unconfirmed": 3
   },
@@ -343,7 +339,6 @@
    "doi": "",
    "ids": {
     "inspire": 3214436,
-    "s2": "93345e035372f5cc064c780a1e23fe80b5df7b1b",
     "openalex": [
      "W7221805728"
     ]
@@ -356,7 +351,7 @@
     "scholar": 0
    },
    "total": 4,
-   "total_noself": 0,
+   "total_noself": 1,
    "verified": 4,
    "unconfirmed": 0
   },
@@ -367,7 +362,6 @@
    "doi": "",
    "ids": {
     "inspire": 3242961,
-    "s2": "50789d49db95e57d835e8cb3e66f89cd284e3e97",
     "openalex": [
      "W7252465108"
     ]
@@ -387,17 +381,58 @@
  ],
  "citing": [
   {
+   "title": "Same Cap, Twice the Tokens: When Published Tables Can and Cannot Certify Cost-Matched Rankings",
+   "authors": [
+    "C. Wang",
+    "J. Zhu",
+    "J. Liang",
+    "J. Qv",
+    "X. Ye",
+    "J. Yang",
+    "Y. Yu"
+   ],
+   "n_authors": 7,
+   "collab": "",
+   "date": "2026-12-21",
+   "venue": "",
+   "arxiv": "2612.34992",
+   "doi": "",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7253952347"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2612.34992",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "21 Dec 2026",
+   "id": "c2188d6eae3",
+   "search": "same cap, twice the tokens: when published tables can and cannot certify cost-matched rankings c. wang j. zhu j. liang j. qv x. ye j. yang y. yu  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "ref"
+   },
+   "verified": [
+    "2026-08-04-test-time-scaling"
+   ]
+  },
+  {
    "title": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
    "authors": [
     "Z. Lin",
-    "E.-Y. Zhu",
-    "X.-X. Hao",
-    "C.-X. Du",
-    "Q.-S. Wen",
+    "E. Y. Zhu",
+    "X. X. Hao",
+    "C. X. Du",
+    "Q. S. Wen",
     "K. Chen",
-    "L.-Y. Liu",
-    "T.-X. Xu",
-    "C.-Y. Li",
+    "L. Y. Liu",
+    "T. X. Xu",
+    "C. Y. Li",
     "H. Hu"
    ],
    "n_authors": 16,
@@ -424,7 +459,7 @@
    "self_for": [],
    "date_display": "17 Dec 2026",
    "id": "caec77d9ba6",
-   "search": "how deep should we retest? a precision phase transition in learning from repeated feedback z. lin e.-y. zhu x.-x. hao c.-x. du q.-s. wen k. chen l.-y. liu t.-x. xu c.-y. li h. hu  ",
+   "search": "how deep should we retest? a precision phase transition in learning from repeated feedback z. lin e. y. zhu x. x. hao c. x. du q. s. wen k. chen l. y. liu t. x. xu c. y. li h. hu  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -556,9 +591,9 @@
   {
    "title": "One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines",
    "authors": [
-    "Z.-H. Zhang",
-    "H.-C. Fan",
-    "X.-Y. Yang"
+    "Z. H. Zhang",
+    "H. C. Fan",
+    "X. Y. Yang"
    ],
    "n_authors": 3,
    "collab": "",
@@ -584,7 +619,7 @@
    "self_for": [],
    "date_display": "11 Dec 2026",
    "id": "c75c2edf770",
-   "search": "one model, two verdicts: when grpo sharpens and when it expands, measured against exact luck baselines z.-h. zhang h.-c. fan x.-y. yang  ",
+   "search": "one model, two verdicts: when grpo sharpens and when it expands, measured against exact luck baselines z. h. zhang h. c. fan x. y. yang  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -623,13 +658,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2612.17108",
    "self_own": false,
-   "self_for": [
-    "2024-09-01-cosmic-topology-iva",
-    "2026-07-01-cosmic-topology-iib",
-    "2026-08-01-topology-of-the-universe",
-    "2026-10-01-cosmic-topology-iid",
-    "2026-10-12-beyond-kl-divergence"
-   ],
+   "self_for": [],
    "date_display": "10 Dec 2026",
    "id": "c62a7d550f3",
    "search": "testing statistical isotropy in the cosmic microwave background with agnnostic o. m. bardon j. carron duque  ",
@@ -969,10 +998,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2611.03882",
    "self_own": false,
-   "self_for": [
-    "2026-02-01-dont-pass-k",
-    "2026-08-04-test-time-scaling"
-   ],
+   "self_for": [],
    "date_display": "2 Nov 2026",
    "id": "c13e02de434",
    "search": "proofpaths: an ai agent framework for assessing student reasoning m. hariri v. chaudhary  ",
@@ -1020,9 +1046,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2611.02332",
    "self_own": false,
-   "self_for": [
-    "2026-08-04-test-time-scaling"
-   ],
+   "self_for": [],
    "date_display": "2 Nov 2026",
    "id": "ce49dfdd299",
    "search": "leanguard: lean-verified guardrails for tool-using agents s. sankar d. ganguly v. singh m. hariri w. c. chen y. y. zhang s. wang w. yang c. d. song a. nemecek  ",
@@ -1160,9 +1184,9 @@
   {
    "title": "Which Answers Agree? Evaluating Self-Consistency from Incomplete Logs",
    "authors": [
-    "Z.-T. Gui",
-    "Z.-X. Chen",
-    "W.-N. Shen"
+    "Z. T. Gui",
+    "Z. X. Chen",
+    "W. N. Shen"
    ],
    "n_authors": 3,
    "collab": "",
@@ -1189,7 +1213,7 @@
    "self_for": [],
    "date_display": "19 Oct 2026",
    "id": "c703412eb09",
-   "search": "which answers agree? evaluating self-consistency from incomplete logs z.-t. gui z.-x. chen w.-n. shen  ",
+   "search": "which answers agree? evaluating self-consistency from incomplete logs z. t. gui z. x. chen w. n. shen  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref",
     "2026-08-04-test-time-scaling": "ref"
@@ -1657,12 +1681,12 @@
   {
    "title": "Anytime-Valid LLM Leaderboards via Benchmark-weighted and Block-Factorized e-Processes",
    "authors": [
-    "H.-F. Gao",
-    "S.-X. Zhang",
-    "Z.-J. Xie",
-    "B.-Y. Jing",
+    "H. F. Gao",
+    "S. X. Zhang",
+    "Z. J. Xie",
+    "B. Y. Jing",
     "W. Zhou",
-    "Y.-M. Liu"
+    "Y. M. Liu"
    ],
    "n_authors": 6,
    "collab": "",
@@ -1688,7 +1712,7 @@
    "self_for": [],
    "date_display": "26 Sep 2026",
    "id": "c1c91bcef10",
-   "search": "anytime-valid llm leaderboards via benchmark-weighted and block-factorized e-processes h.-f. gao s.-x. zhang z.-j. xie b.-y. jing w. zhou y.-m. liu  ",
+   "search": "anytime-valid llm leaderboards via benchmark-weighted and block-factorized e-processes h. f. gao s. x. zhang z. j. xie b. y. jing w. zhou y. m. liu  ",
    "checks": {
     "2026-02-01-dont-pass-k": "multi"
    },
@@ -1736,16 +1760,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2609.28637",
    "self_own": false,
-   "self_for": [
-    "2024-09-01-cosmic-topology-iva",
-    "2024-11-01-cosmic-topology-iiia",
-    "2025-01-01-cosmic-topology-ic",
-    "2025-08-01-cosmic-topology-iiib",
-    "2026-02-15-cosmic-topology-iic",
-    "2026-03-12-quantum-signatures",
-    "2026-07-01-cosmic-topology-iib",
-    "2026-08-25-cosmic-topology-va"
-   ],
+   "self_for": [],
    "date_display": "23 Sep 2026",
    "id": "ce3d1ae986f",
    "search": "breaking de sitter symmetry with cosmic topology: cosmological role of infrared vacuum freedom a. negro k. hinterbichler g. d. starkman y. akrami s. anselmi j. carron duque m. martin barandiaran a. tamosiunas compact ",
@@ -1773,11 +1788,11 @@
   {
    "title": "1% of Tokens Can Be Enough: On Gradient Estimation in On-Policy Distillation",
    "authors": [
-    "H.-X. Sheng",
-    "Z.-L. Ye",
-    "H.-N. Wang",
+    "H. X. Sheng",
+    "Z. L. Ye",
+    "H. N. Wang",
     "J. Wang",
-    "J.-J. Gu",
+    "J. J. Gu",
     "J. Kang"
    ],
    "n_authors": 6,
@@ -1804,7 +1819,7 @@
    "self_for": [],
    "date_display": "21 Sep 2026",
    "id": "c9e096b4508",
-   "search": "1% of tokens can be enough: on gradient estimation in on-policy distillation h.-x. sheng z.-l. ye h.-n. wang j. wang j.-j. gu j. kang  ",
+   "search": "1% of tokens can be enough: on gradient estimation in on-policy distillation h. x. sheng z. l. ye h. n. wang j. wang j. j. gu j. kang  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -2168,7 +2183,7 @@
    "authors": [
     "C. Xu",
     "N. Yan",
-    "L.-M. Chen",
+    "L. M. Chen",
     "M. Kechadi"
    ],
    "n_authors": 4,
@@ -2195,7 +2210,7 @@
    "self_for": [],
    "date_display": "20 Aug 2026",
    "id": "c93e4c1e93d",
-   "search": "phantom gains: auditing self-improvement against a measured null c. xu n. yan l.-m. chen m. kechadi  ",
+   "search": "phantom gains: auditing self-improvement against a measured null c. xu n. yan l. m. chen m. kechadi  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -2585,11 +2600,11 @@
   {
    "title": "How Much Can Repeated Running Buy? A Measured Variance Ceiling for LLM Code Evaluation",
    "authors": [
-    "Y.-X. Zhou",
-    "L.-Y. Choi",
-    "J.-X. Wen",
-    "W.-B. Ye",
-    "J.-W. Yao"
+    "Y. X. Zhou",
+    "L. Y. Choi",
+    "J. X. Wen",
+    "W. B. Ye",
+    "J. W. Yao"
    ],
    "n_authors": 5,
    "collab": "",
@@ -2613,7 +2628,7 @@
    "self_for": [],
    "date_display": "30 May 2026",
    "id": "c4530c75f10",
-   "search": "how much can repeated running buy? a measured variance ceiling for llm code evaluation y.-x. zhou l.-y. choi j.-x. wen w.-b. ye j.-w. yao  ",
+   "search": "how much can repeated running buy? a measured variance ceiling for llm code evaluation y. x. zhou l. y. choi j. x. wen w. b. ye j. w. yao  ",
    "checks": {
     "2026-02-01-dont-pass-k": "manual"
    },
@@ -2624,10 +2639,10 @@
   {
    "title": "CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging",
    "authors": [
-    "S.-Y. Li",
-    "H.-Y. Chen",
+    "S. Y. Li",
+    "H. Y. Chen",
     "M. Fazzini",
-    "C.-W. Ding"
+    "C. W. Ding"
    ],
    "n_authors": 4,
    "collab": "",
@@ -2653,7 +2668,7 @@
    "self_for": [],
    "date_display": "8 May 2026",
    "id": "cad4b581f06",
-   "search": "cudabeaver: benchmarking llm-based automated cuda debugging s.-y. li h.-y. chen m. fazzini c.-w. ding  ",
+   "search": "cudabeaver: benchmarking llm-based automated cuda debugging s. y. li h. y. chen m. fazzini c. w. ding  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -2736,9 +2751,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2604.27201",
    "self_own": false,
-   "self_for": [
-    "2026-08-04-test-time-scaling"
-   ],
+   "self_for": [],
    "date_display": "29 Apr 2026",
    "id": "c3005dab0bb",
    "search": "path-lock expert: separating reasoning mode in hybrid thinking via architecture-level separation s. wang w. yang c. ma d. ganguly v. singh c. d. song x. p. li x. x. long v. chaudhary x. t. han  ",
@@ -2917,11 +2930,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2603.22449",
    "self_own": false,
-   "self_for": [
-    "2025-01-01-cosmic-topology-ic",
-    "2025-08-01-cosmic-topology-iiib",
-    "2026-07-01-cosmic-topology-iib"
-   ],
+   "self_for": [],
    "date_display": "23 Mar 2026",
    "id": "cfccf79a811",
    "search": "more than power: revisiting the cmb hemispherical power asymmetry with morphological descriptors j. carron duque m. martin barandiaran j. martinez-arrizabalaga  astronomy and astrophysics",
@@ -2942,8 +2951,8 @@
     "A. Yu",
     "M. Hariri",
     "K. Nakamura",
-    "M.-R. Yang",
-    "X.-J. Li",
+    "M. R. Yang",
+    "X. J. Li",
     "V. Chaudhary"
    ],
    "n_authors": 6,
@@ -2967,12 +2976,10 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2603.14579",
    "self_own": false,
-   "self_for": [
-    "2026-02-01-dont-pass-k"
-   ],
+   "self_for": [],
    "date_display": "15 Mar 2026",
    "id": "c3904542426",
-   "search": "medical image spatial grounding with semantic sampling a. yu m. hariri k. nakamura m.-r. yang x.-j. li v. chaudhary  international conference on medical image computing and computer-assisted intervention",
+   "search": "medical image spatial grounding with semantic sampling a. yu m. hariri k. nakamura m. r. yang x. j. li v. chaudhary  international conference on medical image computing and computer-assisted intervention",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -3008,9 +3015,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2603.14103",
    "self_own": false,
-   "self_for": [
-    "2026-02-01-dont-pass-k"
-   ],
+   "self_for": [],
    "date_display": "14 Mar 2026",
    "id": "cb6ad694aef",
    "search": "scorio.jl: a julia package for ranking stochastic responses m. hariri m. hinczewski v. chaudhary  ",
@@ -3196,14 +3201,14 @@
    "title": "EBPO: Empirical Bayes Shrinkage for Stabilizing Group-Relative Policy Optimization",
    "authors": [
     "K. Han",
-    "Y.-H. Zhou",
-    "M.-Z. Gao",
+    "Y. H. Zhou",
+    "M. Z. Gao",
     "G. Zhou",
     "S. Li",
     "A. Kumar",
-    "X.-J. Fan",
-    "W.-W. Li",
-    "L.-Z. Zhang"
+    "X. J. Fan",
+    "W. W. Li",
+    "L. Z. Zhang"
    ],
    "n_authors": 9,
    "collab": "",
@@ -3229,7 +3234,7 @@
    "self_for": [],
    "date_display": "5 Feb 2026",
    "id": "c5722759bbd",
-   "search": "ebpo: empirical bayes shrinkage for stabilizing group-relative policy optimization k. han y.-h. zhou m.-z. gao g. zhou s. li a. kumar x.-j. fan w.-w. li l.-z. zhang  ",
+   "search": "ebpo: empirical bayes shrinkage for stabilizing group-relative policy optimization k. han y. h. zhou m. z. gao g. zhou s. li a. kumar x. j. fan w. w. li l. z. zhang  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -3240,12 +3245,12 @@
   {
    "title": "Evaluating LLMs When They Do Not Know the Answer: Statistical Evaluation of Mathematical Reasoning via Comparative Signals",
    "authors": [
-    "Z.-H. Dong",
+    "Z. H. Dong",
     "Z. Zhang",
     "Y. Zhou",
     "C. Jin",
-    "R.-J. Wu",
-    "L.-J. Zhang"
+    "R. J. Wu",
+    "L. J. Zhang"
    ],
    "n_authors": 6,
    "collab": "",
@@ -3271,7 +3276,7 @@
    "self_for": [],
    "date_display": "3 Feb 2026",
    "id": "c71750aea84",
-   "search": "evaluating llms when they do not know the answer: statistical evaluation of mathematical reasoning via comparative signals z.-h. dong z. zhang y. zhou c. jin r.-j. wu l.-j. zhang  international conference on machine learning",
+   "search": "evaluating llms when they do not know the answer: statistical evaluation of mathematical reasoning via comparative signals z. h. dong z. zhang y. zhou c. jin r. j. wu l. j. zhang  international conference on machine learning",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -3308,9 +3313,7 @@
    "year": "2026",
    "url": "https://arxiv.org/abs/2603.10960",
    "self_own": false,
-   "self_for": [
-    "2026-02-01-dont-pass-k"
-   ],
+   "self_for": [],
    "date_display": "1 Jan 2026",
    "id": "c8a5352bdf7",
    "search": "ranking reasoning llms under test-time scaling m. hariri m. hinczewski j. ma v. chaudhary  proceedings of the conference - association for computational linguistics. meeting",
@@ -3596,9 +3599,7 @@
    "year": "2025",
    "url": "https://arxiv.org/abs/2510.12680",
    "self_own": false,
-   "self_for": [
-    "2026-08-04-test-time-scaling"
-   ],
+   "self_for": [],
    "date_display": "14 Oct 2025",
    "id": "cc371cca311",
    "search": "demystifying hybrid thinking: can llms truly switch between think and no-think? s. wang w. yang x. x. long d. ganguly q. f. wang v. chaudhary x. t. han  conference on empirical methods in natural language processing",
@@ -3831,12 +3832,12 @@
    "authors": [
     "M. Hariri",
     "A. Luo",
-    "W.-C. Chen",
-    "S.-C. Zhong",
-    "T.-Y. Zhang",
-    "Q.-F. Wang",
+    "W. C. Chen",
+    "S. C. Zhong",
+    "T. Y. Zhang",
+    "Q. F. Wang",
     "X. B. Hu",
-    "X.-T. Han",
+    "X. T. Han",
     "V. Chaudhary"
    ],
    "n_authors": 9,
@@ -3860,12 +3861,10 @@
    "year": "2025",
    "url": "https://arxiv.org/abs/2502.15075",
    "self_own": false,
-   "self_for": [
-    "2026-02-01-dont-pass-k"
-   ],
+   "self_for": [],
    "date_display": "20 Feb 2025",
    "id": "c10a6572d40",
-   "search": "quantize what counts: more for keys, less for values m. hariri a. luo w.-c. chen s.-c. zhong t.-y. zhang q.-f. wang x. b. hu x.-t. han v. chaudhary  annual meeting of the association for computational linguistics",
+   "search": "quantize what counts: more for keys, less for values m. hariri a. luo w. c. chen s. c. zhong t. y. zhang q. f. wang x. b. hu x. t. han v. chaudhary  annual meeting of the association for computational linguistics",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -4091,9 +4090,7 @@
    "year": "2024",
    "url": "https://arxiv.org/abs/2306.17112",
    "self_own": false,
-   "self_for": [
-    "2026-07-01-cosmic-topology-iib"
-   ],
+   "self_for": [],
    "date_display": "1 Mar 2024",
    "id": "c0e1b4f19ff",
    "search": "cosmic topology. part iia. eigenmodes, correlation matrices, and detectability of orientable euclidean manifolds j. r. eskilt y. akrami s. anselmi c. j. copi a. h. jaffe a. b. kosowsky d. p. mihaylov g. d. starkman a. tamosiunas j. b. mertens  journal of cosmology and astroparticle physics",
