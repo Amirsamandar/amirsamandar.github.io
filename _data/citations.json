@@ -9,7 +9,7 @@
   "h_index": 9,
   "i10_index": 9,
   "papers_cited": 13,
-  "unconfirmed": 62,
+  "unconfirmed": 63,
   "rejected": 1
  },
  "sources": [
@@ -35,7 +35,7 @@
    "status": "ok",
    "note": "8 paper(s) failed this run; previous data kept for them",
    "as_of": "2026-12-24",
-   "links": 132
+   "links": 134
   },
   {
    "id": "openalex",
@@ -43,14 +43,14 @@
    "status": "ok",
    "note": "",
    "as_of": "2026-12-24",
-   "links": 234
+   "links": 235
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "error",
-   "note": "last run failed (HTTPError); showing previous data",
-   "as_of": "2026-12-23",
+   "status": "ok",
+   "note": "",
+   "as_of": "2026-12-24",
    "links": 0
   }
  ],
@@ -62,6 +62,7 @@
    "doi": "10.1088/1475-7516/2024/09/057",
    "ids": {
     "inspire": 2773433,
+    "s2": "1fa5768dfe6af20fcb0866b4533e0b16ca03c826",
     "openalex": [
      "W4393905685"
     ]
@@ -93,13 +94,13 @@
     "inspire": 26,
     "ads": null,
     "s2": 17,
-    "openalex": 32,
+    "openalex": 33,
     "scholar": 29
    },
    "total": 26,
    "total_noself": 16,
    "verified": 24,
-   "unconfirmed": 7
+   "unconfirmed": 8
   },
   {
    "slug": "2025-01-01-cosmic-topology-ic",
@@ -155,6 +156,7 @@
    "arxiv": "2510.04265",
    "doi": "",
    "ids": {
+    "s2": "e2b514fa2bbb991fab69024ed5cc40c529a973b2",
     "openalex": [
      "W4416374071"
     ]
@@ -317,7 +319,6 @@
    "doi": "",
    "ids": {
     "inspire": 3212982,
-    "s2": "6753799d42fa88cd35156c64caa1236132eb1ab4",
     "openalex": [
      "W7221159679"
     ]
@@ -341,7 +342,6 @@
    "doi": "",
    "ids": {
     "inspire": 3214436,
-    "s2": "93345e035372f5cc064c780a1e23fe80b5df7b1b",
     "openalex": [
      "W7221805728"
     ]
@@ -365,7 +365,6 @@
    "doi": "",
    "ids": {
     "inspire": 3242961,
-    "s2": "50789d49db95e57d835e8cb3e66f89cd284e3e97",
     "openalex": [
      "W7252465108"
     ]
@@ -431,14 +430,14 @@
    "title": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
    "authors": [
     "Z. Lin",
-    "E. Y. Zhu",
-    "X. X. Hao",
-    "C. X. Du",
-    "Q. S. Wen",
+    "E.-Y. Zhu",
+    "X.-X. Hao",
+    "C.-X. Du",
+    "Q.-S. Wen",
     "K. Chen",
-    "L. Y. Liu",
-    "T. X. Xu",
-    "C. Y. Li",
+    "L.-Y. Liu",
+    "T.-X. Xu",
+    "C.-Y. Li",
     "H. Hu"
    ],
    "n_authors": 16,
@@ -465,7 +464,7 @@
    "self_for": [],
    "date_display": "17 Dec 2026",
    "id": "caec77d9ba6",
-   "search": "how deep should we retest? a precision phase transition in learning from repeated feedback z. lin e. y. zhu x. x. hao c. x. du q. s. wen k. chen l. y. liu t. x. xu c. y. li h. hu  ",
+   "search": "how deep should we retest? a precision phase transition in learning from repeated feedback z. lin e.-y. zhu x.-x. hao c.-x. du q.-s. wen k. chen l.-y. liu t.-x. xu c.-y. li h. hu  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -597,9 +596,9 @@
   {
    "title": "One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines",
    "authors": [
-    "Z. H. Zhang",
-    "H. C. Fan",
-    "X. Y. Yang"
+    "Z.-H. Zhang",
+    "H.-C. Fan",
+    "X.-Y. Yang"
    ],
    "n_authors": 3,
    "collab": "",
@@ -625,7 +624,7 @@
    "self_for": [],
    "date_display": "11 Dec 2026",
    "id": "c75c2edf770",
-   "search": "one model, two verdicts: when grpo sharpens and when it expands, measured against exact luck baselines z. h. zhang h. c. fan x. y. yang  ",
+   "search": "one model, two verdicts: when grpo sharpens and when it expands, measured against exact luck baselines z.-h. zhang h.-c. fan x.-y. yang  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -1190,9 +1189,9 @@
   {
    "title": "Which Answers Agree? Evaluating Self-Consistency from Incomplete Logs",
    "authors": [
-    "Z. T. Gui",
-    "Z. X. Chen",
-    "W. N. Shen"
+    "Z.-T. Gui",
+    "Z.-X. Chen",
+    "W.-N. Shen"
    ],
    "n_authors": 3,
    "collab": "",
@@ -1219,7 +1218,7 @@
    "self_for": [],
    "date_display": "19 Oct 2026",
    "id": "c703412eb09",
-   "search": "which answers agree? evaluating self-consistency from incomplete logs z. t. gui z. x. chen w. n. shen  ",
+   "search": "which answers agree? evaluating self-consistency from incomplete logs z.-t. gui z.-x. chen w.-n. shen  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref",
     "2026-08-04-test-time-scaling": "ref"
@@ -1687,12 +1686,12 @@
   {
    "title": "Anytime-Valid LLM Leaderboards via Benchmark-weighted and Block-Factorized e-Processes",
    "authors": [
-    "H. F. Gao",
-    "S. X. Zhang",
-    "Z. J. Xie",
-    "B. Y. Jing",
+    "H.-F. Gao",
+    "S.-X. Zhang",
+    "Z.-J. Xie",
+    "B.-Y. Jing",
     "W. Zhou",
-    "Y. M. Liu"
+    "Y.-M. Liu"
    ],
    "n_authors": 6,
    "collab": "",
@@ -1718,7 +1717,7 @@
    "self_for": [],
    "date_display": "26 Sep 2026",
    "id": "c1c91bcef10",
-   "search": "anytime-valid llm leaderboards via benchmark-weighted and block-factorized e-processes h. f. gao s. x. zhang z. j. xie b. y. jing w. zhou y. m. liu  ",
+   "search": "anytime-valid llm leaderboards via benchmark-weighted and block-factorized e-processes h.-f. gao s.-x. zhang z.-j. xie b.-y. jing w. zhou y.-m. liu  ",
    "checks": {
     "2026-02-01-dont-pass-k": "multi"
    },
@@ -1794,11 +1793,11 @@
   {
    "title": "1% of Tokens Can Be Enough: On Gradient Estimation in On-Policy Distillation",
    "authors": [
-    "H. X. Sheng",
-    "Z. L. Ye",
-    "H. N. Wang",
+    "H.-X. Sheng",
+    "Z.-L. Ye",
+    "H.-N. Wang",
     "J. Wang",
-    "J. J. Gu",
+    "J.-J. Gu",
     "J. Kang"
    ],
    "n_authors": 6,
@@ -1825,7 +1824,7 @@
    "self_for": [],
    "date_display": "21 Sep 2026",
    "id": "c9e096b4508",
-   "search": "1% of tokens can be enough: on gradient estimation in on-policy distillation h. x. sheng z. l. ye h. n. wang j. wang j. j. gu j. kang  ",
+   "search": "1% of tokens can be enough: on gradient estimation in on-policy distillation h.-x. sheng z.-l. ye h.-n. wang j. wang j.-j. gu j. kang  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -2189,7 +2188,7 @@
    "authors": [
     "C. Xu",
     "N. Yan",
-    "L. M. Chen",
+    "L.-M. Chen",
     "M. Kechadi"
    ],
    "n_authors": 4,
@@ -2216,7 +2215,7 @@
    "self_for": [],
    "date_display": "20 Aug 2026",
    "id": "c93e4c1e93d",
-   "search": "phantom gains: auditing self-improvement against a measured null c. xu n. yan l. m. chen m. kechadi  ",
+   "search": "phantom gains: auditing self-improvement against a measured null c. xu n. yan l.-m. chen m. kechadi  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -2606,11 +2605,11 @@
   {
    "title": "How Much Can Repeated Running Buy? A Measured Variance Ceiling for LLM Code Evaluation",
    "authors": [
-    "Y. X. Zhou",
-    "L. Y. Choi",
-    "J. X. Wen",
-    "W. B. Ye",
-    "J. W. Yao"
+    "Y.-X. Zhou",
+    "L.-Y. Choi",
+    "J.-X. Wen",
+    "W.-B. Ye",
+    "J.-W. Yao"
    ],
    "n_authors": 5,
    "collab": "",
@@ -2634,7 +2633,7 @@
    "self_for": [],
    "date_display": "30 May 2026",
    "id": "c4530c75f10",
-   "search": "how much can repeated running buy? a measured variance ceiling for llm code evaluation y. x. zhou l. y. choi j. x. wen w. b. ye j. w. yao  ",
+   "search": "how much can repeated running buy? a measured variance ceiling for llm code evaluation y.-x. zhou l.-y. choi j.-x. wen w.-b. ye j.-w. yao  ",
    "checks": {
     "2026-02-01-dont-pass-k": "manual"
    },
@@ -2645,10 +2644,10 @@
   {
    "title": "CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging",
    "authors": [
-    "S. Y. Li",
-    "H. Y. Chen",
+    "S.-Y. Li",
+    "H.-Y. Chen",
     "M. Fazzini",
-    "C. W. Ding"
+    "C.-W. Ding"
    ],
    "n_authors": 4,
    "collab": "",
@@ -2674,7 +2673,7 @@
    "self_for": [],
    "date_display": "8 May 2026",
    "id": "cad4b581f06",
-   "search": "cudabeaver: benchmarking llm-based automated cuda debugging s. y. li h. y. chen m. fazzini c. w. ding  ",
+   "search": "cudabeaver: benchmarking llm-based automated cuda debugging s.-y. li h.-y. chen m. fazzini c.-w. ding  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -2957,8 +2956,8 @@
     "A. Yu",
     "M. Hariri",
     "K. Nakamura",
-    "M. R. Yang",
-    "X. J. Li",
+    "M.-R. Yang",
+    "X.-J. Li",
     "V. Chaudhary"
    ],
    "n_authors": 6,
@@ -2985,7 +2984,7 @@
    "self_for": [],
    "date_display": "15 Mar 2026",
    "id": "c3904542426",
-   "search": "medical image spatial grounding with semantic sampling a. yu m. hariri k. nakamura m. r. yang x. j. li v. chaudhary  international conference on medical image computing and computer-assisted intervention",
+   "search": "medical image spatial grounding with semantic sampling a. yu m. hariri k. nakamura m.-r. yang x.-j. li v. chaudhary  international conference on medical image computing and computer-assisted intervention",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -3207,14 +3206,14 @@
    "title": "EBPO: Empirical Bayes Shrinkage for Stabilizing Group-Relative Policy Optimization",
    "authors": [
     "K. Han",
-    "Y. H. Zhou",
-    "M. Z. Gao",
+    "Y.-H. Zhou",
+    "M.-Z. Gao",
     "G. Zhou",
     "S. Li",
     "A. Kumar",
-    "X. J. Fan",
-    "W. W. Li",
-    "L. Z. Zhang"
+    "X.-J. Fan",
+    "W.-W. Li",
+    "L.-Z. Zhang"
    ],
    "n_authors": 9,
    "collab": "",
@@ -3240,7 +3239,7 @@
    "self_for": [],
    "date_display": "5 Feb 2026",
    "id": "c5722759bbd",
-   "search": "ebpo: empirical bayes shrinkage for stabilizing group-relative policy optimization k. han y. h. zhou m. z. gao g. zhou s. li a. kumar x. j. fan w. w. li l. z. zhang  ",
+   "search": "ebpo: empirical bayes shrinkage for stabilizing group-relative policy optimization k. han y.-h. zhou m.-z. gao g. zhou s. li a. kumar x.-j. fan w.-w. li l.-z. zhang  ",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -3251,12 +3250,12 @@
   {
    "title": "Evaluating LLMs When They Do Not Know the Answer: Statistical Evaluation of Mathematical Reasoning via Comparative Signals",
    "authors": [
-    "Z. H. Dong",
+    "Z.-H. Dong",
     "Z. Zhang",
     "Y. Zhou",
     "C. Jin",
-    "R. J. Wu",
-    "L. J. Zhang"
+    "R.-J. Wu",
+    "L.-J. Zhang"
    ],
    "n_authors": 6,
    "collab": "",
@@ -3282,7 +3281,7 @@
    "self_for": [],
    "date_display": "3 Feb 2026",
    "id": "c71750aea84",
-   "search": "evaluating llms when they do not know the answer: statistical evaluation of mathematical reasoning via comparative signals z. h. dong z. zhang y. zhou c. jin r. j. wu l. j. zhang  international conference on machine learning",
+   "search": "evaluating llms when they do not know the answer: statistical evaluation of mathematical reasoning via comparative signals z.-h. dong z. zhang y. zhou c. jin r.-j. wu l.-j. zhang  international conference on machine learning",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -3838,12 +3837,12 @@
    "authors": [
     "M. Hariri",
     "A. Luo",
-    "W. C. Chen",
-    "S. C. Zhong",
-    "T. Y. Zhang",
-    "Q. F. Wang",
+    "W.-C. Chen",
+    "S.-C. Zhong",
+    "T.-Y. Zhang",
+    "Q.-F. Wang",
     "X. B. Hu",
-    "X. T. Han",
+    "X.-T. Han",
     "V. Chaudhary"
    ],
    "n_authors": 9,
@@ -3870,7 +3869,7 @@
    "self_for": [],
    "date_display": "20 Feb 2025",
    "id": "c10a6572d40",
-   "search": "quantize what counts: more for keys, less for values m. hariri a. luo w. c. chen s. c. zhong t. y. zhang q. f. wang x. b. hu x. t. han v. chaudhary  annual meeting of the association for computational linguistics",
+   "search": "quantize what counts: more for keys, less for values m. hariri a. luo w.-c. chen s.-c. zhong t.-y. zhang q.-f. wang x. b. hu x.-t. han v. chaudhary  annual meeting of the association for computational linguistics",
    "checks": {
     "2026-02-01-dont-pass-k": "ref"
    },
@@ -4109,6 +4108,39 @@
   }
  ],
  "unconfirmed": [
+  {
+   "title": "Observer-Resonance Theory: Spectral Structure, Self-Organization, and the Physics of Boundaries (Second Edition)",
+   "authors": [
+    "S. Schepis"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-12-22",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.5281/zenodo.25546138",
+   "doctype": "book",
+   "ids": {
+    "openalex": "W7254013120"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2024-11-01-cosmic-topology-iiia"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.5281/zenodo.25546138",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "22 Dec 2026",
+   "id": "c1bad34a049",
+   "search": "observer-resonance theory: spectral structure, self-organization, and the physics of boundaries (second edition) s. schepis  ",
+   "checks": {
+    "2024-11-01-cosmic-topology-iiia": "unconfirmed"
+   },
+   "verified": []
+  },
   {
    "title": "How Well Is Overthinking Established? A Systematic Evidence Audit of Non-Monotonic Test-Time Compute Scaling in Large Language Models",
    "authors": [
@@ -5031,7 +5063,7 @@
    "n_authors": 1,
    "collab": "",
    "date": "2026-07-08",
-   "venue": "",
+   "venue": "Libraries and Cultural Resources (University of Calgary)",
    "arxiv": "",
    "doi": "10.11575/prism/51673",
    "doctype": "dissertation",
@@ -5050,7 +5082,7 @@
    "self_for": [],
    "date_display": "8 Jul 2026",
    "id": "cd95931853d",
-   "search": "towards evaluating agentic large language models in digital system design p. link  ",
+   "search": "towards evaluating agentic large language models in digital system design p. link  libraries and cultural resources (university of calgary)",
    "checks": {
     "2026-02-01-dont-pass-k": "unconfirmed"
    },
