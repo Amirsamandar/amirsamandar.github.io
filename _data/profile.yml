@@ -58,11 +58,11 @@ links:
 # and falls back to these only if that file is missing. See
 # _includes/metrics-data.html.
 metrics:
-  citations: "151"
+  citations: "153"
   h_index: "8"
   i10_index: "8"
   source: "Google Scholar"
-  as_of: "21 December 2026"
+  as_of: "24 December 2026"
 
 # Mentoring. Start date from the CV of Dec 2026. Leave count empty to omit it.
 mentoring:
