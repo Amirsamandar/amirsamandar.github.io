@@ -33,9 +33,9 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "8 paper(s) failed this run; previous data kept for them",
+   "note": "5 paper(s) failed this run; previous data kept for them",
    "as_of": "2026-12-25",
-   "links": 131
+   "links": 130
   },
   {
    "id": "openalex",
@@ -62,6 +62,7 @@
    "doi": "10.1088/1475-7516/2024/09/057",
    "ids": {
     "inspire": 2773433,
+    "s2": "1fa5768dfe6af20fcb0866b4533e0b16ca03c826",
     "openalex": [
      "W4393905685"
     ]
@@ -108,7 +109,6 @@
    "doi": "10.1088/1475-7516/2025/01/004",
    "ids": {
     "inspire": 2824834,
-    "s2": "4cf11ff2cd01dc6bc77cb759f4ace43ed204cdba",
     "openalex": [
      "W4406170517"
     ]
@@ -179,6 +179,7 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
+    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -202,6 +203,7 @@
    "doi": "",
    "ids": {
     "inspire": 3129136,
+    "s2": "439aafdb1c4f7befe5f81b608a16a3e619c4fad6",
     "openalex": [
      "W7136703098"
     ]
@@ -319,6 +321,7 @@
    "doi": "",
    "ids": {
     "inspire": 3212982,
+    "s2": "6753799d42fa88cd35156c64caa1236132eb1ab4",
     "openalex": [
      "W7221159679"
     ]
