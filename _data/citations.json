@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "summary": {
   "citing_papers": 82,
   "citing_papers_noself": 70,
@@ -18,7 +18,7 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "links": 122
   },
   {
@@ -34,22 +34,22 @@
    "name": "Semantic Scholar",
    "status": "ok",
    "note": "8 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-12-24",
-   "links": 134
+   "as_of": "2026-12-25",
+   "links": 131
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "links": 235
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "ok",
-   "note": "",
+   "status": "error",
+   "note": "last run failed (HTTPError); showing previous data",
    "as_of": "2026-12-24",
    "links": 0
   }
@@ -62,7 +62,6 @@
    "doi": "10.1088/1475-7516/2024/09/057",
    "ids": {
     "inspire": 2773433,
-    "s2": "1fa5768dfe6af20fcb0866b4533e0b16ca03c826",
     "openalex": [
      "W4393905685"
     ]
@@ -226,6 +225,7 @@
    "doi": "10.1088/1475-7516/2026/07/004",
    "ids": {
     "inspire": 3063358,
+    "s2": "5fedca7df20c66df5cc419411c6d426124f28dc6",
     "openalex": [
      "W4414973289"
     ]
