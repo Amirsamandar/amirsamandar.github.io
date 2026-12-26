@@ -33,9 +33,9 @@
    "id": "s2",
    "name": "Semantic Scholar",
    "status": "ok",
-   "note": "3 paper(s) failed this run; previous data kept for them",
+   "note": "6 paper(s) failed this run; previous data kept for them",
    "as_of": "2026-12-26",
-   "links": 124
+   "links": 129
   },
   {
    "id": "openalex",
@@ -48,8 +48,8 @@
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "ok",
-   "note": "",
+   "status": "error",
+   "note": "last run failed (HTTPError); showing previous data",
    "as_of": "2026-12-26",
    "links": 0
   }
@@ -86,6 +86,7 @@
    "doi": "10.1088/1475-7516/2024/11/020",
    "ids": {
     "inspire": 2807389,
+    "s2": "3717d97b3dd4eaf283cf7fca6696f0f1762b504e",
     "openalex": [
      "W4400668494"
     ]
@@ -109,7 +110,6 @@
    "doi": "10.1088/1475-7516/2025/01/004",
    "ids": {
     "inspire": 2824834,
-    "s2": "4cf11ff2cd01dc6bc77cb759f4ace43ed204cdba",
     "openalex": [
      "W4406170517"
     ]
@@ -180,6 +180,7 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
+    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -203,7 +204,6 @@
    "doi": "",
    "ids": {
     "inspire": 3129136,
-    "s2": "439aafdb1c4f7befe5f81b608a16a3e619c4fad6",
     "openalex": [
      "W7136703098"
     ]
@@ -227,7 +227,6 @@
    "doi": "10.1088/1475-7516/2026/07/004",
    "ids": {
     "inspire": 3063358,
-    "s2": "5fedca7df20c66df5cc419411c6d426124f28dc6",
     "openalex": [
      "W4414973289"
     ]
@@ -297,7 +296,6 @@
    "doi": "",
    "ids": {
     "inspire": 3196213,
-    "s2": "19f2e49d1ed3677dee4400ea99765520cd61c2cf",
     "openalex": [
      "W7204454093"
     ]
@@ -369,7 +367,6 @@
    "doi": "",
    "ids": {
     "inspire": 3242961,
-    "s2": "50789d49db95e57d835e8cb3e66f89cd284e3e97",
     "openalex": [
      "W7252465108"
     ]
@@ -4320,10 +4317,10 @@
    "n_authors": 1,
    "collab": "",
    "date": "2026-12-11",
-   "venue": "",
+   "venue": "PhilPapers (PhilPapers Foundation)",
    "arxiv": "",
    "doi": "10.5281/zenodo.25102824",
-   "doctype": "preprint",
+   "doctype": "article",
    "ids": {
     "openalex": "W7250374563"
    },
@@ -4339,7 +4336,7 @@
    "self_for": [],
    "date_display": "11 Dec 2026",
    "id": "c89939888a5",
-   "search": "dimension without direction: on the fourth dimension in geometry and physics m. nourizadeh  ",
+   "search": "dimension without direction: on the fourth dimension in geometry and physics m. nourizadeh  philpapers (philpapers foundation)",
    "checks": {
     "2026-07-01-cosmic-topology-iib": "unconfirmed"
    },
