@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "summary": {
   "citing_papers": 82,
   "citing_papers_noself": 70,
@@ -18,7 +18,7 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "links": 122
   },
   {
@@ -34,23 +34,23 @@
    "name": "Semantic Scholar",
    "status": "ok",
    "note": "10 paper(s) failed this run; previous data kept for them",
-   "as_of": "2026-12-28",
-   "links": 130
+   "as_of": "2026-12-29",
+   "links": 129
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "links": 235
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "error",
-   "note": "last run failed (HTTPError); showing previous data",
-   "as_of": "2026-12-27",
+   "status": "ok",
+   "note": "",
+   "as_of": "2026-12-29",
    "links": 0
   }
  ],
@@ -85,6 +85,7 @@
    "doi": "10.1088/1475-7516/2024/11/020",
    "ids": {
     "inspire": 2807389,
+    "s2": "3717d97b3dd4eaf283cf7fca6696f0f1762b504e",
     "openalex": [
      "W4400668494"
     ]
@@ -131,6 +132,7 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
+    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
@@ -176,7 +178,6 @@
    "doi": "",
    "ids": {
     "inspire": 3121048,
-    "s2": "91a6918f8750a36eae207f35321ded637ca6ad78",
     "openalex": [
      "W7130311544"
     ]
@@ -223,7 +224,6 @@
    "doi": "10.1088/1475-7516/2026/07/004",
    "ids": {
     "inspire": 3063358,
-    "s2": "5fedca7df20c66df5cc419411c6d426124f28dc6",
     "openalex": [
      "W4414973289"
     ]
@@ -247,6 +247,7 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
+    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
@@ -278,7 +279,7 @@
     "ads": null,
     "s2": 16,
     "openalex": 20,
-    "scholar": 13
+    "scholar": 14
    },
    "total": 17,
    "total_noself": 17,
@@ -292,7 +293,6 @@
    "doi": "",
    "ids": {
     "inspire": 3196213,
-    "s2": "19f2e49d1ed3677dee4400ea99765520cd61c2cf",
     "openalex": [
      "W7204454093"
     ]
@@ -339,7 +339,6 @@
    "doi": "",
    "ids": {
     "inspire": 3214436,
-    "s2": "93345e035372f5cc064c780a1e23fe80b5df7b1b",
     "openalex": [
      "W7221805728"
     ]
@@ -363,6 +362,7 @@
    "doi": "",
    "ids": {
     "inspire": 3242961,
+    "s2": "50789d49db95e57d835e8cb3e66f89cd284e3e97",
     "openalex": [
      "W7252465108"
     ]
