@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "summary": {
   "citing_papers": 82,
   "citing_papers_noself": 70,
@@ -18,7 +18,7 @@
    "name": "INSPIRE-HEP",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "links": 122
   },
   {
@@ -32,24 +32,24 @@
   {
    "id": "s2",
    "name": "Semantic Scholar",
-   "status": "ok",
-   "note": "13 paper(s) failed this run; previous data kept for them",
+   "status": "error",
+   "note": "last run failed (RuntimeError); showing previous data",
    "as_of": "2026-12-30",
-   "links": 130
+   "links": 135
   },
   {
    "id": "openalex",
    "name": "OpenAlex",
    "status": "ok",
    "note": "",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "links": 236
   },
   {
    "id": "scholar",
    "name": "Google Scholar",
-   "status": "ok",
-   "note": "",
+   "status": "error",
+   "note": "last run failed (HTTPError); showing previous data",
    "as_of": "2026-12-30",
    "links": 0
   }
@@ -245,7 +245,6 @@
    "doi": "10.1038/s41550-026-02930-6",
    "ids": {
     "inspire": 3171567,
-    "s2": "22c35b164b399f0128650c91ab609ab6648a269f",
     "openalex": [
      "W7165730755"
     ]
