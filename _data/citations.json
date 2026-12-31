@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-31",
  "summary": {
-  "citing_papers": 82,
-  "citing_papers_noself": 70,
-  "citations": 179,
-  "citations_noself": 116,
-  "verified": 169,
+  "citing_papers": 83,
+  "citing_papers_noself": 71,
+  "citations": 180,
+  "citations_noself": 117,
+  "verified": 170,
   "h_index": 9,
   "i10_index": 9,
   "papers_cited": 13,
-  "unconfirmed": 64,
+  "unconfirmed": 65,
   "rejected": 1
  },
  "sources": [
@@ -32,10 +32,10 @@
   {
    "id": "s2",
    "name": "Semantic Scholar",
-   "status": "error",
-   "note": "last run failed (RuntimeError); showing previous data",
-   "as_of": "2026-12-30",
-   "links": 135
+   "status": "ok",
+   "note": "13 paper(s) failed this run; previous data kept for them",
+   "as_of": "2026-12-31",
+   "links": 134
   },
   {
    "id": "openalex",
@@ -43,7 +43,7 @@
    "status": "ok",
    "note": "",
    "as_of": "2026-12-31",
-   "links": 236
+   "links": 238
   },
   {
    "id": "scholar",
@@ -131,6 +131,7 @@
    "doi": "10.1088/1475-7516/2025/08/015",
    "ids": {
     "inspire": 2898851,
+    "s2": "26969b37ac6ed2a4159623e8c959ca122ffe8808",
     "openalex": [
      "W4413021652"
     ]
@@ -275,13 +276,13 @@
     "inspire": null,
     "ads": null,
     "s2": 16,
-    "openalex": 21,
+    "openalex": 23,
     "scholar": 14
    },
-   "total": 17,
-   "total_noself": 17,
-   "verified": 17,
-   "unconfirmed": 5
+   "total": 18,
+   "total_noself": 18,
+   "verified": 18,
+   "unconfirmed": 6
   },
   {
    "slug": "2026-08-25-cosmic-topology-va",
@@ -377,6 +378,46 @@
   }
  ],
  "citing": [
+  {
+   "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+   "authors": [
+    "Y. Liu",
+    "J. Cao",
+    "Z. Li",
+    "Z. Fang",
+    "H. Huang",
+    "R. He"
+   ],
+   "n_authors": 6,
+   "collab": "",
+   "date": "2026-12-29",
+   "venue": "",
+   "arxiv": "2612.46804",
+   "doi": "",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7255221423"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://arxiv.org/abs/2612.46804",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "29 Dec 2026",
+   "id": "c9ab6d7e15b",
+   "search": "understanding and predicting majority voting scaling dynamics: a probabilistic perspective y. liu j. cao z. li z. fang h. huang r. he  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "ref"
+   },
+   "verified": [
+    "2026-08-04-test-time-scaling"
+   ]
+  },
   {
    "title": "Same Cap, Twice the Tokens: When Published Tables Can and Cannot Certify Cost-Matched Rankings",
    "authors": [
@@ -5729,6 +5770,39 @@
    "search": "ui-native one-shot benchmarking for mathematical reasoning in chat-based llm systems a. paudel p. acharya  ",
    "checks": {
     "2026-02-01-dont-pass-k": "unconfirmed"
+   },
+   "verified": []
+  },
+  {
+   "title": "Optimal Sequential Stopping for Unbiased Repeated Sampling",
+   "authors": [
+    "Y. Qu"
+   ],
+   "n_authors": 1,
+   "collab": "",
+   "date": "2026-01-01",
+   "venue": "",
+   "arxiv": "",
+   "doi": "10.2139/ssrn.7832798",
+   "doctype": "preprint",
+   "ids": {
+    "openalex": "W7255244633"
+   },
+   "sources": [
+    "openalex"
+   ],
+   "cites": [
+    "2026-08-04-test-time-scaling"
+   ],
+   "year": "2026",
+   "url": "https://doi.org/10.2139/ssrn.7832798",
+   "self_own": false,
+   "self_for": [],
+   "date_display": "1 Jan 2026",
+   "id": "ca72fd6a4b0",
+   "search": "optimal sequential stopping for unbiased repeated sampling y. qu  ",
+   "checks": {
+    "2026-08-04-test-time-scaling": "unconfirmed"
    },
    "verified": []
   },
